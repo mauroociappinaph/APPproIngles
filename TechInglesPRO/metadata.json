@@ -1,0 +1,7 @@
+{
+  "name": "TechEnglish Pro",
+  "description": "An interactive guide for developers to learn English, from beginner to expert, with AI-powered practice sessions for writing, speaking, and complex technical discussions.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
