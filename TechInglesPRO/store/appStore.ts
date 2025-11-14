@@ -1,17 +1,32 @@
-import { create } from 'zustand';
+import { create } from "zustand"
 
-type View = 'learn' | 'practice' | 'progress';
+/**
+ * Available application views
+ */
+export type AppView = "learn" | "practice" | "progress"
 
+/**
+ * App store state and actions
+ */
 interface AppState {
-  activeView: View;
-  isFocusModeActive: boolean;
-  setView: (view: View) => void;
-  toggleFocusMode: () => void;
+  activeView: AppView
+  isFocusModeActive: boolean
+
+  // Actions
+  setView: (view: AppView) => void
+  toggleFocusMode: () => void
 }
 
+/**
+ * App store using Zustand
+ * Manages global application state like active view and focus mode
+ */
 export const useAppStore = create<AppState>((set) => ({
-  activeView: 'learn',
+  activeView: "learn", // Default to learn view
   isFocusModeActive: false,
-  setView: (view) => set({ activeView: view, isFocusModeActive: false }), // Deactivate focus mode on view change
-  toggleFocusMode: () => set((state) => ({ isFocusModeActive: !state.isFocusModeActive })),
-}));
+
+  setView: (view: AppView) => set({ activeView: view }),
+
+  toggleFocusMode: () =>
+    set((state) => ({ isFocusModeActive: !state.isFocusModeActive })),
+}))

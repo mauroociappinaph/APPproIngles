@@ -1,0 +1,1600 @@
+{
+  "generatedAt": "2025-11-14T22:03:08.971Z",
+  "totalErrors": 113,
+  "categories": {
+    "data_files": [],
+    "services": [
+      {
+        "type": "missing_module",
+        "file": "components/Chatbot.tsx",
+        "line": 3,
+        "module": "../../services/geminiService",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/services/geminiService"
+      },
+      {
+        "type": "missing_module",
+        "file": "components/RolePlayModal.tsx",
+        "line": 3,
+        "module": "../../services/geminiService",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/services/geminiService"
+      }
+    ],
+    "stores": [
+      {
+        "type": "missing_module",
+        "file": "components/Chatbot.tsx",
+        "line": 2,
+        "module": "../../store/chatStore",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/store/chatStore"
+      },
+      {
+        "type": "missing_module",
+        "file": "components/PracticeHub.tsx",
+        "line": 3,
+        "module": "../../store/chatStore",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/store/chatStore"
+      },
+      {
+        "type": "missing_module",
+        "file": "components/ProgressDashboard.tsx",
+        "line": 3,
+        "module": "../../store/chatStore",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/store/chatStore"
+      },
+      {
+        "type": "missing_module",
+        "file": "components/TopNav.tsx",
+        "line": 2,
+        "module": "../../store/appStore",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/store/appStore"
+      }
+    ],
+    "hooks": [
+      {
+        "type": "missing_module",
+        "file": "components/FocusMode.tsx",
+        "line": 4,
+        "module": "../../hooks/useApiCall",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/hooks/useApiCall"
+      },
+      {
+        "type": "missing_module",
+        "file": "components/InteractivePractice.tsx",
+        "line": 3,
+        "module": "../../hooks/useApiCall",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/hooks/useApiCall"
+      },
+      {
+        "type": "missing_module",
+        "file": "components/RolePlayModal.tsx",
+        "line": 4,
+        "module": "../../hooks/useApiCall",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/hooks/useApiCall"
+      }
+    ],
+    "components": [],
+    "other": [
+      {
+        "type": "missing_module",
+        "file": "data/a2/module04-projects-collaboration/lesson03-team-collaboration.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/a2/module04-projects-collaboration/lesson04-coding-standards-priorities.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/a2/module04-projects-collaboration/lesson04-talking-about-past-experiences.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b1/module08-feedback-collaboration/lesson03-open-source-contribution.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b1/module08-feedback-collaboration/lesson06-intro-product-ux.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b1/module08-feedback-collaboration/lesson07-ux-feedback-reporting.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b1/module08-feedback-collaboration/lesson08-technical-debates.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b1/module08-feedback-collaboration/lesson09-customer-support.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b1/module09-meetings-presentations/lesson04-future-perfect-passive.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b2/module09-meetings-presentations/index.ts",
+        "line": 2,
+        "module": "./lesson01-reporting-progress",
+        "fullPath": "data/b2/module09-meetings-presentations/lesson01-reporting-progress"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b2/module09-meetings-presentations/index.ts",
+        "line": 3,
+        "module": "./lesson02-reporting-discussions",
+        "fullPath": "data/b2/module09-meetings-presentations/lesson02-reporting-discussions"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b2/module09-meetings-presentations/index.ts",
+        "line": 4,
+        "module": "./lesson03-hypotheticals-recommendations",
+        "fullPath": "data/b2/module09-meetings-presentations/lesson03-hypotheticals-recommendations"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b2/module09-meetings-presentations/lesson04-future-perfect-passive.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b2/module10-advanced-tech-discussions/lesson10-smart-architecture-bim.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b2/module10-advanced-tech-discussions/lesson11-agrotech-foodtech.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b2/module10-advanced-tech-discussions/lesson12-devops-cloud-serverless.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b2/module10-advanced-tech-discussions/lesson13-software-internationalization.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b2/module10-advanced-tech-discussions/lesson14-healthtech-bioinformatics.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b2/module10-advanced-tech-discussions/lesson15-prompt-engineering-llms.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b2/module10-advanced-tech-discussions/lesson16-ai-multimedia-content.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b2/module10-advanced-tech-discussions/lesson17-elearning-edtech.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b2/module10-advanced-tech-discussions/lesson18-fintech-global-investment.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b2/module10-advanced-tech-discussions/lesson20-leadership-conflict-resolution.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b2/module10-advanced-tech-discussions/lesson22-the-language-of-trade-offs.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b2/module10-advanced-tech-discussions/lesson23-presenting-data-graphs.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b2/module11-technical-writing/lesson03-accessible-inclusive-docs.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b2/module11-technical-writing/lesson04-formal-reports.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b2/module11-technical-writing/lesson05-future-perfect-passive.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b2/module12-interviews-professional-growth/lesson03-global-tech-networking.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/b2/module12-interviews-professional-growth/lesson04-technical-presentations.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/c1/module13-technical-leadership/lesson04-devops-incident-management.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/c1/module13-technical-leadership/lesson05-strategic-hypotheticals.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/c1/module13-technical-leadership/lesson06-advanced-argumentation.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/c2/module15-mastering-nuance-style/lesson01-idiomatic-english-for-tech.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/c2/module15-mastering-nuance-style/lesson04-strategic-metaphors.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/c2/module16-global-communication/lesson01-public-speaking-writing.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/c2/module16-global-communication/lesson02-technical-blogging-podcasting.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/c2/module18-technical-storytelling/lesson02-simplifying-complex-ideas.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/c2/module18-technical-storytelling/lesson03-data-storytelling.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/c2/module19-ethics-responsible-tech/lesson03-digital-cinema-forensics.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/c2/module19-ethics-responsible-tech/lesson03-legal-compliance-defense.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/c2/module19-ethics-responsible-tech/lesson04-data-governance-big-data.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/c2/module19-ethics-responsible-tech/lesson05-debating-responsible-innovation.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/c2/module19-ethics-responsible-tech/lesson06-healthtech-bioinformatics.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/c2/module19-ethics-responsible-tech/lesson07-regulatory-english.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/c2/module19-ethics-responsible-tech/lesson08-legaltech-digital-justice.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/c2/module20-global-impact-innovation/lesson04-formulating-tech-thesis.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/c2/module20-global-impact-innovation/lesson05-writing-white-papers.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/c2/module20-global-impact-innovation/lesson06-disruptive-tech-analysis.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/c2/module20-global-impact-innovation/lesson07-web3-metaverse.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/cross-cutting/module07-slang-and-jargon/lesson01-what-is-slang.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/d1/module22-strategic-leadership/lesson02-managing-up.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/d1/module22-strategic-leadership/lesson03-stakeholder-communication.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/d1/module22-strategic-leadership/lesson04-high-impact-presentations.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/d1/module22-strategic-leadership/lesson05-executive-communication.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/d1/module23-advanced-persuasion/lesson02-mediating-high-stakes-conflicts.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/d1/module23-advanced-persuasion/lesson03-tech-sales-demos.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/d1/module23-advanced-persuasion/lesson04-advanced-ux-research.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/d1/module23-advanced-persuasion/lesson05-neuroscience-ux-ai.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/d1/module24-govtech-cybersecurity/lesson04-ethical-hacking-pentesting.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/d2/module24-scaling-teams-culture/lesson02-mentoring-leaders.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/d2/module24-scaling-teams-culture/lesson03-organizational-health-transformation.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/d2/module25-cross-functional-initiatives/lesson01-presenting-at-all-hands.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/d2/module25-cross-functional-initiatives/lesson02-writing-an-rfc.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/d2/module26-tech-entrepreneurship/lesson01-startup-launch.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/d2/module27-frontier-industries/lesson01-aerospace-tech.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/d2/module27-frontier-industries/lesson02-sports-analytics.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/d2/module27-frontier-industries/lesson03-supply-chain-tech.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/d3/module26-master-strategy/lesson01-complex-presentations-demos.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/d3/module26-master-strategy/lesson02-portfolio-branding.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/d3/module27-innovation-strategy/lesson01-global-tech-leadership.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e1/module26-public-thought-leadership/lesson01-writing-a-tech-blog.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e1/module26-public-thought-leadership/lesson02-preparing-a-keynote.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e1/module26-public-thought-leadership/lesson03-global-thought-leadership.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e1/module27-shaping-industry-standards/lesson02-championing-an-oss-project.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e1/module27-shaping-industry-standards/lesson03-advanced-oss-leadership.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e1/module29-tech-policy-regulation/lesson01-tech-policy-advocacy.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e1/module30-global-impact-diplomacy/lesson01-digital-diplomacy.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e1/module30-global-impact-diplomacy/lesson02-digital-public-policy.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e1/module30-global-impact-diplomacy/lesson03-social-impact-ngos.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e2/module28-the-future-of-technology/lesson01-debating-emerging-paradigms.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e2/module28-the-future-of-technology/lesson02-formulating-a-tech-thesis.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e2/module28-the-future-of-technology/lesson04-web3-metaverse.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e2/module29-philosophy-of-tech/lesson01-the-philosophy-of-code.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e2/module29-philosophy-of-tech/lesson02-unintended-consequences.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e2/module29-philosophy-of-tech/lesson03-conscious-ai-philosophy.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e2/module29-philosophy-of-tech/lesson04-digital-mental-health-ai-psychology.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e2/module29-philosophy-of-tech/lesson05-extreme-sustainability-ethics.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e2/module30-theoretical-frontier-tech/lesson01-temporal-mechanics.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e2/module30-theoretical-frontier-tech/lesson02-disruptive-tech-analysis.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e2/module30-theoretical-frontier-tech/lesson03-biohacking-neurotech.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e2/module31-advanced-sustainability/lesson01-geoengineering-planetary-health.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e2/module31-advanced-sustainability/lesson03-green-tech-sustainability.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e2/module31-advanced-sustainability/lesson04-rural-development-tech.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e2/module31-advanced-sustainability/lesson05-circular-economy-recycling-tech.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e2/module32-emerging-trends/lesson01-debating-emerging-trends.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e2/module32-emerging-trends/lesson02-quantum-computing.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e2/module32-emerging-trends/lesson03-metaverse-ownership.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e2/module32-emerging-trends/lesson04-digital-art-culture.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e2/module32-emerging-trends/lesson05-disruptive-education-neuro-edtech.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e2/module32-emerging-trends/lesson06-gaming-esports-xr.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e2/module32-emerging-trends/lesson07-fashiontech-wearables.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e2/module32-emerging-trends/lesson08-digital-art-ai-creativity.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      },
+      {
+        "type": "missing_module",
+        "file": "data/e2/module32-emerging-trends/lesson09-robotics-multimodal-ai.ts",
+        "line": 1,
+        "module": "../../../../types",
+        "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+      }
+    ]
+  },
+  "detailedErrors": [
+    {
+      "type": "missing_module",
+      "file": "components/Chatbot.tsx",
+      "line": 2,
+      "module": "../../store/chatStore",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/store/chatStore"
+    },
+    {
+      "type": "missing_module",
+      "file": "components/Chatbot.tsx",
+      "line": 3,
+      "module": "../../services/geminiService",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/services/geminiService"
+    },
+    {
+      "type": "missing_module",
+      "file": "components/FocusMode.tsx",
+      "line": 4,
+      "module": "../../hooks/useApiCall",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/hooks/useApiCall"
+    },
+    {
+      "type": "missing_module",
+      "file": "components/InteractivePractice.tsx",
+      "line": 3,
+      "module": "../../hooks/useApiCall",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/hooks/useApiCall"
+    },
+    {
+      "type": "missing_module",
+      "file": "components/PracticeHub.tsx",
+      "line": 3,
+      "module": "../../store/chatStore",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/store/chatStore"
+    },
+    {
+      "type": "missing_module",
+      "file": "components/ProgressDashboard.tsx",
+      "line": 3,
+      "module": "../../store/chatStore",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/store/chatStore"
+    },
+    {
+      "type": "missing_module",
+      "file": "components/RolePlayModal.tsx",
+      "line": 3,
+      "module": "../../services/geminiService",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/services/geminiService"
+    },
+    {
+      "type": "missing_module",
+      "file": "components/RolePlayModal.tsx",
+      "line": 4,
+      "module": "../../hooks/useApiCall",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/hooks/useApiCall"
+    },
+    {
+      "type": "missing_module",
+      "file": "components/TopNav.tsx",
+      "line": 2,
+      "module": "../../store/appStore",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/store/appStore"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/a2/module04-projects-collaboration/lesson03-team-collaboration.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/a2/module04-projects-collaboration/lesson04-coding-standards-priorities.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/a2/module04-projects-collaboration/lesson04-talking-about-past-experiences.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b1/module08-feedback-collaboration/lesson03-open-source-contribution.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b1/module08-feedback-collaboration/lesson06-intro-product-ux.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b1/module08-feedback-collaboration/lesson07-ux-feedback-reporting.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b1/module08-feedback-collaboration/lesson08-technical-debates.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b1/module08-feedback-collaboration/lesson09-customer-support.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b1/module09-meetings-presentations/lesson04-future-perfect-passive.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b2/module09-meetings-presentations/index.ts",
+      "line": 2,
+      "module": "./lesson01-reporting-progress",
+      "fullPath": "data/b2/module09-meetings-presentations/lesson01-reporting-progress"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b2/module09-meetings-presentations/index.ts",
+      "line": 3,
+      "module": "./lesson02-reporting-discussions",
+      "fullPath": "data/b2/module09-meetings-presentations/lesson02-reporting-discussions"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b2/module09-meetings-presentations/index.ts",
+      "line": 4,
+      "module": "./lesson03-hypotheticals-recommendations",
+      "fullPath": "data/b2/module09-meetings-presentations/lesson03-hypotheticals-recommendations"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b2/module09-meetings-presentations/lesson04-future-perfect-passive.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b2/module10-advanced-tech-discussions/lesson10-smart-architecture-bim.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b2/module10-advanced-tech-discussions/lesson11-agrotech-foodtech.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b2/module10-advanced-tech-discussions/lesson12-devops-cloud-serverless.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b2/module10-advanced-tech-discussions/lesson13-software-internationalization.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b2/module10-advanced-tech-discussions/lesson14-healthtech-bioinformatics.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b2/module10-advanced-tech-discussions/lesson15-prompt-engineering-llms.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b2/module10-advanced-tech-discussions/lesson16-ai-multimedia-content.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b2/module10-advanced-tech-discussions/lesson17-elearning-edtech.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b2/module10-advanced-tech-discussions/lesson18-fintech-global-investment.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b2/module10-advanced-tech-discussions/lesson20-leadership-conflict-resolution.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b2/module10-advanced-tech-discussions/lesson22-the-language-of-trade-offs.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b2/module10-advanced-tech-discussions/lesson23-presenting-data-graphs.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b2/module11-technical-writing/lesson03-accessible-inclusive-docs.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b2/module11-technical-writing/lesson04-formal-reports.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b2/module11-technical-writing/lesson05-future-perfect-passive.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b2/module12-interviews-professional-growth/lesson03-global-tech-networking.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/b2/module12-interviews-professional-growth/lesson04-technical-presentations.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/c1/module13-technical-leadership/lesson04-devops-incident-management.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/c1/module13-technical-leadership/lesson05-strategic-hypotheticals.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/c1/module13-technical-leadership/lesson06-advanced-argumentation.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/c2/module15-mastering-nuance-style/lesson01-idiomatic-english-for-tech.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/c2/module15-mastering-nuance-style/lesson04-strategic-metaphors.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/c2/module16-global-communication/lesson01-public-speaking-writing.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/c2/module16-global-communication/lesson02-technical-blogging-podcasting.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/c2/module18-technical-storytelling/lesson02-simplifying-complex-ideas.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/c2/module18-technical-storytelling/lesson03-data-storytelling.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/c2/module19-ethics-responsible-tech/lesson03-digital-cinema-forensics.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/c2/module19-ethics-responsible-tech/lesson03-legal-compliance-defense.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/c2/module19-ethics-responsible-tech/lesson04-data-governance-big-data.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/c2/module19-ethics-responsible-tech/lesson05-debating-responsible-innovation.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/c2/module19-ethics-responsible-tech/lesson06-healthtech-bioinformatics.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/c2/module19-ethics-responsible-tech/lesson07-regulatory-english.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/c2/module19-ethics-responsible-tech/lesson08-legaltech-digital-justice.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/c2/module20-global-impact-innovation/lesson04-formulating-tech-thesis.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/c2/module20-global-impact-innovation/lesson05-writing-white-papers.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/c2/module20-global-impact-innovation/lesson06-disruptive-tech-analysis.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/c2/module20-global-impact-innovation/lesson07-web3-metaverse.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/cross-cutting/module07-slang-and-jargon/lesson01-what-is-slang.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/d1/module22-strategic-leadership/lesson02-managing-up.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/d1/module22-strategic-leadership/lesson03-stakeholder-communication.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/d1/module22-strategic-leadership/lesson04-high-impact-presentations.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/d1/module22-strategic-leadership/lesson05-executive-communication.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/d1/module23-advanced-persuasion/lesson02-mediating-high-stakes-conflicts.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/d1/module23-advanced-persuasion/lesson03-tech-sales-demos.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/d1/module23-advanced-persuasion/lesson04-advanced-ux-research.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/d1/module23-advanced-persuasion/lesson05-neuroscience-ux-ai.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/d1/module24-govtech-cybersecurity/lesson04-ethical-hacking-pentesting.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/d2/module24-scaling-teams-culture/lesson02-mentoring-leaders.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/d2/module24-scaling-teams-culture/lesson03-organizational-health-transformation.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/d2/module25-cross-functional-initiatives/lesson01-presenting-at-all-hands.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/d2/module25-cross-functional-initiatives/lesson02-writing-an-rfc.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/d2/module26-tech-entrepreneurship/lesson01-startup-launch.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/d2/module27-frontier-industries/lesson01-aerospace-tech.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/d2/module27-frontier-industries/lesson02-sports-analytics.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/d2/module27-frontier-industries/lesson03-supply-chain-tech.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/d3/module26-master-strategy/lesson01-complex-presentations-demos.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/d3/module26-master-strategy/lesson02-portfolio-branding.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/d3/module27-innovation-strategy/lesson01-global-tech-leadership.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e1/module26-public-thought-leadership/lesson01-writing-a-tech-blog.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e1/module26-public-thought-leadership/lesson02-preparing-a-keynote.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e1/module26-public-thought-leadership/lesson03-global-thought-leadership.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e1/module27-shaping-industry-standards/lesson02-championing-an-oss-project.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e1/module27-shaping-industry-standards/lesson03-advanced-oss-leadership.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e1/module29-tech-policy-regulation/lesson01-tech-policy-advocacy.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e1/module30-global-impact-diplomacy/lesson01-digital-diplomacy.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e1/module30-global-impact-diplomacy/lesson02-digital-public-policy.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e1/module30-global-impact-diplomacy/lesson03-social-impact-ngos.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e2/module28-the-future-of-technology/lesson01-debating-emerging-paradigms.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e2/module28-the-future-of-technology/lesson02-formulating-a-tech-thesis.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e2/module28-the-future-of-technology/lesson04-web3-metaverse.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e2/module29-philosophy-of-tech/lesson01-the-philosophy-of-code.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e2/module29-philosophy-of-tech/lesson02-unintended-consequences.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e2/module29-philosophy-of-tech/lesson03-conscious-ai-philosophy.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e2/module29-philosophy-of-tech/lesson04-digital-mental-health-ai-psychology.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e2/module29-philosophy-of-tech/lesson05-extreme-sustainability-ethics.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e2/module30-theoretical-frontier-tech/lesson01-temporal-mechanics.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e2/module30-theoretical-frontier-tech/lesson02-disruptive-tech-analysis.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e2/module30-theoretical-frontier-tech/lesson03-biohacking-neurotech.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e2/module31-advanced-sustainability/lesson01-geoengineering-planetary-health.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e2/module31-advanced-sustainability/lesson03-green-tech-sustainability.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e2/module31-advanced-sustainability/lesson04-rural-development-tech.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e2/module31-advanced-sustainability/lesson05-circular-economy-recycling-tech.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e2/module32-emerging-trends/lesson01-debating-emerging-trends.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e2/module32-emerging-trends/lesson02-quantum-computing.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e2/module32-emerging-trends/lesson03-metaverse-ownership.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e2/module32-emerging-trends/lesson04-digital-art-culture.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e2/module32-emerging-trends/lesson05-disruptive-education-neuro-edtech.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e2/module32-emerging-trends/lesson06-gaming-esports-xr.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e2/module32-emerging-trends/lesson07-fashiontech-wearables.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e2/module32-emerging-trends/lesson08-digital-art-ai-creativity.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    },
+    {
+      "type": "missing_module",
+      "file": "data/e2/module32-emerging-trends/lesson09-robotics-multimodal-ai.ts",
+      "line": 1,
+      "module": "../../../../types",
+      "fullPath": "/Users/mauroociappina/Desktop/APP ingles PRO/TechEnglishPro/APPproIngles/types"
+    }
+  ]
+}
