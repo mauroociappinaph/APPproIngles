@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson01: Lesson = {
     title: "Presenting to the Whole Company (All-Hands)",
@@ -49,13 +49,5 @@ export const lesson01: Lesson = {
         { item: "company culture", explanation: "The shared values, attitudes, and practices that characterize an organization.", example: "This project is a big shift in our company culture." },
         { item: "town hall", explanation: "Another name for a company-wide 'all-hands meeting'.", example: "There will be a Q&A session at the end of the town hall." }
     ],
-    didYouKnow: "The term 'All-Hands Meeting' comes from the naval expression 'all hands on deck', which is an order for all sailors to come to the deck of the ship, usually in an emergency or for an important announcement. In a corporate context, it signifies a meeting for everyone in the company.",
-    readingActivity: {
-        title: "Reading: All-Hands Presentation Script",
-        text: "**Presenter**: 'Good morning, everyone. I'm here today to talk about Project Phoenix. This is a major cross-functional initiative that affects all of us.'\n\n'So, what is it? Think of our current platform as a city with old, narrow roads. It works, but there are traffic jams. Project Phoenix is like building a new, modern superhighway. It's a huge infrastructure project.'\n\n'Why is this important? For three reasons: speed, scalability, and security. A faster platform means happier customers. A more scalable platform means we can grow. And a more secure platform means we protect our users' trust.'\n\n'This is a huge undertaking, and we need the entire company to rally around it. Let's work together to build our future. Thank you.'",
-        comprehensionQuestions: [
-            { question: "What analogy does the presenter use to explain Project Phoenix?", answer: "Building a new, modern superhighway to replace old, narrow roads." },
-            { question: "What are the three reasons the presenter gives for why the project is important (the 'Rule of Three')?", answer: "Speed, scalability, and security." }
-        ]
-    }
+    didYouKnow: "The term 'All-Hands Meeting' comes from the naval expression 'all hands on deck', which is an order for all sailors to come to the deck of the ship, usually in an emergency or for an important announcement. In a corporate context, it signifies a meeting for everyone in the company."
 };

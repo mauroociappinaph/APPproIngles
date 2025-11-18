@@ -56,33 +56,5 @@ export const lesson04: Lesson = {
         { item: "user interface (UI)", explanation: "The visual part of an application that you interact with.", example: "The new user interface is very clean." },
         { item: "login page", explanation: "The page where you enter your credentials to gain access.", example: "The link will take you to the login page." }
     ],
-    didYouKnow: "In web development, navigating between pages is called 'routing'. A 'route' is a specific URL path (like '/dashboard' or '/settings') that corresponds to a particular view or component in the application.",
-    readingActivity: {
-        title: "Reading: How to Change Your Password",
-        text: "Here are the instructions to change your password:\n\n1.  **Log in** to your account.\n2.  **Go to** your dashboard.\n3.  **Click on** the 'Settings' icon in the top right corner.\n4.  **Select** the 'Security' menu.\n5.  **Enter** your old password and your new password.\n6.  **Click** the 'Save Changes' button.",
-        comprehensionQuestions: [
-            { question: "Where is the 'Settings' icon?", answer: "In the top right corner." },
-            { question: "What is the final action to change the password?", answer: "Click the 'Save Changes' button." }
-        ]
-    },
-    globalAccentLab: [
-      {
-        accent: "American English (California)",
-        speakerBio: "Chris, IT Support from California",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a1_m02_l04_accent_us.mp3",
-        transcript: "Okay, so just go to the login page. Enter your email in the first box, then type your password. After that, click the blue button to log in."
-      },
-      {
-        accent: "British English (London)",
-        speakerBio: "Susan, HR Manager from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a1_m02_l04_accent_uk.mp3",
-        transcript: "Right, to get started, go to the dashboard. You'll need to log in first. Just enter your details. You can change your password later in the settings menu."
-      },
-      {
-        accent: "German English (Berlin)",
-        speakerBio: "Heidi, Office Manager from Berlin",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a1_m02_l04_accent_de.mp3",
-        transcript: "First, you must go to the login page. Enter your email. Then, click on the button. Then you will see the dashboard."
-      }
-    ]
+    didYouKnow: "In web development, navigating between pages is called 'routing'. A 'route' is a specific URL path (like '/dashboard' or '/settings') that corresponds to a particular view or component in the application."
 };

@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson01: Lesson = {
     title: "Aerospace & Aeronautics Tech",
@@ -40,13 +40,5 @@ export const lesson01: Lesson = {
         { item: "flight plan", explanation: "A document detailing a planned journey for an aircraft or spacecraft.", example: "The flight plan has been approved by mission control." },
         { item: "mission control", explanation: "The central command center for a space mission.", example: "All communications go through mission control." }
     ],
-    didYouKnow: "Telemetry is crucial for space missions. NASA's Voyager 1, launched in 1977, is still sending back telemetry data from interstellar space, over 23 billion kilometers from Earth. The signals, traveling at the speed of light, take more than 21 hours to reach us.",
-    readingActivity: {
-        title: "Reading: Mission Control Log",
-        text: "T-minus 60 seconds. All systems are green.\nFlight Director: 'Confirm payload status.'\nPayload Officer: 'Payload telemetry indicates all systems are nominal.'\nFlight Director: 'Proceed with countdown.'\n...\nT-plus 5 minutes. Main engine cut-off confirmed.\nFlight Dynamics Officer: 'The trajectory is nominal. We have achieved preliminary orbit.'\nFlight Director: 'Excellent. The spacecraft shall now enter its autonomous sequence. Report any anomalies immediately.'",
-        comprehensionQuestions: [
-            { question: "What did the payload telemetry indicate before launch?", answer: "That all systems were nominal (normal)." },
-            { question: "What is the formal instruction given by the Flight Director after achieving orbit?", answer: "'The spacecraft shall now enter its autonomous sequence. Report any anomalies immediately.'" }
-        ]
-    }
+    didYouKnow: "Telemetry is crucial for space missions. NASA's Voyager 1, launched in 1977, is still sending back telemetry data from interstellar space, over 23 billion kilometers from Earth. The signals, traveling at the speed of light, take more than 21 hours to reach us."
 };

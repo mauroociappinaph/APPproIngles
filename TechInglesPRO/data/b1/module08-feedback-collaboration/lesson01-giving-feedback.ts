@@ -49,33 +49,5 @@ export const lesson01: Lesson = {
         { item: "code review", explanation: "The process of reviewing another developer's code to improve quality.", example: "A good code review can prevent many bugs." },
         { item: "feedback loop", explanation: "The process of giving and receiving feedback to improve continuously.", example: "We have a strong feedback loop in our team." }
     ],
-    didYouKnow: "The 'feedback loop' is a core concept in control theory and cybernetics. In systems thinking, it describes a situation where the output of an action is 'fed back' as input for future actions. In agile development, short feedback loops (like daily stand-ups and quick code reviews) are essential for continuous improvement.",
-    readingActivity: {
-        title: "Reading: A Code Review Comment",
-        text: "Hi Alex, this is a great improvement! The code works perfectly.\n\nI have one suggestion. The function `calculate()` is a little complex. **If we add** a comment explaining the logic, it **will improve** the readability for new developers. Also, **if you create** a test case for this function, it **will be** easier to prevent future bugs.\n\nIf you **make** those two changes, I **will approve** the pull request immediately.\n\nThanks for the great work!",
-        comprehensionQuestions: [
-            { question: "What is the first suggestion?", answer: "To add a comment to the `calculate()` function." },
-            { question: "What will happen if Alex makes the changes?", answer: "The reviewer will approve the pull request." }
-        ]
-    },
-    globalAccentLab: [
-      {
-        accent: "American English (California)",
-        speakerBio: "Sarah, Senior Developer from San Francisco",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m08_l01_accent_us.mp3",
-        transcript: "This looks good. If you change this variable name, it will improve the readability. I also have a suggestion about the testing."
-      },
-      {
-        accent: "British English (London)",
-        speakerBio: "David, Tech Lead from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m08_l01_accent_uk.mp3",
-        transcript: "Right, this is a good improvement. If we don't add a test for this, it will probably break in the future. I'll point it out in a comment."
-      },
-      {
-        accent: "German English (Berlin)",
-        speakerBio: "Heidi, Engineer from Berlin",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m08_l01_accent_de.mp3",
-        transcript: "I have a suggestion. If you use this method, the performance will be better. I will add this feedback to the pull request."
-      }
-    ]
+    didYouKnow: "The 'feedback loop' is a core concept in control theory and cybernetics. In systems thinking, it describes a situation where the output of an action is 'fed back' as input for future actions. In agile development, short feedback loops (like daily stand-ups and quick code reviews) are essential for continuous improvement."
 };

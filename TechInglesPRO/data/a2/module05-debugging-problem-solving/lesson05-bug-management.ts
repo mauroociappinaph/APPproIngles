@@ -50,41 +50,5 @@ export const lesson05: Lesson = {
         { item: "bug tracker", explanation: "The software used to manage and track the status of bugs (e.g., Jira, Trello).", example: "Please, create a ticket in the bug tracker." },
         { item: "hotfix", explanation: "(Recycled) An urgent fix deployed to production.", example: "A regression this critical requires a hotfix." }
     ],
-    didYouKnow: "The word 'triage' comes from medical emergency rooms. Doctors must quickly evaluate new patients to decide who has the most urgent problem and needs to be treated first. In software, bug triage is the same idea: deciding which bugs are the most critical and need to be fixed first.",
-    readingActivity: {
-      title: "Reading: Bug Triage Notes",
-      text: "Today's Triage Meeting:\n\n*   **Bug #501**: Users cannot log in. This is a **critical** severity. We set it to **P0 priority**. This is **more urgent than** all other issues.\n*   **Bug #502**: The company logo is the wrong color. This has **minor** severity. The priority is **P3**. This is **less serious than** the login bug.\n*   **Bug #503**: The search is slow. This has **major** severity. We will investigate, but the login bug is a **higher** priority.",
-      comprehensionQuestions: [
-        { question: "Which bug has the highest priority?", answer: "Bug #501, the login issue." },
-        { question: "Which bug is less serious than the login bug?", answer: "Bug #502, the logo color issue." }
-      ]
-    },
-    functionalChunks: {
-        title: "Functional Chunks: Discussing Priority",
-        chunks: [
-            { chunk: "We need to set the priority for this ticket.", usage: "To state the need for a decision on a bug's urgency." },
-            { chunk: "I think this should be a P0 because...", usage: "To propose a high priority and give a reason." },
-            { chunk: "What's the severity of this issue?", usage: "To ask about the impact of a bug on the system." }
-        ]
-    },
-    globalAccentLab: [
-      {
-        accent: "American English (California)",
-        speakerBio: "Brenda, QA Lead from San Francisco",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a2_m05_l05_accent_us.mp3",
-        transcript: "Okay team, let's triage these new bugs. This one looks like a higher priority because it's a regression. The severity is major, so let's make it a P1."
-      },
-      {
-        accent: "British English (London)",
-        speakerBio: "Nigel, Product Manager from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a2_m05_l05_accent_uk.mp3",
-        transcript: "Right, this new bug is critical, it's blocking the main user flow. The priority must be P0. It's more urgent than the other issues."
-      },
-      {
-        accent: "German English (Berlin)",
-        speakerBio: "Friedrich, Engineer from Berlin",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a2_m05_l05_accent_de.mp3",
-        transcript: "I think this bug has a minor severity. It is only a visual problem. The priority can be P3. It is less important."
-      }
-    ]
+    didYouKnow: "The word 'triage' comes from medical emergency rooms. Doctors must quickly evaluate new patients to decide who has the most urgent problem and needs to be treated first. In software, bug triage is the same idea: deciding which bugs are the most critical and need to be fixed first."
 };

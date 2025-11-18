@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson05: Lesson = {
     title: "Executive Communication: Boardroom & C-Suite Language",
@@ -41,11 +41,7 @@ export const lesson05: Lesson = {
     speaking: "Practice a 30-second update for your CTO. Use at least two new terms from this lesson. 'Quick heads-up: our latest threat intelligence report is concerning. I believe we need to lower our risk appetite and accelerate the move to a zero-trust architecture.'",
     speakingPracticeMode: 'feedback',
     phrasalVerbs: [],
-    compoundWords: [],
-    functionalChunks: {
-        title: "Functional Chunks: High-Level Idioms",
-        chunks: [
-            { chunk: "Let's circle back on that.", usage: "To say 'Let's return to this topic later'." },
+    didYouKnow: "English became the world's lingua franca after World War II, but the foundations were laid during the British Empire's global reach and American technological dominance. English became the world's lingua franca after World War II, but the foundations were laid during the British Empire's global reach and American technological dominance. English became the world's lingua franca after World War II, but the foundations were laid during the British Empire's global reach and American technological dominance. Functional Chunks: High-Level Idioms Let's circle back on that.",
             { chunk: "Just giving you a heads-up.", usage: "To give someone an advance warning." },
             { chunk: "Let's table this discussion.", usage: "To postpone a discussion (common in American English)." },
             { chunk: "This is what will move the needle.", usage: "(Recycled) To say this will have the biggest impact." },

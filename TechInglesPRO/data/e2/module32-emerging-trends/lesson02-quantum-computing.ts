@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson02: Lesson = {
     title: "Quantum Computing",
@@ -28,22 +28,5 @@ export const lesson02: Lesson = {
         { item: "post-quantum cryptography (PQC)", explanation: "Cryptographic algorithms that are thought to be secure against an attack by a quantum computer.", example: "We need to start migrating our systems to use post-quantum cryptography." },
         { item: "computational power", explanation: "The capacity of a computer to perform work.", example: "Quantum computers promise an exponential increase in computational power for certain problems." }
     ],
-    didYouKnow: "Shor's algorithm, developed by Peter Shor in 1994, proves that a sufficiently powerful quantum computer could factor large numbers exponentially faster than any known classical algorithm. Since most modern encryption (like RSA) relies on the difficulty of factoring large numbers, Shor's algorithm is the primary reason quantum computing is considered a major threat to cybersecurity.",
-    readingActivity: {
-      title: "Reading: The Quantum Threat",
-      text: "The security of the internet relies on cryptography, specifically on problems that are easy for computers to do in one direction but incredibly hard to reverse. For example, multiplying two large prime numbers is easy, but factoring the result back into the original primes is very difficult for a classical computer. This is the basis of RSA encryption.\n\nHowever, a quantum computer using Shor's algorithm could solve this factoring problem with ease. If a large-scale quantum computer were built, it would be able to break the encryption that protects our emails, bank transactions, and government secrets. This has led to a race to develop 'post-quantum cryptography' (PQC)—new encryption methods that are secure against both classical and quantum computers.",
-      comprehensionQuestions: [
-        { question: "What mathematical problem is RSA encryption based on?", answer: "The difficulty of factoring a large number back into its original prime numbers." },
-        { question: "What is 'post-quantum cryptography'?", answer: "New encryption methods that are secure against both classical and quantum computers." }
-      ]
-    },
-    listeningActivity: {
-        title: "Listening: A Physics Podcast",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/e2_m32_l02_listening.mp3",
-        transcript: "So, a classical bit is either a 0 or a 1. But a qubit, thanks to superposition, can be both 0 and 1 at the same time. It's only when you measure it that it 'collapses' into a definite state. And with entanglement, if you have two linked qubits, measuring one instantly tells you the state of the other, even if it's miles away. It's a completely different way of thinking about information.",
-        comprehensionQuestions: [
-            { question: "What is the key difference between a classical bit and a qubit?", answer: "A classical bit is either 0 or 1, while a qubit can be both at the same time due to superposition." },
-            { question: "What happens when you measure a qubit?", answer: "It collapses into a definite state (either 0 or 1)." }
-        ]
-    }
+    didYouKnow: "Shor's algorithm, developed by Peter Shor in 1994, proves that a sufficiently powerful quantum computer could factor large numbers exponentially faster than any known classical algorithm. Since most modern encryption (like RSA) relies on the difficulty of factoring large numbers, Shor's algorithm is the primary reason quantum computing is considered a major threat to cybersecurity."
 };

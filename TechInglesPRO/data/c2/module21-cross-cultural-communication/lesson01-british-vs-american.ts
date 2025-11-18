@@ -104,55 +104,5 @@ export const lesson01: Lesson = {
       example: "What's the company's post code/zip code?",
     },
   ],
-  didYouKnow:
-    "The 'false friend' between British 'to table' (discuss now) and American 'to table' (postpone) has caused real confusion in international business meetings. If you are in a mixed group, it's always safer to be explicit: 'Shall we discuss this now?' or 'Shall we postpone this discussion?'",
-  globalAccentLab: [
-    {
-      accent: "American English (US)",
-      speakerBio: "John, Project Manager from New York",
-      audioSrc:
-        "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m21_l01_accent_us.mp3",
-      transcript:
-        "Okay team, let's table this conversation until next week. I'll be on vacation, so please fill out the project update form before you leave.",
-    },
-    {
-      accent: "British English (UK)",
-      speakerBio: "Alice, Project Manager from London",
-      audioSrc:
-        "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m21_l01_accent_uk.mp3",
-      transcript:
-        "Right, let's table this issue for discussion now. I'm going on holiday next week, so I need everyone to fill in their timesheets.",
-    },
-    {
-      accent: "German English (DE)",
-      speakerBio: "Franz, Developer from Munich, working in a global team",
-      audioSrc:
-        "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m21_l01_accent_de.mp3",
-      transcript:
-        "So, when John says 'table the discussion', he means for later. But when Alice says it, she means for now. This is very confusing!",
-    },
-  ],
-  readingActivity: {
-    title: "Reading: An International Email Chain",
-    text: "**From: Alice (London)**\nSubject: New project scheme\n\nHi John,\n\nOur team **are** very excited about the new project **scheme**. Could you please send over your **CV** so I can add it to the project file? We need to organise the team structure before my **holiday**.\n\nCheers,\nAlice\n\n**From: John (New York)**\nSubject: Re: New project program\n\nHi Alice,\n\nGreat to hear your team **is** excited! I'm attaching my **résumé**. Just to clarify, in American English, 'scheme' can sound a bit negative, so I've used 'program' in the subject line. I haven't **gotten** a chance to review the full document yet, but I will before my **vacation** next month.\n\nBest,\nJohn",
-    comprehensionQuestions: [
-      {
-        question: "What is one vocabulary difference shown in the emails?",
-        answer:
-          "Holiday (BrE) vs. Vacation (AmE), or CV (BrE) vs. Résumé (AmE), or scheme (BrE) vs. program (AmE).",
-      },
-      {
-        question:
-          "What is the grammatical difference shown in the emails regarding the word 'team'?",
-        answer:
-          "Alice (BrE) uses 'team are' (plural), while John (AmE) uses 'team is' (singular).",
-      },
-      {
-        question:
-          "What is the difference in the emails regarding the word 'holiday' vs 'vacation'?",
-        answer:
-          "Both mean the same thing but 'holiday' is British English and 'vacation' is American English.",
-      },
-    ],
-  },
+    didYouKnow: "The 'false friend' between British 'to table' (discuss now) and American 'to table' (postpone) has caused real confusion in international business meetings. If you are in a mixed group, it's always safer to be explicit: 'Shall we discuss this now?' or 'Shall we postpone this discussion?' American English (US) John, Project Manager from New York https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m21_l01_accent_us.mp3 Okay team, let's table this conversation until next week. I'll be on vacation, so please fill out the project update form before you leave.",
 };

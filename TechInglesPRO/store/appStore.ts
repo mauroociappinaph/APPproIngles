@@ -6,9 +6,10 @@ import { create } from "zustand"
 export type AppView = "learn" | "practice" | "progress"
 
 /**
- * App store state and actions
+ * App store state and actions with proper TypeScript typing
  */
 interface AppState {
+  // State
   activeView: AppView
   isFocusModeActive: boolean
 
@@ -18,14 +19,14 @@ interface AppState {
 }
 
 /**
- * App store using Zustand
+ * App store using Zustand with proper TypeScript support
  * Manages global application state like active view and focus mode
  */
 export const useAppStore = create<AppState>((set) => ({
   activeView: "learn", // Default to learn view
   isFocusModeActive: false,
 
-  setView: (view: AppView) => set({ activeView: view }),
+  setView: (_view: AppView) => set({ activeView: _view }),
 
   toggleFocusMode: () =>
     set((state) => ({ isFocusModeActive: !state.isFocusModeActive })),

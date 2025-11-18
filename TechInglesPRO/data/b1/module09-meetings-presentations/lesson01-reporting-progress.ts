@@ -57,44 +57,5 @@ export const lesson01: Lesson = {
         { item: "status report", explanation: "Un informe que detalla el estado actual de un proyecto.", example: "I have to send the weekly status report to the manager." },
         { item: "release note", explanation: "Un documento que acompaña a una nueva versión de software, describiendo los cambios.", example: "The release notes explain all the new features." }
     ],
-    didYouKnow: "In Agile development, progress is often visualized with a 'burndown chart'. This is a graph that shows the amount of work remaining on a project over time. A good burndown chart shows the team consistently 'burning down' the work and on track to meet the milestone.",
-    readingActivity: {
-      title: "Reading: Weekly Status Report",
-      text: "Project Phoenix: Status Report\n\n**Overall Status**: On track.\n\n**Summary**: This week, we reached a major **milestone**. While we **were finishing** the final deliverable, we **hit** a small roadblock with the API. However, the team fixed it quickly.\n\n**Progress**: The main task was the new dashboard feature. Maria **was working** on the UI while Leo **was optimizing** the backend. The key takeaway is that the new feature is now ready for the next release.\n\n**Next Steps**: The remaining work is to update the documentation. We are not falling behind schedule.",
-      comprehensionQuestions: [
-        { question: "What happened while the team was finishing the final deliverable?", answer: "They hit a small roadblock with the API." },
-        { question: "What is the remaining work?", answer: "To update the documentation." }
-      ]
-    },
-    functionalChunks: {
-        title: "Functional Chunks: Reporting Progress to Stakeholders",
-        chunks: [
-            { chunk: "To bring you up to speed, we are currently...", usage: "To give a concise status update." },
-            { chunk: "We are on track to meet the deadline.", usage: "To confirm the project is on schedule." },
-            { chunk: "We've hit a minor roadblock with...", usage: "To report a problem in a professional way." },
-            { chunk: "To mitigate this risk, we are planning to...", usage: "To present a solution to a potential problem." },
-            { chunk: "The key takeaway from this sprint is...", usage: "To summarize the most important outcome." },
-            { chunk: "Our next steps are to focus on...", usage: "To outline the plan for the immediate future." }
-        ]
-    },
-    globalAccentLab: [
-      {
-        accent: "American English (California)",
-        speakerBio: "Mike, Product Manager from San Francisco",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m09_l01_accent_us.mp3",
-        transcript: "To bring you up to speed, we were working on the main deliverable when we hit a bottleneck. We're on track to meet the milestone, though."
-      },
-      {
-        accent: "British English (London)",
-        speakerBio: "Fatima, Engineering Manager from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m09_l01_accent_uk.mp3",
-        transcript: "Right, an update. We were finishing the final tickets for the release, but we've fallen a bit behind schedule. I'll send out a full status report."
-      },
-      {
-        accent: "German English (Berlin)",
-        speakerBio: "Jürgen, Team Lead from Berlin",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m09_l01_accent_de.mp3",
-        transcript: "So, the update is that we have a blocker. We were testing the release when we found a critical issue. So, the milestone is at risk."
-      }
-    ]
+    didYouKnow: "In Agile development, progress is often visualized with a 'burndown chart'. This is a graph that shows the amount of work remaining on a project over time. A good burndown chart shows the team consistently 'burning down' the work and on track to meet the milestone."
 };

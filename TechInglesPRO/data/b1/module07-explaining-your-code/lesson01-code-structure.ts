@@ -66,7 +66,7 @@ export const lesson01: Lesson = {
       text: `// BEFORE: A large, hard-to-read function
 function processUserData(user, orderData, countryCode) {
     if (!user || !orderData) {
-        console.error("Invalid data");
+
         return null;
     }
     let total = 0;
@@ -85,7 +85,7 @@ function processUserData(user, orderData, countryCode) {
         totalPrice: taxedTotal.toFixed(2),
         currency: countryCode === 'US' ? 'USD' : 'EUR'
     };
-    console.log("Processed:", result);
+
     return result;
 }
 
@@ -125,7 +125,7 @@ function getTaxRate(countryCode) {
  */
 function processUserData(user, orderData, countryCode) {
     if (!isDataValid(user, orderData)) {
-        console.error("Invalid data provided to processUserData.");
+
         return null;
     }
 
@@ -139,7 +139,6 @@ function processUserData(user, orderData, countryCode) {
         currency: countryCode === 'US' ? 'USD' : 'EUR'
     };
 
-    console.log("Processed:", result);
     return result;
 }`,
       comprehensionQuestions: [

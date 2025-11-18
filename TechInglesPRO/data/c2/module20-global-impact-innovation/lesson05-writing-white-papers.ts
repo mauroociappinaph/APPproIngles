@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson05: Lesson = {
     title: "Writing White Papers & Tech Manifestos",
@@ -47,13 +47,5 @@ export const lesson05: Lesson = {
     compoundWords: [
         { item: "paradigm shift", explanation: "(Recycled) A fundamental change in approach or underlying assumptions.", example: "Our white paper describes an impending paradigm shift." }
     ],
-    didYouKnow: "Many of the most influential ideas in tech were introduced via manifestos. 'A Cypherpunk's Manifesto' (1993) anticipated the need for privacy-enhancing technologies like cryptocurrencies, and 'The Cluetrain Manifesto' (1999) predicted the impact of the internet on the relationship between businesses and consumers.",
-    readingActivity: {
-        title: "Reading: A Tech Manifesto",
-        text: "**The Manifesto for Sustainable Software**\n\nFor too long, our industry has prioritized speed and features above all else. This paper **argues that** this approach is unsustainable. The result is a digital world of bloated, inefficient, and insecure software.\n\nOur vision **is one of a** more responsible and durable digital future. We **call for** a new paradigm: 'Software Craftsmanship'. This is not an incremental change, but a fundamental shift in our values. The evidence is clear: well-crafted, efficient software is not only better for our users, but also for our planet. We invite you to join us in building this future.",
-        comprehensionQuestions: [
-            { question: "What does the manifesto argue is the problem with the current approach?", answer: "That it prioritizes speed and features, leading to inefficient and insecure software." },
-            { question: "What is the new paradigm the manifesto calls for?", answer: "'Software Craftsmanship'." }
-        ]
-    }
+    didYouKnow: "Many of the most influential ideas in tech were introduced via manifestos. 'A Cypherpunk's Manifesto' (1993) anticipated the need for privacy-enhancing technologies like cryptocurrencies, and 'The Cluetrain Manifesto' (1999) predicted the impact of the internet on the relationship between businesses and consumers."
 };

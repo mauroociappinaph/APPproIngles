@@ -22,12 +22,7 @@ export const lesson03: Lesson = {
     speaking: "Read this sentence aloud: 'I think that this method is better than the other one.'",
     speakingPracticeMode: 'feedback',
     phrasalVerbs: [],
-    compoundWords: [],
-    pronunciationClinic: {
-        title: "Practicing /θ/ and /ð/",
-        explanation: "Let's practice some common words.",
-        examples: [
-            { term: "Voiceless /θ/", phonetic: "think, through, thank, path, method", tip: "Think of it as a 'soft' sound with only air." },
+    didYouKnow: "The field of computer science progressed rapidly after World War II. The transistor (1947) and integrated circuit (1958) revolutionized computing and led to the modern tech industry. The field of computer science progressed rapidly after World War II. The transistor (1947) and integrated circuit (1958) revolutionized computing and led to the modern tech industry. The field of computer science progressed rapidly after World War II. The transistor (1947) and integrated circuit (1958) revolutionized computing and led to the modern tech industry. Practicing /θ/ and /ð/ Let's practice some common words. Voiceless /θ/",
             { term: "Voiced /ð/", phonetic: "this, that, the, they, them, with, another", tip: "Feel the vibration in your throat when you make this sound." }
         ]
     },

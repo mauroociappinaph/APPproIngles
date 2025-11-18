@@ -36,13 +36,7 @@ export const lesson01: Lesson = {
         { item: "data privacy", explanation: "La protección de los datos personales frente a un uso indebido.", example: "Data privacy is a fundamental right." },
         { item: "user consent", explanation: "El permiso explícito de un usuario.", example: "We cannot process the data without user consent." }
     ],
-    didYouKnow: "'Anonymization' is harder than it sounds. Simply removing names isn't enough. In 2006, Netflix released an 'anonymized' dataset of movie ratings for a competition. Researchers were able to 'de-anonymize' some users by cross-referencing the Netflix ratings with public ratings on the IMDb website.",
-    globalAccentLab: [
-      {
-        accent: "American English (US)",
-        speakerBio: "Cynthia, Legal Counsel from Washington D.C.",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m19_l01_accent_us.mp3",
-        transcript: "User consent must be explicitly obtained. All data is to be handled in compliance with privacy regulations. Users can opt out at any time."
+    didYouKnow: "'Anonymization' is harder than it sounds. Simply removing names isn't enough. In 2006, Netflix released an 'anonymized' dataset of movie ratings for a competition. Researchers were able to 'de-anonymize' some users by cross-referencing the Netflix ratings with public ratings on the IMDb website. American English (US) Cynthia, Legal Counsel from Washington D.C. https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m19_l01_accent_us.mp3 User consent must be explicitly obtained. All data is to be handled in compliance with privacy regulations. Users can opt out at any time.",
       },
       {
         accent: "British English (UK)",

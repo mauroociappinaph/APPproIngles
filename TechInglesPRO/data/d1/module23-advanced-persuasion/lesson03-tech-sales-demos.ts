@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson03: Lesson = {
     title: "Tech Sales & International Product Demos",
@@ -50,11 +50,7 @@ export const lesson03: Lesson = {
         { item: "sales pitch", explanation: "A talk or presentation that aims to persuade someone to buy something.", example: "I need to practice my sales pitch before the meeting." },
         { item: "pitch deck", explanation: "A brief presentation, often created using PowerPoint, Keynote, or Google Slides, used to provide a quick overview of your business plan.", example: "The pitch deck should be visual and to the point." },
     ],
-    didYouKnow: "A common sales technique is 'SPIN Selling': Situation, Problem, Implication, Need-payoff. You ask questions to understand the client's Situation, identify their Problems, explore the Implications of those problems, and then show how your product meets their Needs (the Need-payoff).",
-    functionalChunks: {
-        title: "Functional Chunks: The Perfect Pitch",
-        chunks: [
-            { chunk: "I understand your main challenge is [problem].", usage: "To show you've listened and understand their pain point." },
+    didYouKnow: "A common sales technique is 'SPIN Selling': Situation, Problem, Implication, Need-payoff. You ask questions to understand the client's Situation, identify their Problems, explore the Implications of those problems, and then show how your product meets their Needs (the Need-payoff). Functional Chunks: The Perfect Pitch I understand your main challenge is [problem].",
             { chunk: "Our solution directly addresses this by...", usage: "To connect your product to their problem." },
             { chunk: "What this means for you is...", usage: "To translate a feature into a direct benefit for the client." },
             { chunk: "Unlike other solutions, we offer...", usage: "To highlight your unique selling proposition (USP)." },

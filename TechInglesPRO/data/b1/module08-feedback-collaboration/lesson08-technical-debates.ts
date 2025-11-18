@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson08: Lesson = {
     title: "Technical Debates & Argumentation",
@@ -55,11 +55,7 @@ export const lesson08: Lesson = {
         { item: "common ground", explanation: "A shared opinion or interest that can be the basis for an agreement.", example: "Let's find some common ground before we get into the details." },
         { item: "devil's advocate", explanation: "A person who expresses a contentious opinion in order to provoke debate or test the strength of the opposing arguments.", example: "Let me play devil's advocate for a moment. What if our data structure changes?" }
     ],
-    didYouKnow: "A famous, and often humorous, 'holy war' in programming is the debate between using tabs or spaces for indentation. While it seems trivial, it highlights how developers can have strong opinions on practices that affect code readability and consistency. Most modern style guides now recommend spaces to ensure code looks the same on every computer.",
-    functionalChunks: {
-        title: "Functional Chunks: Structuring a Technical Argument",
-        chunks: [
-            { chunk: "From my perspective, the main advantage is...", usage: "To clearly state your opinion and its primary benefit." },
+    didYouKnow: "A famous, and often humorous, 'holy war' in programming is the debate between using tabs or spaces for indentation. While it seems trivial, it highlights how developers can have strong opinions on practices that affect code readability and consistency. Most modern style guides now recommend spaces to ensure code looks the same on every computer. Functional Chunks: Structuring a Technical Argument From my perspective, the main advantage is...",
             { chunk: "I see your point about [topic], but have we considered...", usage: "To politely acknowledge a counter-argument before introducing your own point." },
             { chunk: "The trade-off we're making is between [X] and [Y].", usage: "To frame the decision as a choice between two competing values." },
             { chunk: "My primary concern with that approach is...", usage: "To politely state your main reservation about another idea." },

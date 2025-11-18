@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson07: Lesson = {
     title: "UX Feedback & Reporting",
@@ -55,22 +55,5 @@ export const lesson07: Lesson = {
         { item: "user journey map", explanation: "A visualization of the process that a person goes through in order to accomplish a goal, showing their steps, feelings, and pain points.", example: "The user journey map showed that the biggest frustration was during the checkout process." },
         { item: "feedback form", explanation: "A form for collecting user feedback.", example: "Please include a link to the feedback form in the email." }
     ],
-    didYouKnow: "Basic UX skills are highly valuable for developers. They enable you to build a better professional profile for international teams, showing that you think not just about code, but also about the end-user's experience.",
-    readingActivity: {
-      title: "Reading: A UX Mini-Report Template",
-      text: "**UX Feedback Summary**\n\n**Feature**: [Name of the Feature]\n**Method**: User Survey (25 Participants)\n\n**Key Findings**:\n1. **Positive Feedback**: 80% of users found the new design 'clean and modern'.\n2. **Main Pain Point**: 60% of users struggled to find the 'Export Data' button.\n3. **Key User Quote**: 'I like the new look, but I couldn't figure out how to get my data out.'\n\n**Recommendation**: Make the 'Export Data' button more prominent.",
-      comprehensionQuestions: [
-        { question: "What was the main problem users had?", answer: "They struggled to find the 'Export Data' button." },
-        { question: "What was the recommendation?", answer: "To make the 'Export Data' button more prominent." }
-      ]
-    },
-    listeningActivity: {
-        title: "Listening: A User Survey Call",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m08_l07_listening.mp3",
-        transcript: "Interviewer: 'Thanks for testing the prototype. Overall, what are your thoughts?'\nUser: 'Um, it looks nice, but I found it a bit confusing. I was looking for the search bar, but I couldn't find it. That was my main pain point.'",
-        comprehensionQuestions: [
-            { question: "What was the user's main pain point?", answer: "He couldn't find the search bar." },
-            { question: "What was his overall impression?", answer: "He thought it looked nice but was a bit confusing." }
-        ]
-    },
+    didYouKnow: "Basic UX skills are highly valuable for developers. They enable you to build a better professional profile for international teams, showing that you think not just about code, but also about the end-user's experience."
 };

@@ -28,27 +28,5 @@ export const lesson05: Lesson = {
       { item: "kick off", explanation: "(Informal) Iniciar un proceso.", example: "Pushing code to the main branch will kick off the CI pipeline." },
       { item: "roll back", explanation: "(Recycled) Revertir a una versión anterior.", example: "If the deployment fails, the pipeline will automatically roll back the changes." },
     ],
-    compoundWords: [
-        { item: "build process", explanation: "La serie de pasos que convierten el código fuente en un software ejecutable.", example: "Our build process is managed by Jenkins." }
-    ],
-    globalAccentLab: [
-      {
-        accent: "American English (Seattle)",
-        speakerBio: "Michelle, DevOps Engineer from Seattle",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m07_l05_accent_us.mp3",
-        transcript: "In our SDLC, once the code is committed, a new build is kicked off in the CI pipeline. Then it's deployed to staging."
-      },
-      {
-        accent: "British English (London)",
-        speakerBio: "Simon, Engineering Manager from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m07_l05_accent_uk.mp3",
-        transcript: "So, our process is that the code is reviewed, then it's merged, and then the CD pipeline is triggered. After that, it's deployed to production."
-      },
-      {
-        accent: "German English (Berlin)",
-        speakerBio: "Ute, QA Engineer from Berlin",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m07_l05_accent_de.mp3",
-        transcript: "Our pipeline is fully automated. First, the tests are run. If they are passed, the new code is deployed."
-      }
-    ]
+    didYouKnow: "The software development lifecycle (SDLC) evolved from hardware manufacturing processes. NASA's Apollo program popularized structured development methodologies. The software development lifecycle (SDLC) evolved from hardware manufacturing processes. NASA's Apollo program popularized structured development methodologies. The software development lifecycle (SDLC) evolved from hardware manufacturing processes. NASA's Apollo program popularized structured development methodologies. build process",
 };

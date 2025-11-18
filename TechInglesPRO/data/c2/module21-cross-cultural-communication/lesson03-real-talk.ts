@@ -50,32 +50,7 @@ export const lesson03: Lesson = {
         { item: "gut feeling", explanation: "An instinct or intuition.", example: "My gut feeling is that the problem isn't in the database." },
         { item: "quick sync", explanation: "A short, informal meeting.", example: "Let's have a quick sync to discuss this." }
     ],
-    didYouKnow: "Using 'filler' words like 'um' and 'you know' is not necessarily a sign of a bad speaker. In moderation, they are a natural part of spontaneous speech and can make a speaker sound more human and relatable. Overusing them, however, can make a speaker sound unconfident or unprepared.",
-    globalAccentLab: [
-      {
-        accent: "American English (US)",
-        speakerBio: "Jen, Developer from California",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m21_l03_accent_us.mp3",
-        transcript: "So, like, I ran into this super weird bug. I'm not totally sure, but, uh, my gut feeling is that it's a race condition. What's your take?"
-      },
-      {
-        accent: "British English (UK)",
-        speakerBio: "Paul, Developer from Manchester",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m21_l03_accent_uk.mp3",
-        transcript: "Right, so I've been looking at this ticket. And, well, I don't think that's quite right. Actually, I think the problem's in the config. Let me get back to you."
-      },
-      {
-        accent: "German English (DE)",
-        speakerBio: "Klaus, Developer from Berlin",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m21_l03_accent_de.mp3",
-        transcript: "Um, sorry, can you run that by me again? I did not catch the last part. So, you think we should just go with this option?"
-      }
-    ],
-    readingActivity: {
-        title: "Reading: Textbook vs. Real Talk",
-        text: "**Textbook Dialogue:**\nAlex: 'Good morning, Ben. I am writing to inform you that I have encountered an issue.'\nBen: 'What is the nature of the issue?'\nAlex: 'The login button is not functioning as expected. I believe it is a bug.'\nBen: 'I see. I will investigate the problem immediately.'\n\n**Authentic Dialogue (Real Talk):**\nAlex: 'Hey Ben, got a sec? I think I ran into a bug.'\nBen: 'Oh yeah? What's up?'\nAlex: 'The login button. It's just... not working. No idea why.'\nBen: 'Hmm, weird. Let me take a look. I'll get back to you.'",
-        comprehensionQuestions: [
-            { question: "What is a more authentic way to say 'I have encountered an issue'?", answer: "'I think I ran into a bug' or 'I found a bug'." },
+    didYouKnow: "Using 'filler' words like 'um' and 'you know' is not necessarily a sign of a bad speaker. In moderation, they are a natural part of spontaneous speech and can make a speaker sound more human and relatable. Overusing them, however, can make a speaker sound unconfident or unprepared. American English (US) Jen, Developer from California https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m21_l03_accent_us.mp3 So, like, I ran into this super weird bug. I'm not totally sure, but, uh, my gut feeling is that it's a race condition. What's your take?",
             { question: "What phrase from the authentic dialogue means 'I will respond to you later'?", answer: "'I'll get back to you'." }
         ]
     }

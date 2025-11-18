@@ -37,25 +37,7 @@ export const lesson02: Lesson = {
         { item: "race condition", explanation: "(Recycled) Un comportamiento indeseable que ocurre cuando un dispositivo o sistema intenta realizar dos o más operaciones al mismo tiempo.", example: "Race conditions are notoriously difficult to debug." },
         { item: "edge case", explanation: "(Recycled) A problem that occurs at an extreme parameter.", example: "The bug is an edge case that only happens when two requests arrive at the exact same microsecond." }
     ],
-    didYouKnow: "A 'race condition' is a real-world programming paradox. The code looks perfectly logical line by line, but because two or more threads are 'racing' to access the same resource (like a variable), the final outcome depends on the unpredictable order in which they run, leading to bugs that are very hard to reproduce.",
-    globalAccentLab: [
-      {
-        accent: "American English (US)",
-        speakerBio: "Ken, Principal Engineer from Seattle",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m15_l02_accent_us.mp3",
-        transcript: "The paradox here is that caching improves performance, but it also introduces the possibility of stale data. The causality is tricky."
-      },
-      {
-        accent: "British English (UK)",
-        speakerBio: "Fiona, Architect from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m15_l02_accent_uk.mp3",
-        transcript: "Your initial premise is flawed. If that were true, it would lead to a self-contradictory state, which we know isn't happening."
-      },
-      {
-        accent: "German English (DE)",
-        speakerBio: "Gunnar, Senior Developer from Hamburg",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m15_l02_accent_de.mp3",
-        transcript: "This is a classic race condition. The problem is caused by two threads trying to write to the same memory. It is a paradox of timing."
+    didYouKnow: "A 'race condition' is a real-world programming paradox. The code looks perfectly logical line by line, but because two or more threads are 'racing' to access the same resource (like a variable), the final outcome depends on the unpredictable order in which they run, leading to bugs that are very hard to reproduce. American English (US) Ken, Principal Engineer from Seattle https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m15_l02_accent_us.mp3 The paradox here is that caching improves performance, but it also introduces the possibility of stale data. The causality is tricky.",
       }
     ],
     readingActivity: {

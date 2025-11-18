@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson03: Lesson = {
     title: "Advanced Logistics & Supply Chain Tech",
@@ -39,13 +39,5 @@ export const lesson03: Lesson = {
         { item: "supply chain", explanation: "The sequence of processes involved in the production and distribution of a commodity.", example: "Visibility is the biggest challenge in a global supply chain." },
         { item: "real-time", explanation: "The actual time during which a process or event occurs.", example: "We provide real-time tracking for all shipments." }
     ],
-    didYouKnow: "Maersk, one of the world's largest shipping companies, co-developed a blockchain-based platform called TradeLens. It aims to create a single, shared view of transactions and shipments for all participants in the supply chain, from freight forwarders to customs authorities, reducing paperwork and improving efficiency.",
-    readingActivity: {
-        title: "Reading: Logistics Dashboard Update",
-        text: "**Shipment ID**: GL-8871\n\n**Status**: In Transit (Delayed)\n\n**Latest Update**: The shipment **is currently experiencing** a delay at the port of Rotterdam due to customs inspections. The location of the container **is tracked** by RFID, and our dashboard shows it has not moved in 12 hours.\n\n**Blockchain Record**: The blockchain record **provides** a full history. It confirms the container **was loaded** in Shanghai on schedule. All previous steps are verified.\n\n**Next Action**: We are monitoring the situation. An automated alert **will be sent** as soon as the status changes.",
-        comprehensionQuestions: [
-            { question: "What is the current status of the shipment?", answer: "In Transit, but delayed." },
-            { question: "What technology is used to track the location of the container?", answer: "RFID (Radio-Frequency Identification)." }
-        ]
-    }
+    didYouKnow: "Maersk, one of the world's largest shipping companies, co-developed a blockchain-based platform called TradeLens. It aims to create a single, shared view of transactions and shipments for all participants in the supply chain, from freight forwarders to customs authorities, reducing paperwork and improving efficiency."
 };

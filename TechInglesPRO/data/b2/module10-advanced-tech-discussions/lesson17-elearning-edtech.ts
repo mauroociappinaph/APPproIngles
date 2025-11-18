@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson17: Lesson = {
     title: "E-learning & EdTech",
@@ -48,13 +48,5 @@ export const lesson17: Lesson = {
         { item: "learning platform", explanation: "An online environment for e-learning.", example: "We are launching our new course on a global learning platform." },
         { item: "course outline", explanation: "A summary of the main points of a course; a syllabus.", example: "The course outline is available on the website." }
     ],
-    didYouKnow: "In EdTech, 'gamification' is the application of game-design elements (like points, badges, and leaderboards) to non-game contexts to increase user engagement. Many learning platforms use gamification to motivate students.",
-    readingActivity: {
-        title: "Reading: Course Syllabus",
-        text: "**Course: Introduction to Python for Data Science**\n\n**Course Description**: This course provides a foundation in Python programming for data analysis.\n\n**Module 1: Python Basics**\n*   **Learning Outcome**: By the end of this module, you **will be able to** write simple Python scripts, understand variables, and use control structures.\n*   **Activities**: First, **watch** the video lectures. Then, **complete** the five coding exercises. Finally, **take** the module quiz.\n\nUpon successful completion of the entire course, you will receive a digital **badge**.",
-        comprehensionQuestions: [
-            { question: "What is the learning outcome for Module 1?", answer: "The learner will be able to write simple Python scripts, understand variables, and use control structures." },
-            { question: "What is the first activity in Module 1?", answer: "To watch the video lectures." }
-        ]
-    }
+    didYouKnow: "In EdTech, 'gamification' is the application of game-design elements (like points, badges, and leaderboards) to non-game contexts to increase user engagement. Many learning platforms use gamification to motivate students."
 };

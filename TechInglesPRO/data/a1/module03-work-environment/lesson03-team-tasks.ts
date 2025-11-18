@@ -51,41 +51,5 @@ export const lesson03: Lesson = {
         { item: "team member", explanation: "Un miembro del equipo.", example: "Each team member has a specific role." },
         { item: "project plan", explanation: "El documento que describe el plan del proyecto.", example: "The PM creates the project plan." }
     ],
-    didYouKnow: "In project management tools like Jira, a 'task' is a specific piece of work. A larger feature, called a 'user story' or 'epic', is often broken down into smaller, concrete 'sub-tasks' that can be assigned to different team members, like 'Create the button component' or 'Write the API endpoint'.",
-    readingActivity: {
-        title: "Reading: Sprint Task List",
-        text: "Here is the plan for this sprint.\n\n- The **designer creates** the new icons.\n- The **developer works** on the backend logic.\n- The **tester checks** the application for bugs.\n- The **PM plans** the next sprint.\n- The **sysadmin deals** with the server update.",
-        comprehensionQuestions: [
-            { question: "What does the designer do?", answer: "The designer creates the new icons." },
-            { question: "Who deals with the server update?", answer: "The sysadmin." }
-        ]
-    },
-    functionalChunks: {
-        title: "Functional Chunks: Describing Roles",
-        chunks: [
-            { chunk: "[Role] is responsible for [verb]-ing...", usage: "To describe a primary responsibility." },
-            { chunk: "The [Role]'s job is to [verb]...", usage: "To state the main function of a role." },
-            { chunk: "He/She [verb]s the...", usage: "A simple way to describe a task." }
-        ]
-    },
-    globalAccentLab: [
-      {
-        accent: "American English (California)",
-        speakerBio: "Laura, Team Lead from San Francisco",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a1_m03_l03_accent_us.mp3",
-        transcript: "So in our team, the PM plans the sprints, the designer makes the mockups, and the tester finds all our bugs."
-      },
-      {
-        accent: "British English (London)",
-        speakerBio: "James, Developer from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a1_m03_l03_accent_uk.mp3",
-        transcript: "Right, so the designer's job is to create the user interface. The sysadmin deals with all the server problems."
-      },
-      {
-        accent: "German English (Berlin)",
-        speakerBio: "Frank, IT Support from Berlin",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a1_m03_l03_accent_de.mp3",
-        transcript: "The QA team is responsible for testing the software. A tester reports the bugs to the developer."
-      }
-    ]
+    didYouKnow: "In project management tools like Jira, a 'task' is a specific piece of work. A larger feature, called a 'user story' or 'epic', is often broken down into smaller, concrete 'sub-tasks' that can be assigned to different team members, like 'Create the button component' or 'Write the API endpoint'."
 };

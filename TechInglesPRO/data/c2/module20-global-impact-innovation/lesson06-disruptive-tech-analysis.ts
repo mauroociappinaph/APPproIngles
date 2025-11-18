@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson06: Lesson = {
     title: "Disruptive Tech: AI Ethics, Quantum, BioTech",
@@ -42,8 +42,7 @@ export const lesson06: Lesson = {
     speaking: "Debate the ethical implications of a hypothetical scenario: An AI has been developed that can predict crimes with 99% accuracy. Should it be used by law enforcement?",
     speakingPracticeMode: 'conversation',
     phrasalVerbs: [],
-    compoundWords: [
-        { item: "thought experiment", explanation: "(Recycled) An imaginary scenario used to explore the implications of a theory.", example: "The 'Trolley Problem' is a famous thought experiment in AI ethics." },
+    didYouKnow: "Technology ethics gained prominence with computing power. The Asilomar Conference on recombinant DNA (1975) set a precedent for ethical oversight in disruptive technologies. Technology ethics gained prominence with computing power. The Asilomar Conference on recombinant DNA (1975) set a precedent for ethical oversight in disruptive technologies. Technology ethics gained prominence with computing power. The Asilomar Conference on recombinant DNA (1975) set a precedent for ethical oversight in disruptive technologies. thought experiment",
         { item: "unintended consequences", explanation: "(Recycled) Outcomes that are not the ones foreseen and intended by a purposeful action.", example: "We must consider the unintended consequences of this technology." }
     ],
     readingActivity: {

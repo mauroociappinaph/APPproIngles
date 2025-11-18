@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson01: Lesson = {
     title: "What is Slang & Should You Use It?",
@@ -28,11 +28,7 @@ export const lesson01: Lesson = {
     speakingPracticeMode: 'conversation',
     phrasalVerbs: [],
     compoundWords: [],
-    didYouKnow: "Slang can be a 'social glue' that helps a close-knit team bond. However, in a diverse, global team, it can be exclusive and create misunderstandings. The safest bet is always to use clear, standard English that everyone can understand.",
-    functionalChunks: {
-        title: "Functional Chunks: How to Ask About Slang Politely",
-        chunks: [
-            { chunk: "Sorry, I'm not familiar with that expression. What does it mean?", usage: "A polite way to ask for a definition." },
+    didYouKnow: "Slang can be a 'social glue' that helps a close-knit team bond. However, in a diverse, global team, it can be exclusive and create misunderstandings. The safest bet is always to use clear, standard English that everyone can understand. Functional Chunks: How to Ask About Slang Politely Sorry, I'm not familiar with that expression. What does it mean?",
             { chunk: "Is that a British/American expression?", usage: "To ask about the origin of a word to better understand its context." },
             { chunk: "I've never heard that before, could you explain?", usage: "Another friendly way to show curiosity and ask for clarification." },
         ]

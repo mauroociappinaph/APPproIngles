@@ -23,12 +23,7 @@ export const lesson02: Lesson = {
     speaking: "Read the following words aloud, focusing on the weak 'uh' sound of the schwa: 'about', 'system', 'developer', 'computer', 'support'.",
     speakingPracticeMode: 'feedback',
     phrasalVerbs: [],
-    compoundWords: [],
-    pronunciationClinic: {
-        title: "Finding the Schwa",
-        explanation: "The schwa appears in unstressed syllables. Learning to identify word stress will help you find the schwa.",
-        examples: [
-            { term: "com-PU-ter", phonetic: "/kəmˈpjuːtər/", tip: "The 'o' and the 'er' are both schwa sounds: /kəmˈpjuːtə/." },
+    didYouKnow: "Most English words contain the 'schwa' sound (ə/uh), which is the most common vowel sound in English and appears in about half of all English syllables. Most English words contain the 'schwa' sound (ə/uh), which is the most common vowel sound in English and appears in about half of all English syllables. Most English words contain the 'schwa' sound (ə/uh), which is the most common vowel sound in English and appears in about half of all English syllables. Finding the Schwa The schwa appears in unstressed syllables. Learning to identify word stress will help you find the schwa. com-PU-ter",
             { term: "su-PPORT", phonetic: "/səˈpɔːrt/", tip: "The 'u' is a schwa sound: /səˈpɔːrt/." },
             { term: "a-GILE", phonetic: "/ˈædʒaɪl/", tip: "The 'i' can become a schwa sound in unstressed contexts: /ˈædʒəl/." }
         ]

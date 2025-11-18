@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson03: Lesson = {
     title: "Stakeholder Communication & Reporting",
@@ -49,11 +49,7 @@ export const lesson03: Lesson = {
         { item: "status report", explanation: "(Recycled) A document that details the progress of a project.", example: "Please find the latest status report attached." },
         { item: "roadmap", explanation: "(Recycled) A visual plan that outlines the vision and direction of a product.", example: "The new request is not on the current product roadmap." }
     ],
-    didYouKnow: "Effective stakeholder communication involves tailoring your message. For executive stakeholders, focus on the 'why' and 'what' (business impact, ROI, risks). For technical stakeholders (like other engineering teams), you can go deeper into the 'how' (the implementation details, the architecture).",
-    functionalChunks: {
-        title: "Functional Chunks: Managing Stakeholder Meetings",
-        chunks: [
-            { chunk: "To bring you up to speed...", usage: "A professional way to start a status update." },
+    didYouKnow: "Effective stakeholder communication involves tailoring your message. For executive stakeholders, focus on the 'why' and 'what' (business impact, ROI, risks). For technical stakeholders (like other engineering teams), you can go deeper into the 'how' (the implementation details, the architecture). Functional Chunks: Managing Stakeholder Meetings To bring you up to speed...",
             { chunk: "The project is currently on track / slightly behind schedule.", usage: "To give a high-level status of the timeline." },
             { chunk: "We've encountered an unexpected issue...", usage: "To introduce a new problem or risk." },
             { chunk: "Our proposed solution is to...", usage: "To present your plan to solve a problem." },

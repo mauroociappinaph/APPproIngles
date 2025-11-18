@@ -43,11 +43,7 @@ export const lesson02: Lesson = {
     compoundWords: [
         { item: "sensitive topic", explanation: "Un tema que necesita ser manejado con cuidado para evitar ofender a la gente.", example: "Performance reviews can be a sensitive topic." },
     ],
-    didYouKnow: "The term 'hedging' comes from horticulture. A 'hedge' is a fence formed by a row of shrubs. In language, you are creating a 'soft barrier' around your statement to make it less direct and confrontational.",
-    functionalChunks: {
-        title: "Functional Chunks: Idiomatic Expressions",
-        chunks: [
-            { chunk: "At the end of the day...", usage: "To mean 'ultimately' or 'in conclusion'." },
+    didYouKnow: "The term 'hedging' comes from horticulture. A 'hedge' is a fence formed by a row of shrubs. In language, you are creating a 'soft barrier' around your statement to make it less direct and confrontational. Functional Chunks: Idiomatic Expressions At the end of the day...",
             { chunk: "On the flip side...", usage: "To introduce a contrasting point of view." },
             { chunk: "By and large...", usage: "To mean 'in general' or 'on the whole'." },
             { chunk: "Let's touch base later.", usage: "To suggest a short, informal meeting or conversation." },

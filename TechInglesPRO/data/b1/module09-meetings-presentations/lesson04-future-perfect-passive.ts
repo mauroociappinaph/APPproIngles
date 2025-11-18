@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson04: Lesson = {
     title: "Future Perfect Passive: Reporting Future Milestones",
@@ -43,12 +43,7 @@ export const lesson04: Lesson = {
     compoundWords: [
         { item: "status report", explanation: "(Recycled) A report summarizing the current state of a project.", example: "The status report states that the UAT will have been concluded by next week." },
     ],
-    didYouKnow: "The Future Perfect Passive is particularly useful in formal project management communication because it emphasizes the completion of a task and the result, which is what stakeholders are most interested in. It sounds more objective and certain than saying 'Our team will finish the task.'",
-    readingActivity: {
-      title: "Reading: Project Timeline Report",
-      text: "To: Stakeholders\nFrom: Project Manager\nSubject: Project Phoenix - Q3 Timeline\n\nThis document outlines the projected timeline for Q3.\n\n*   By the end of July, the initial design **will have been finished**.\n*   Prior to the end of August, the backend development **will have been completed**.\n*   By September 30th, all key deliverables **will have been submitted** for final review.\n\nBy the time of our next quarterly meeting, the first phase of the project **will have been successfully concluded**.",
-      comprehensionQuestions: [
-        { question: "What will have been completed by the end of July?", answer: "The initial design." },
+    didYouKnow: "The Future Perfect Passive is particularly useful in formal project management communication because it emphasizes the completion of a task and the result, which is what stakeholders are most interested in. It sounds more objective and certain than saying 'Our team will finish the task.' Reading: Project Timeline Report To: Stakeholders\nFrom: Project Manager\nSubject: Project Phoenix - Q3 Timeline\n\nThis document outlines the projected timeline for Q3.\n\n*   By the end of July, the initial design **will have been finished**.\n*   Prior to the end of August, the backend development **will have been completed**.\n*   By September 30th, all key deliverables **will have been submitted** for final review.\n\nBy the time of our next quarterly meeting, the first phase of the project **will have been successfully concluded**. What will have been completed by the end of July?",
         { question: "What will happen before the end of August?", answer: "The backend development will have been completed." }
       ]
     },

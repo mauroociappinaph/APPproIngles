@@ -28,11 +28,7 @@ export const lesson02: Lesson = {
     compoundWords: [
         { item: "retainer agreement", explanation: "A contract where a client pays a consultant a regular fee in advance to have their services on-call.", example: "We have a retainer agreement for ongoing maintenance." },
     ],
-    didYouKnow: "Many successful freelancers and consultants move from hourly billing to 'value-based pricing'. Instead of charging for your time, you charge based on the value you deliver to the client's business. This requires a strong proposal that clearly connects your deliverables to the client's business goals (e.g., 'This feature will increase your revenue by an estimated X%').",
-    functionalChunks: {
-        title: "Functional Chunks: Securing a Consulting Gig",
-        chunks: [
-            { chunk: "Based on our conversation, my understanding is that you need...", usage: "To start a proposal by confirming you understand the client's problem." },
+    didYouKnow: "Many successful freelancers and consultants move from hourly billing to 'value-based pricing'. Instead of charging for your time, you charge based on the value you deliver to the client's business. This requires a strong proposal that clearly connects your deliverables to the client's business goals (e.g., 'This feature will increase your revenue by an estimated X%'). Functional Chunks: Securing a Consulting Gig Based on our conversation, my understanding is that you need...",
             { chunk: "I propose a solution where we...", usage: "To introduce your proposed plan." },
             { chunk: "The key deliverables will be...", usage: "To clearly state what the client will receive." },
             { chunk: "My fee for this scope of work is...", usage: "To state your price clearly." },

@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson04: Lesson = {
     title: "Strategic Metaphors in Tech & Business",
@@ -46,11 +46,7 @@ export const lesson04: Lesson = {
     speakingPracticeMode: 'conversation',
     phrasalVerbs: [],
     compoundWords: [],
-    didYouKnow: "The 'technical debt' metaphor was coined by Ward Cunningham (one of the authors of the Agile Manifesto). He explained that a little debt speeds up development, but you have to pay it back. If you don't, the 'interest' (the extra effort needed to make changes) can cripple the project.",
-    functionalChunks: {
-        title: "Functional Chunks: Explaining with Metaphors",
-        chunks: [
-            { chunk: "The best way to think about this is like...", usage: "To introduce a metaphor or analogy." },
+    didYouKnow: "The 'technical debt' metaphor was coined by Ward Cunningham (one of the authors of the Agile Manifesto). He explained that a little debt speeds up development, but you have to pay it back. If you don't, the 'interest' (the extra effort needed to make changes) can cripple the project. Functional Chunks: Explaining with Metaphors The best way to think about this is like...",
             { chunk: "A good analogy for this is...", usage: "A more formal way to introduce a comparison." },
             { chunk: "Essentially, it's like [simple comparison].", usage: "To boil down a complex idea to a simple metaphor." }
         ]

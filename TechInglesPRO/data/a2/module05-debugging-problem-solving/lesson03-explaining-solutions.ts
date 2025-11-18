@@ -28,7 +28,11 @@ export const lesson03: Lesson = {
         { item: "sort out", explanation: "Resolver un problema o poner algo en orden.", example: "I sorted out the issue with a new commit." },
         { item: "roll back", explanation: "Revertir a una versión anterior.", example: "The changes didn't work, so we had to roll back the commit." },
     ],
-    compoundWords: [
+    didYouKnow:
+    "The software development lifecycle (SDLC) evolved from hardware manufacturing processes. NASA's Apollo program popularized structured development methodologies.",
+    "The software development lifecycle (SDLC) evolved from hardware manufacturing processes. NASA's Apollo program popularized structured development methodologies.",
+    "The software development lifecycle (SDLC) evolved from hardware manufacturing processes. NASA's Apollo program popularized structured development methodologies.",
+  compoundWords: [
         { item: "version control", explanation: "Un sistema para gestionar cambios en el código, como Git.", example: "Thanks to version control, we could see the reason for the change." },
         { item: "test case", explanation: "Un conjunto de condiciones bajo las cuales un tester determina si una aplicación funciona correctamente.", example: "I updated the test case because the requirements changed." }
     ],

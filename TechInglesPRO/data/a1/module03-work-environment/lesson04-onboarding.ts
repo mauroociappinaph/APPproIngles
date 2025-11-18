@@ -54,23 +54,5 @@ export const lesson04: Lesson = {
         { item: "onboarding process", explanation: "The process of integrating a new employee into an organization.", example: "Our onboarding process takes about a week." },
         { item: "welcome kit", explanation: "A package of items given to a new employee.", example: "The welcome kit includes a laptop, a headset, and some company merchandise." }
     ],
-    didYouKnow: "For users, 'onboarding' is the process of guiding them the first time they use an application. Good user onboarding often includes a welcome screen, a short tutorial, and tooltips that explain different parts of the interface. The goal is to help the user understand the product's value quickly.",
-    readingActivity: {
-        title: "Reading: A Welcome Email",
-        text: "Subject: Welcome to the Team!\n\nHi Alex,\n\n**Welcome aboard!** We are all happy to have you with us.\n\nTo get you started, here is a short guide. First, **please set up** your email account. The instructions are in the guide. Then, **log in** to Slack and **introduce** yourself in the #general channel.\n\nIf you have any questions, just ask me or anyone on the team. We're here to help!",
-        comprehensionQuestions: [
-            { question: "What is the first thing Alex needs to do?", answer: "Set up his email account." },
-            { question: "Where should Alex introduce himself?", answer: "In the #general channel on Slack." }
-        ]
-    },
-    functionalChunks: {
-        title: "Functional Chunks: Welcoming a New Colleague",
-        chunks: [
-            { chunk: "Welcome aboard! / Welcome to the team!", usage: "To greet a new member." },
-            { chunk: "We're happy to have you with us.", usage: "To express that you are pleased they have joined." },
-            { chunk: "Let me show you around.", usage: "To offer a tour of the office or digital workspace." },
-            { chunk: "Here is a guide to get you started.", usage: "To provide initial documentation." },
-            { chunk: "If you have any questions, just ask.", usage: "To offer help and support." }
-        ]
-    }
+    didYouKnow: "For users, 'onboarding' is the process of guiding them the first time they use an application. Good user onboarding often includes a welcome screen, a short tutorial, and tooltips that explain different parts of the interface. The goal is to help the user understand the product's value quickly."
 };

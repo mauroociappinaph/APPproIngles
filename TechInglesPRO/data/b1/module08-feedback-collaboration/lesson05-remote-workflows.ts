@@ -53,23 +53,5 @@ export const lesson05: Lesson = {
         { item: "time difference", explanation: "The difference in hours between two time zones.", example: "With a 6-hour time difference, we need to communicate asynchronously." },
         { item: "project board", explanation: "A tool (like Trello or Jira) used to visualize and manage tasks in a workflow.", example: "Please move your ticket to 'In Progress' on the project board." }
     ],
-    didYouKnow: "In programming, 'asynchronous' code is essential for performance. When you make a network request (e.g., to an API), an async function allows the program to continue running other tasks while it waits for the response, preventing the UI from freezing. This is very similar to how async team communication allows work to continue across time zones without waiting for an immediate reply.",
-    readingActivity: {
-        title: "Reading: An Asynchronous Project Update",
-        text: "Hi Team,\n\nHere is an async update on the project board.\n\n@Maria: **Could you please** provide a status update for ticket #123? The deadline is approaching.\n\n@Leo: **Would you mind taking a look** at the new bug report? I have assigned it to you.\n\n@Chen: I have finished my task. I will **hand it off** to you for the next step. Let me know if you have any questions.\n\nThanks everyone. Let's remember to be mindful of the different time zones.",
-        comprehensionQuestions: [
-            { question: "What does the author ask Maria to do?", answer: "To provide a status update for ticket #123." },
-            { question: "Who is the new bug report assigned to?", answer: "It is assigned to Leo." }
-        ]
-    },
-    functionalChunks: {
-        title: "Functional Chunks: Asynchronous Communication",
-        chunks: [
-            { chunk: "Just a friendly reminder...", usage: "A polite way to remind someone about a deadline or task." },
-            { chunk: "No rush on this, but when you have a moment...", usage: "To assign a non-urgent task." },
-            { chunk: "Could you give me a quick update on...?", usage: "To ask for a progress report." },
-            { chunk: "Let me know if you have any blockers.", usage: "To offer help and check for problems." },
-            { chunk: "Thanks for the update!", usage: "A standard, positive reply to a status report." }
-        ]
-    }
+    didYouKnow: "In programming, 'asynchronous' code is essential for performance. When you make a network request (e.g., to an API), an async function allows the program to continue running other tasks while it waits for the response, preventing the UI from freezing. This is very similar to how async team communication allows work to continue across time zones without waiting for an immediate reply."
 };

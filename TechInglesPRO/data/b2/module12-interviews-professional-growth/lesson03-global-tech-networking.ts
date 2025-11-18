@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson03: Lesson = {
     title: "Global Tech Networking",
@@ -48,13 +48,7 @@ export const lesson03: Lesson = {
         { item: "breakout room", explanation: "A separate virtual room for a small group of people during a larger online meeting.", example: "The host is opening the breakout rooms for a networking session." },
         { item: "ice breaker", explanation: "A question or activity to make people feel more comfortable when they first meet.", example: "The moderator started with a fun ice breaker question." }
     ],
-    didYouKnow: "After a networking event, sending a brief, personalized connection request on LinkedIn is a powerful follow-up. Mention something specific you discussed, e.g., 'Hi [Name], it was great chatting with you about [Topic] at the [Event Name] yesterday. I'd love to connect.'",
-    listeningActivity: {
-        title: "Listening: A Networking Event",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b2_m12_l03_listening.mp3",
-        transcript: "Speaker A: 'Hi, I'm Sarah. I'm a frontend developer at TechCorp. What about you?'\nSpeaker B: 'Hey Sarah, I'm Ben. I'm a product manager. It's my first time at this event. So, what do you think of the keynote so far?'",
-        comprehensionQuestions: [
-            { question: "What is Sarah's job?", answer: "She is a frontend developer." },
+    didYouKnow: "After a networking event, sending a brief, personalized connection request on LinkedIn is a powerful follow-up. Mention something specific you discussed, e.g., 'Hi [Name], it was great chatting with you about [Topic] at the [Event Name] yesterday. I'd love to connect.' Listening: A Networking Event https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b2_m12_l03_listening.mp3 Speaker A: 'Hi, I'm Sarah. I'm a frontend developer at TechCorp. What about you?'\nSpeaker B: 'Hey Sarah, I'm Ben. I'm a product manager. It's my first time at this event. So, what do you think of the keynote so far?' What is Sarah's job?",
             { question: "What does Ben ask Sarah to start a conversation?", answer: "He asks what she thinks of the keynote presentation." }
         ]
     },

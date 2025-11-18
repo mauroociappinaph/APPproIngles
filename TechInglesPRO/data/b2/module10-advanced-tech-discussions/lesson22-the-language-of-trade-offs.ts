@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson22: Lesson = {
     title: "The Language of Trade-offs",
@@ -49,11 +49,7 @@ export const lesson22: Lesson = {
         { item: "cost-benefit analysis", explanation: "A process by which business decisions are analyzed. The benefits are summed and then the costs associated are subtracted.", example: "A proper cost-benefit analysis will help us make the right decision." },
         { item: "long-term vs. short-term", explanation: "A common framework for analyzing trade-offs, comparing immediate gains with future consequences.", example: "This is a classic long-term vs. short-term trade-off." }
     ],
-    didYouKnow: "The CAP Theorem in distributed systems is a famous technical trade-off. It states that it is impossible for a distributed data store to simultaneously provide more than two out of the following three guarantees: Consistency, Availability, and Partition tolerance. You are forced to make a compromise and choose which two are most important for your system.",
-    functionalChunks: {
-        title: "Functional Chunks: Discussing Trade-offs",
-        chunks: [
-            { chunk: "The main trade-off here is between [X] and [Y].", usage: "To clearly state the core conflict." },
+    didYouKnow: "The CAP Theorem in distributed systems is a famous technical trade-off. It states that it is impossible for a distributed data store to simultaneously provide more than two out of the following three guarantees: Consistency, Availability, and Partition tolerance. You are forced to make a compromise and choose which two are most important for your system. Functional Chunks: Discussing Trade-offs The main trade-off here is between [X] and [Y].",
             { chunk: "On one hand, [option A] gives us... However, on the other hand, it means...", usage: "To structure a comparison of pros and cons." },
             { chunk: "We have to weigh the pros and cons of each approach.", usage: "To propose a structured analysis." },
             { chunk: "It's a balancing act between [speed] and [reliability].", usage: "To describe the challenge of finding a compromise." },

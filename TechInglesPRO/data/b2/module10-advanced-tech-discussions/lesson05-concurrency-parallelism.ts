@@ -45,25 +45,7 @@ export const lesson05: Lesson = {
     compoundWords: [
         { item: "race condition", explanation: "(Recycled) Un error que ocurre cuando el resultado de un sistema depende de la secuencia o el tiempo de eventos incontrolables.", example: "Without proper locking, we will get a race condition." }
     ],
-    didYouKnow: "A common analogy for a deadlock is two people meeting in a narrow hallway. They both try to step aside to let the other pass, but they end up mirroring each other's movements and get stuck, unable to move forward.",
-    globalAccentLab: [
-      {
-        accent: "American English (California)",
-        speakerBio: "Kyle, Backend Developer from Austin",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b2_m10_l05_accent_us.mp3",
-        transcript: "So, the first thread is waiting for the I/O while the second thread is running its computation. That's concurrency. True parallelism would require multiple cores."
-      },
-      {
-        accent: "British English (London)",
-        speakerBio: "Priya, Developer from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b2_m10_l05_accent_uk.mp3",
-        transcript: "The system crashed because of a deadlock. Two threads were waiting for each other to release a lock, so they were both stuck."
-      },
-      {
-        accent: "German English (Berlin)",
-        speakerBio: "Felix, Engineer from Berlin",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b2_m10_l05_accent_de.mp3",
-        transcript: "Concurrency is when multiple tasks are making progress. But parallelism is when they are running at the exact same time."
+    didYouKnow: "A common analogy for a deadlock is two people meeting in a narrow hallway. They both try to step aside to let the other pass, but they end up mirroring each other's movements and get stuck, unable to move forward. American English (California) Kyle, Backend Developer from Austin https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b2_m10_l05_accent_us.mp3 So, the first thread is waiting for the I/O while the second thread is running its computation. That's concurrency. True parallelism would require multiple cores.",
       }
     ],
     readingActivity: {

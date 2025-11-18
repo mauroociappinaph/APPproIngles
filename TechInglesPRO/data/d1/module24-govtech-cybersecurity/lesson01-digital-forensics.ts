@@ -54,13 +54,5 @@ export const lesson01: Lesson = {
         { item: "data breach", explanation: "An incident where information is stolen or taken from a system without authorization.", example: "The company reported a massive data breach affecting millions of users." },
         { item: "chain of custody", explanation: "The chronological documentation showing the seizure, custody, control, transfer, and analysis of evidence.", example: "We must maintain a strict chain of custody for all digital evidence to ensure it's admissible in court." }
     ],
-    didYouKnow: "A core principle of forensics is 'Locard's exchange principle,' which states that every contact leaves a trace. In digital forensics, this is even more true. Every action a hacker takes—every login, every file access, every command—leaves a 'digital trace' in log files, memory, or network traffic.",
-    readingActivity: {
-        title: "Reading: Digital Forensics Report Summary",
-        text: "**Case ID**: 734-B\n\n**Summary of Findings**:\nForensic analysis of the compromised server was conducted. It was determined that a data breach **occurred** at approximately 02:15 UTC. The server logs from that period **were deleted**. However, trace evidence **was recovered** from a memory dump.\n\nThis evidence shows that the attacker **had already gained** administrative access before they **deleted** the logs. The initial attack vector **is suspected to be** a phishing email. The attacker **must have used** stolen credentials to log in. The sophistication of the tools used suggests a well-organized group.",
-        comprehensionQuestions: [
-            { question: "What happened to the server logs?", answer: "They were deleted." },
-            { question: "What does the report say the attacker 'must have used' to log in?", answer: "Stolen credentials." }
-        ]
-    }
+    didYouKnow: "A core principle of forensics is 'Locard's exchange principle,' which states that every contact leaves a trace. In digital forensics, this is even more true. Every action a hacker takes—every login, every file access, every command—leaves a 'digital trace' in log files, memory, or network traffic."
 };

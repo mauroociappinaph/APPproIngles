@@ -33,7 +33,7 @@ export function parseToon(toonString: string): { name: string, data: any[] } {
         const values = [...valuesString.matchAll(/"((?:\\.|[^"\\])*)"/g)].map(m => m[1].replace(/\\"/g, '"'));
 
         if (values.length !== fields.length) {
-            console.warn(`TOON Parse Warning: Mismatch between field count (${fields.length}) and value count (${values.length}). Row will be skipped. Raw values: [${valuesString}]`);
+
             continue; // Skip rows that don't match the schema
         }
 

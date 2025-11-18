@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson04: Lesson = {
     title: "Structuring Long-Form Technical Presentations",
@@ -48,11 +48,7 @@ export const lesson04: Lesson = {
     compoundWords: [
         { item: "public speaking", explanation: "The act of speaking in front of an audience.", example: "Public speaking can be nerve-wracking, but practice helps." }
     ],
-    didYouKnow: "The 'Rule of Three' is a powerful principle in public speaking. People tend to remember things more easily when they are presented in groups of three. That's why many presentations are structured around three main points.",
-    functionalChunks: {
-        title: "Functional Chunks: Signposting a Presentation",
-        chunks: [
-            { chunk: "The purpose of my talk today is to...", usage: "To state your main objective at the beginning." },
+    didYouKnow: "The 'Rule of Three' is a powerful principle in public speaking. People tend to remember things more easily when they are presented in groups of three. That's why many presentations are structured around three main points. Functional Chunks: Signposting a Presentation The purpose of my talk today is to...",
             { chunk: "This is important because...", usage: "To explain the relevance of your topic to the audience." },
             { chunk: "So, that covers [Topic A]. Now, let's turn to [Topic B].", usage: "To make a clear transition between two points." },
             { chunk: "Does anyone have any questions on that before I move on?", usage: "To check for understanding before changing topics." },

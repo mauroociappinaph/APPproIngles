@@ -25,13 +25,7 @@ export const lesson02: Lesson = {
     speaking: "Correct the following sentence: 'I can't assist to the meeting because I have to realize a very sensitive task.'",
     speakingPracticeMode: 'feedback',
     phrasalVerbs: [],
-    compoundWords: [],
-    globalAccentLab: [
-      {
-        accent: "American English (US)",
-        speakerBio: "A native speaker correcting a learner.",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/cc_m02_l02_accent_us.mp3",
-        transcript: "That's a common mistake! You said you couldn't 'assist' the meeting. You should say 'attend'. 'Assist' means 'to help'."
+    didYouKnow: "Technical jargon speeds up communication among experts but can create barriers. Studies show that 'insider language' can improve team productivity by up to 20% when used appropriately. Technical jargon speeds up communication among experts but can create barriers. Studies show that 'insider language' can improve team productivity by up to 20% when used appropriately. Technical jargon speeds up communication among experts but can create barriers. Studies show that 'insider language' can improve team productivity by up to 20% when used appropriately. American English (US) A native speaker correcting a learner. https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/cc_m02_l02_accent_us.mp3 That's a common mistake! You said you couldn't 'assist' the meeting. You should say 'attend'. 'Assist' means 'to help'.",
       },
       {
         accent: "British English (UK)",

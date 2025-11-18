@@ -50,11 +50,7 @@ export const lesson03: Lesson = {
         { item: "threat assessment", explanation: "The process of identifying, analyzing, and evaluating potential security threats.", example: "The security team is conducting a threat assessment." },
         { item: "incident report", explanation: "A formal document that details a security incident, its impact, and the response.", example: "Please fill out the incident report with all the details." }
     ],
-    didYouKnow: "Many cybersecurity teams conduct 'threat simulation' or 'red team vs. blue team' exercises. The 'red team' (attackers) tries to find and exploit vulnerabilities, while the 'blue team' (defenders) tries to detect and stop them. It's a way to practice incident response in a controlled environment.",
-    functionalChunks: {
-        title: "Functional Chunks: Responding to a Cyber Incident",
-        chunks: [
-            { chunk: "We have a confirmed security breach.", usage: "To formally declare an incident." },
+    didYouKnow: "Many cybersecurity teams conduct 'threat simulation' or 'red team vs. blue team' exercises. The 'red team' (attackers) tries to find and exploit vulnerabilities, while the 'blue team' (defenders) tries to detect and stop them. It's a way to practice incident response in a controlled environment. Functional Chunks: Responding to a Cyber Incident We have a confirmed security breach.",
             { chunk: "The initial vector appears to be...", usage: "To state the suspected cause of the attack." },
             { chunk: "Our top priority is to contain the threat.", usage: "To state the immediate objective of the response team." },
             { chunk: "According to our protocol, the next step is to...", usage: "To refer to the established response plan." },

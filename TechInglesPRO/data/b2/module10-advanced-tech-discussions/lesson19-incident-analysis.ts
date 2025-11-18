@@ -50,11 +50,7 @@ export const lesson19: Lesson = {
         { item: "blameless culture", explanation: "A work environment where the focus is on fixing systemic problems, not on blaming individuals.", example: "A blameless culture is essential for effective post-mortems." },
         { item: "action item", explanation: "A discrete task that must be accomplished, usually arising from a meeting.", example: "Let's create an action item to improve our monitoring." }
     ],
-    didYouKnow: "The concept of 'counterfactual thinking' is a key part of human learning and regret. It's the mental process of imagining 'what if' scenarios. In engineering, a blameless post-mortem formalizes this process to improve systems, not just feel bad about mistakes.",
-    functionalChunks: {
-        title: "Functional Chunks: Narrating & Analyzing Incidents",
-        chunks: [
-            { chunk: "I believe the issue is related to database latency rather than front-end errors.", usage: "To defend a hypothesis about a problem's root cause." },
+    didYouKnow: "The concept of 'counterfactual thinking' is a key part of human learning and regret. It's the mental process of imagining 'what if' scenarios. In engineering, a blameless post-mortem formalizes this process to improve systems, not just feel bad about mistakes. Functional Chunks: Narrating & Analyzing Incidents I believe the issue is related to database latency rather than front-end errors.",
             { chunk: "Yesterday, the API was down for two hours due to a DNS misconfiguration.", usage: "To narrate a complex past event with a clear cause." }
         ]
     },

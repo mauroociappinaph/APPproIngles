@@ -48,33 +48,5 @@ export const lesson01: Lesson = {
         { item: "stand-up", explanation: "A short, daily meeting to synchronize the team.", example: "Our stand-up is at 9 AM." },
         { item: "time tracker", explanation: "A tool to record the time you spend on tasks.", example: "I forgot to start my time tracker." }
     ],
-    didYouKnow: "A 'blocker' in a stand-up is a critical concept. In technical terms, a blocker is anything that prevents a process from continuing. This could be a 'blocking' line of code that stops other code from executing, or a network request that 'blocks' the user interface from updating.",
-    readingActivity: {
-        title: "Reading: Meeting Action Items",
-        text: "Summary of today's meeting:\n\n*   **Plan**: We **are going to** start the new feature next week. The agenda is already set.\n*   **Maria's Task**: Maria finished her ticket. She **is going to** work on the documentation now.\n*   **Leo's Task**: Leo has a blocker. He needs the API key. Sarah said, 'I **will** send it to you after the meeting.'\n*   **Action Item**: The main action item is for everyone to review the new design proposal.",
-        comprehensionQuestions: [
-            { question: "What is Maria going to work on now?", answer: "She is going to work on the documentation." },
-            { question: "Who will send the API key to Leo?", answer: "Sarah will send it." }
-        ]
-    },
-    globalAccentLab: [
-      {
-        accent: "American English (California)",
-        speakerBio: "Kevin, Developer from San Francisco",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a2_m06_l01_accent_us.mp3",
-        transcript: "Morning! So, yesterday I made good progress on my ticket. Today I'm going to finish it. I don't have any blockers."
-      },
-      {
-        accent: "British English (London)",
-        speakerBio: "Fiona, Developer from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a2_m06_l01_accent_uk.mp3",
-        transcript: "Morning all. Yesterday I wrapped up the documentation task. Today I'm going to start on the new API ticket. No blockers for me."
-      },
-      {
-        accent: "German English (Berlin)",
-        speakerBio: "Matthias, Developer from Berlin",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a2_m06_l01_accent_de.mp3",
-        transcript: "Hello. Yesterday I continued my work on the database ticket. Today I will finish it. I have a blocker, I need the new API specification."
-      }
-    ]
+    didYouKnow: "A 'blocker' in a stand-up is a critical concept. In technical terms, a blocker is anything that prevents a process from continuing. This could be a 'blocking' line of code that stops other code from executing, or a network request that 'blocks' the user interface from updating."
 };

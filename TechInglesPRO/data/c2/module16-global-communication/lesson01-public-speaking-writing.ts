@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson01: Lesson = {
     title: "Public Speaking & Corporate Storytelling",
@@ -49,11 +49,7 @@ export const lesson01: Lesson = {
     compoundWords: [
         { item: "speaking slot", explanation: "El tiempo asignado para tu charla en un evento.", example: "I got a 30-minute speaking slot at the conference." }
     ],
-    didYouKnow: "The 'Rule of Three' is a powerful principle in public speaking because the human brain is good at recognizing and remembering patterns of three. It feels complete and satisfying. Many famous quotes and marketing slogans use it, like 'Veni, vidi, vici' (I came, I saw, I conquered) or 'Just Do It'.",
-    functionalChunks: {
-        title: "Functional Chunks: Inspirational Speaking",
-        chunks: [
-            { chunk: "We are at a pivotal moment...", usage: "To create a sense of importance and urgency." },
+    didYouKnow: "The 'Rule of Three' is a powerful principle in public speaking because the human brain is good at recognizing and remembering patterns of three. It feels complete and satisfying. Many famous quotes and marketing slogans use it, like 'Veni, vidi, vici' (I came, I saw, I conquered) or 'Just Do It'. Functional Chunks: Inspirational Speaking We are at a pivotal moment...",
             { chunk: "This is not just about [technology]; it's about [human impact].", usage: "To connect a technical topic to a higher purpose." },
             { chunk: "The journey ahead will be challenging, but I am confident that...", usage: "To acknowledge difficulty while inspiring confidence." },
             { chunk: "Let's build the future, together.", usage: "A classic, powerful call to action." }

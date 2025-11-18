@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson12: Lesson = {
     title: "DevOps: Cloud & Serverless",
@@ -50,32 +50,5 @@ export const lesson12: Lesson = {
         { item: "cloud migration", explanation: "El proceso de mover una aplicación o datos a la nube.", example: "The cloud migration project will take six months." },
         { item: "incident response", explanation: "El enfoque de una organización para gestionar las secuelas de un incidente de seguridad o de servicio.", example: "We have a clear incident response plan." }
     ],
-    didYouKnow: "The term 'serverless' can be a bit misleading. There are still servers, but you don't have to manage them. The cloud provider handles all the infrastructure, scaling, and maintenance for you.",
-    readingActivity: {
-        title: "Reading: A Migration Plan",
-        text: "**Cloud Migration Plan: User Service**\n\n1.  **Preparation**: First, a final backup of the on-premise database is made.\n2.  **Downtime Starts**: The service will be taken offline. We expect 30 minutes of downtime.\n3.  **Migration**: Then, the data is migrated to the cloud database.\n4.  **Deployment**: The new version of the service, configured for the cloud, is deployed.\n5.  **Testing**: Finally, the team runs a health check. If any critical incident occurs, we will roll back to the on-premise system.",
-        comprehensionQuestions: [
-            { question: "What is the first step of the migration?", answer: "To make a final backup of the database." },
-            { question: "What happens if a critical incident occurs during the process?", answer: "The team will roll back to the on-premise system." }
-        ]
-    },
-    listeningActivity: {
-        title: "Listening: An Incident Response Call",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b2_m10_l12_listening.mp3",
-        transcript: "Okay team, we have an incident. The monitoring system shows that the main server went down two minutes ago. This is causing downtime for all users. I'm starting the incident response protocol now. Maria, can you check the deployment logs? Tom, let's prepare the rollback.",
-        comprehensionQuestions: [
-            { question: "What is the incident?", answer: "The main server went down." },
-            { question: "What is the speaker's first action?", answer: "He is starting the incident response protocol." }
-        ]
-    },
-    functionalChunks: {
-        title: "Functional Chunks: Managing Migrations & Incidents",
-        chunks: [
-            { chunk: "The first step of the migration is...", usage: "To start explaining a plan." },
-            { chunk: "We need to be prepared for potential downtime.", usage: "To warn about service interruption." },
-            { chunk: "If [X] happens, our contingency plan is to...", usage: "To explain the backup plan for a problem." },
-            { chunk: "We've detected a P[number] incident.", usage: "To formally report a new incident." },
-            { chunk: "The root cause appears to be...", usage: "To state the initial hypothesis about a problem's cause." }
-        ]
-    }
+    didYouKnow: "The term 'serverless' can be a bit misleading. There are still servers, but you don't have to manage them. The cloud provider handles all the infrastructure, scaling, and maintenance for you."
 };

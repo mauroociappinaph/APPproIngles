@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson01: Lesson = {
     title: "Debating Emerging Paradigms",
@@ -40,11 +40,7 @@ export const lesson01: Lesson = {
         { item: "S-curve", explanation: "A pattern of growth in which a new technology is slowly adopted, then experiences rapid growth, and finally matures.", example: "Many technologies follow a classic S-curve of adoption." },
         { item: "tipping point", explanation: "The point at which a series of small changes becomes significant enough to cause a larger, more important change.", example: "We may be at a tipping point for the widespread adoption of AI." }
     ],
-    didYouKnow: "Many technologies follow a classic 'S-curve' of adoption: a slow start (innovators), followed by rapid growth (early adopters/majority), and finally a plateau as the market becomes saturated (late majority/laggards). Identifying where a technology is on its S-curve is key to predicting its future trajectory.",
-    functionalChunks: {
-        title: "Functional Chunks: Communicated Metacognition (Thinking Out Loud)",
-        chunks: [
-            { chunk: "Let me think for a moment...", usage: "To signal you are processing a complex question." },
+    didYouKnow: "Many technologies follow a classic 'S-curve' of adoption: a slow start (innovators), followed by rapid growth (early adopters/majority), and finally a plateau as the market becomes saturated (late majority/laggards). Identifying where a technology is on its S-curve is key to predicting its future trajectory. Functional Chunks: Communicated Metacognition (Thinking Out Loud) Let me think for a moment...",
             { chunk: "My initial thought is..., but if I reflect further...", usage: "To show your thought process and evolution of an idea." },
             { chunk: "I'm trying to reconcile two conflicting ideas here. On one hand..., on the other...", usage: "To articulate and structure your own internal debate." },
             { chunk: "This is a complex issue, so let me try to structure my thoughts.", usage: "To organize your response in real-time." }

@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson04: Lesson = {
     title: "Talking About Past Experiences",
@@ -52,46 +52,6 @@ export const lesson04: Lesson = {
         { item: "career path", explanation: "The progression of your professional life.", example: "I'm looking for a company with a clear career path." }
     ],
     didYouKnow: "When talking about experience in an interview, using the STAR method (Situation, Task, Action, Result) is very effective. You can use the Past Simple to describe the specific 'Situation' and 'Action' you took in a past project.",
-    readingActivity: {
-        title: "Reading: A Professional Bio",
-        text: "Maria is a software developer with five years of experience. She **started** her career at a small startup in 2019. She **worked** there for two years and **learned** a lot about agile development.\n\nSince 2021, she **has worked** at a large tech company. In her current role, she **has focused** on backend development. She **has never worked** with frontend technologies, but she wants to learn. Her biggest achievement was when she **optimized** a database and **improved** performance by 50%.",
-        comprehensionQuestions: [
-            { question: "When did Maria start her career?", answer: "In 2019." },
-            { question: "How long has she worked at her current company?", answer: "Since 2021." }
-        ]
-    },
-    listeningActivity: {
-        title: "Listening: An Interview Question",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a2_m04_l04_listening.mp3",
-        transcript: "Interviewer: 'So, tell me about your previous role. What did you work on at your last company?'\nCandidate: 'At my last company, I worked on the mobile application. I was part of the team that launched the first version.'",
-        comprehensionQuestions: [
-            { question: "What did the candidate work on at his last company?", answer: "The mobile application." },
-            { question: "What team was he part of?", answer: "The team that launched the first version." }
-        ]
-    },
-    pronunciationClinic: {
-        title: "Pronunciation Clinic: Past Tense Endings",
-        explanation: "The '-ed' ending has three different pronunciations: /t/, /d/, and /ɪd/. Let's practice.",
-        examples: [
-            { term: "work**ed**", phonetic: "/wɜːkt/", tip: "Ends with a /t/ sound because 'k' is a voiceless sound." },
-            { term: "learn**ed**", phonetic: "/lɜːnd/", tip: "Ends with a /d/ sound because 'n' is a voiced sound." },
-            { term: "visit**ed**", phonetic: "/ˈvɪzɪtɪd/", tip: "Ends with an /ɪd/ sound because 't' is the final sound of the base verb." }
-        ]
-    },
-    globalAccentLab: [
-      {
-        accent: "American English (US)",
-        speakerBio: "An interviewer from New York.",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a2_m04_l04_accent_us.mp3",
-        transcript: "So your resume says you've worked with Python for three years. Can you tell me about a project you've completed recently?"
-      },
-      {
-        accent: "British English (UK)",
-        speakerBio: "An interviewer from London.",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a2_m04_l04_accent_uk.mp3",
-        transcript: "Right, I see you worked at your last company for four years. What was your greatest achievement during that time?"
-      }
-    ],
     functionalChunks: {
         title: "Functional Chunks: Describing Your Career",
         chunks: [

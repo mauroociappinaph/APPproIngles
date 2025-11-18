@@ -32,12 +32,7 @@ export const lesson02: Lesson = {
         { item: "life-cycle assessment", explanation: "A technique to assess environmental impacts associated with all the stages of a product's life.", example: "The life-cycle assessment shows our product is 90% more sustainable." },
         { item: "regenerative design", explanation: "A process that aims to create systems that restore, renew or revitalize their own sources of energy and materials.", example: "We are moving beyond sustainability towards regenerative design." }
     ],
-    didYouKnow: "The company 'Patagonia' has a 'Worn Wear' program that buys back used Patagonia gear from customers, repairs it, and resells it. This is a real-world example of a circular innovation that extends product life and reduces waste.",
-    readingActivity: {
-        title: "From a Sustainability Report",
-        text: "Our new closed-loop system for electronics manufacturing has shown promising results. Compared to the traditional linear model, our life-cycle assessment indicates a 75% reduction in e-waste. This circular innovation is achieved through a modular design, where components can be easily replaced, repaired, or recycled. This is not just sustainability; it is a step towards truly regenerative design.",
-        comprehensionQuestions: [
-            { question: "What is the percentage reduction in e-waste mentioned?", answer: "A 75% reduction." },
+    didYouKnow: "The company 'Patagonia' has a 'Worn Wear' program that buys back used Patagonia gear from customers, repairs it, and resells it. This is a real-world example of a circular innovation that extends product life and reduces waste. From a Sustainability Report Our new closed-loop system for electronics manufacturing has shown promising results. Compared to the traditional linear model, our life-cycle assessment indicates a 75% reduction in e-waste. This circular innovation is achieved through a modular design, where components can be easily replaced, repaired, or recycled. This is not just sustainability; it is a step towards truly regenerative design. What is the percentage reduction in e-waste mentioned?",
             { question: "What design principle enables this circular innovation?", answer: "A modular design." }
         ]
     },

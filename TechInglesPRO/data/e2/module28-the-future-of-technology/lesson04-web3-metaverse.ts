@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson04: Lesson = {
     title: "The Next Frontier: Web3, DeFi, & the Metaverse",

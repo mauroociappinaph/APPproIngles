@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson03: Lesson = {
     title: "Contributing to Open Source",
@@ -48,11 +48,7 @@ export const lesson03: Lesson = {
         { item: "code of conduct", explanation: "A set of rules for participants in an open-source community.", example: "Make sure you read the code of conduct before contributing." },
         { item: "contributing guidelines", explanation: "A document that explains how to contribute to the project.", example: "The contributing guidelines explain how to set up the project locally." }
     ],
-    didYouKnow: "Many projects have a 'good first issue' label. These are issues specifically chosen by maintainers as being good entry points for new contributors. It's a great way to start your open-source journey!",
-    functionalChunks: {
-        title: "Functional Chunks: Polite OSS Communication",
-        chunks: [
-          { chunk: "I was wondering if...", usage: "A very polite way to introduce a question or request." },
+    didYouKnow: "Many projects have a 'good first issue' label. These are issues specifically chosen by maintainers as being good entry points for new contributors. It's a great way to start your open-source journey! Functional Chunks: Polite OSS Communication I was wondering if...",
           { chunk: "I'd be happy to create a quick PR for this.", usage: "A polite way to offer your help to fix a problem you've found." },
           { chunk: "First of all, thanks for this amazing project.", usage: "A common and friendly way to start a conversation in an OSS issue or discussion." }
         ]

@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson05: Lesson = {
     title: "Circular Economy & Tech Recycling",

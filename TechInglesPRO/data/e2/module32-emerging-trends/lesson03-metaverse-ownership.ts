@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson03: Lesson = {
     title: "The Metaverse and Digital Ownership",
@@ -39,22 +39,5 @@ export const lesson03: Lesson = {
         { item: "virtual world", explanation: "A computer-simulated environment.", example: "Second Life was one of the earliest popular virtual worlds." },
         { item: "user-generated content", explanation: "Content created by users of a platform rather than the platform creators.", example: "The metaverse will be built on user-generated content." }
     ],
-    didYouKnow: "The term 'Metaverse' was coined by Neal Stephenson in his 1992 science fiction novel 'Snow Crash'. It described a persistent, shared virtual space that people could access through goggles and connect to a worldwide fiber-optic network.",
-    readingActivity: {
-      title: "Reading: The Promise of an Open Metaverse",
-      text: "Many companies are building their own 'walled garden' metaverses, where the company controls everything. However, many Web3 proponents advocate for an 'open metaverse' built on decentralized technology. In this vision, users would truly own their digital assets as NFTs and could move them between different virtual worlds. Your avatar, your digital clothes, and your virtual car would not be locked into a single platform. This interoperability is seen as essential for a truly free and creative digital future.",
-      comprehensionQuestions: [
-        { question: "What is a 'walled garden' metaverse?", answer: "One where a single company controls everything." },
-        { question: "What does 'interoperability' mean in this context?", answer: "The ability to move digital assets and avatars between different virtual worlds." }
-      ]
-    },
-    listeningActivity: {
-        title: "Listening: A User's First VR Experience",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/e2_m32_l03_listening.mp3",
-        transcript: "Okay, I'm logging into the virtual world now... Wow. This is incredible. My avatar is right in front of me. The environment is so immersive. I can see other people's avatars walking around. It really feels like I'm in a different place. I just bought a virtual jacket for my avatar using an NFT.",
-        comprehensionQuestions: [
-            { question: "What is the user's first impression of the virtual world?", answer: "He finds it incredible and immersive." },
-            { question: "What did the user buy for his avatar?", answer: "A virtual jacket, using an NFT." }
-        ]
-    }
+    didYouKnow: "The term 'Metaverse' was coined by Neal Stephenson in his 1992 science fiction novel 'Snow Crash'. It described a persistent, shared virtual space that people could access through goggles and connect to a worldwide fiber-optic network."
 };

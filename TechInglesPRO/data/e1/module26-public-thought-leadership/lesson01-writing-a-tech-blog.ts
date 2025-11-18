@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson01: Lesson = {
     title: "Public Thought Leadership & Communication",
@@ -49,13 +49,5 @@ export const lesson01: Lesson = {
     compoundWords: [
         { item: "target audience", explanation: "The particular group of people that a piece of writing or presentation is intended for.", example: "My target audience for this post is senior architects and tech leads." },
     ],
-    didYouKnow: "A popular strategy for creating influential blog posts is the 'Skyscraper Technique'. The idea is to find the best existing article on a topic (the 'skyscraper'), and then write a new one that is significantly better, more comprehensive, and more up-to-date, effectively building a taller skyscraper.",
-    readingActivity: {
-        title: "Reading: A Tech Blog Post Introduction",
-        text: "**Title: Stop Writing Dead Code: An Argument for Proactive Deprecation**\n\nEvery codebase is a graveyard. It's filled with forgotten features, old experiments, and zombie code that no one dares to touch. We treat code as an asset, but what if it's a liability? This is the memorable hook to get you thinking.\n\nMy argument is simple. What emerges from the trend of ever-growing codebases is a clear need for a new engineering discipline: proactive deprecation. It is only by systematically removing old code that we can maintain our velocity and reduce complexity. This post will lay out a practical framework for doing just that.",
-        comprehensionQuestions: [
-            { question: "What is the 'memorable hook' the author uses in the introduction?", answer: "Comparing a codebase to a graveyard and questioning if code is a liability, not an asset." },
-            { question: "What is the main argument or thesis of the blog post?", answer: "That there is a need for a new discipline of 'proactive deprecation' to maintain velocity and reduce complexity." }
-        ]
-    }
+    didYouKnow: "A popular strategy for creating influential blog posts is the 'Skyscraper Technique'. The idea is to find the best existing article on a topic (the 'skyscraper'), and then write a new one that is significantly better, more comprehensive, and more up-to-date, effectively building a taller skyscraper."
 };

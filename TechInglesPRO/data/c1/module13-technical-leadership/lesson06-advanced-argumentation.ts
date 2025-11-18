@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson06: Lesson = {
     title: "Advanced Argumentation & Emphasis",
@@ -41,13 +41,5 @@ export const lesson06: Lesson = {
     speakingPracticeMode: 'feedback',
     phrasalVerbs: [],
     compoundWords: [],
-    didYouKnow: "Cleft sentences are extremely common in spoken English for adding emphasis, but they can sound overly dramatic if used too much in formal writing. They are perfect for presentations and debates.",
-    readingActivity: {
-        title: "Reading: A Formal Debate",
-        text: "Speaker A: 'Our priority must be to ship new features as fast as possible.'\n\nSpeaker B: 'I disagree. **It's the stability of our platform that** we must prioritize. **Never have we** been in a stronger market position, and we risk losing that trust if we ship buggy code.'\n\nSpeaker A: 'But our competitors are moving faster.'\n\nSpeaker B: '**What our competitors do is** less important than what our users need. And **what our users need is** a reliable product. **Not only will a focus on quality** retain our current users, **but it will also** attract new ones who are tired of buggy software.'",
-        comprehensionQuestions: [
-            { question: "What cleft sentence does Speaker B use to state their main priority?", answer: "'It's the stability of our platform that we must prioritize.'" },
-            { question: "What inversion does Speaker B use to add emphasis to their point about the market?", answer: "'Never have we been in a stronger market position...'" }
-        ]
-    }
+    didYouKnow: "Cleft sentences are extremely common in spoken English for adding emphasis, but they can sound overly dramatic if used too much in formal writing. They are perfect for presentations and debates."
 };

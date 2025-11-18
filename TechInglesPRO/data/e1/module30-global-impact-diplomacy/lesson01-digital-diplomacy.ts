@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson01: Lesson = {
     title: "Global Coalitions & Digital Diplomacy",
@@ -39,13 +39,5 @@ export const lesson01: Lesson = {
         { item: "social impact", explanation: "The effect on people and communities that happens as a result of an action or inaction.", example: "We focus on projects with a high potential for social impact." },
         { item: "peace tech", explanation: "Technology that is used to promote peace and prevent conflict.", example: "Our hackathon is focused on developing new peace tech solutions." }
     ],
-    didYouKnow: "The United Nations has a 'Digital Cooperation' roadmap that outlines how the international community can work together to optimize the use of digital technologies and mitigate the risks. It focuses on issues like digital inclusion, human rights, and trust and security.",
-    readingActivity: {
-        title: "Reading: A Global Coalition Proposal",
-        text: "**Project Proposal: The 'Veritas' Initiative**\n\n**Problem**: The spread of digital misinformation is a global threat that erodes trust and fuels conflict. No single organization can solve this alone.\n\n**Solution**: We propose the formation of a global coalition, 'Veritas', a multistakeholder partnership between tech companies, media organizations, and civil society. Our project aims to solve this problem by developing an open-source platform for fact-checking and media literacy.\n\n**Call to Action**: We advocate for a collaborative approach. We invite you to join this coalition and help us build a more informed and peaceful digital world. The impact report from our pilot program shows a 30% reduction in the spread of known false narratives.",
-        comprehensionQuestions: [
-            { question: "What is the problem the 'Veritas' initiative aims to solve?", answer: "The global spread of digital misinformation." },
-            { question: "What is the proposed solution?", answer: "To form a multistakeholder global coalition and develop an open-source platform for fact-checking and media literacy." }
-        ]
-    }
+    didYouKnow: "The United Nations has a 'Digital Cooperation' roadmap that outlines how the international community can work together to optimize the use of digital technologies and mitigate the risks. It focuses on issues like digital inclusion, human rights, and trust and security."
 };

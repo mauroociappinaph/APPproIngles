@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson02: Lesson = {
     title: "Mediating High-Stakes Conflicts",
@@ -50,13 +50,5 @@ export const lesson02: Lesson = {
         { item: "principled negotiation", explanation: "A negotiation strategy that focuses on identifying underlying interests and finding mutual gains.", example: "We should use principled negotiation to resolve this." },
         { item: "no-blame culture", explanation: "A work environment where the focus is on fixing problems, not assigning blame.", example: "A no-blame culture is essential for psychological safety." }
     ],
-    didYouKnow: "The foundation of a 'no-blame culture' is 'psychological safety'—a shared belief that the team is safe for interpersonal risk-taking. It means people feel safe to speak up, disagree, and make mistakes without fear of punishment or humiliation. This is crucial for effective technical debates.",
-    readingActivity: {
-        title: "Reading: A Mediation Dialogue",
-        text: "Manager: 'Okay, I've asked you both here because the debate on Slack was becoming unproductive. I had to step in. I can see the rationale behind both proposals. Let's try to find some common ground.'\n\nEngineer A: 'My approach is the only one that can meet the performance requirements.'\n\nEngineer B: 'But it's impossible to maintain! We'll be creating huge technical debt.'\n\nManager: 'It sounds like we're optimizing for two different things. Both are valid. Let's depersonalize this. Let's call them 'Option A' and 'Option B'. Our shared goal is to build a system that is both fast and maintainable. How can we get the benefits of Option A's performance while incorporating the maintainability of Option B?'",
-        comprehensionQuestions: [
-            { question: "Why did the manager call the meeting?", answer: "Because a debate on Slack was becoming unproductive." },
-            { question: "How does the manager reframe the conflict to be more productive?", answer: "By identifying that they are optimizing for two different valid goals, depersonalizing the approaches as 'Option A' and 'Option B', and focusing on finding a solution that combines the benefits of both." }
-        ]
-    }
+    didYouKnow: "The foundation of a 'no-blame culture' is 'psychological safety'—a shared belief that the team is safe for interpersonal risk-taking. It means people feel safe to speak up, disagree, and make mistakes without fear of punishment or humiliation. This is crucial for effective technical debates."
 };

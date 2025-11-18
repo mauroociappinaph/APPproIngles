@@ -49,21 +49,5 @@ export const lesson04: Lesson = {
         { item: "state management", explanation: "The process of managing the state of an application.", example: "We use Zustand for state management." },
         { item: "data flow", explanation: "The way data moves through an application.", example: "It's important to have a clear and unidirectional data flow." }
     ],
-    didYouKnow: "In frontend frameworks like React, 'state' is the data that determines a component's behavior and rendering. When state changes, the component re-renders. Managing state effectively is one of the most important and challenging parts of building complex frontend applications.",
-    readingActivity: {
-      title: "Reading: State Management Docs",
-      text: "Our application uses a global store for state management. The store **provides** a single source of truth for all shared data.\n\nHere is how it works:\n1. The central store **holds** the application state (e.g., user information).\n2. A component that needs data **gets** it directly from the store.\n3. When a component wants to change the data, it **dispatches** an action.\n4. The store **updates** its state in response to the action.\n\nThis pattern **prevents** 'prop drilling' and makes the data flow more predictable.",
-      comprehensionQuestions: [
-        { question: "What does the store hold?", answer: "The application state." },
-        { question: "What does a component do to change the data?", answer: "It dispatches an action." }
-      ]
-    },
-    functionalChunks: {
-        title: "Functional Chunks: Explaining Architecture",
-        chunks: [
-            { chunk: "The main reason we use [X] is to avoid [Y].", usage: "To state the primary justification for an architectural choice." },
-            { chunk: "This provides us with a single source of truth.", usage: "To state the main benefit of using a global store." },
-            { chunk: "Instead of passing props down, components can...", usage: "To contrast the problem (prop drilling) with the solution." },
-        ]
-    }
+    didYouKnow: "In frontend frameworks like React, 'state' is the data that determines a component's behavior and rendering. When state changes, the component re-renders. Managing state effectively is one of the most important and challenging parts of building complex frontend applications."
 };

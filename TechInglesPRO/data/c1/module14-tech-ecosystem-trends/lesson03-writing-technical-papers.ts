@@ -43,13 +43,5 @@ export const lesson03: Lesson = {
     compoundWords: [
         { item: "white paper", explanation: "An authoritative report or guide that informs readers concisely about a complex issue.", example: "The company published a white paper on the future of AI." }
     ],
-    didYouKnow: "The subjunctive mood ('...that he be present') is much more common in American English than in British English, especially in formal contexts. In British English, it's more common to use a modal verb, like '...that he should be present'.",
-    readingActivity: {
-        title: "Reading: Technical Paper Abstract",
-        text: "This paper proposes a novel architecture for distributed databases. Our **analysis** of current systems reveals a significant bottleneck in data synchronization. It is therefore essential that any new solution **prioritize** consistency without sacrificing performance.\n\nWe recommend that a new consensus algorithm **be developed**. Our **investigation** suggests this is the most promising path forward. The successful **implementation** of such a system would represent a significant contribution to the field.",
-        comprehensionQuestions: [
-            { question: "What does the paper's analysis reveal?", answer: "A significant bottleneck in data synchronization in current systems." },
-            { question: "What is the main recommendation of the paper (using the subjunctive)?", answer: "That a new consensus algorithm be developed." }
-        ]
-    }
+    didYouKnow: "The subjunctive mood ('...that he be present') is much more common in American English than in British English, especially in formal contexts. In British English, it's more common to use a modal verb, like '...that he should be present'."
 };

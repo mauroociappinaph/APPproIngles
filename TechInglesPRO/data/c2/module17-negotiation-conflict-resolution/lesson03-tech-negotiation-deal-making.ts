@@ -39,11 +39,7 @@ export const lesson03: Lesson = {
         { item: "bottom line", explanation: "(Recycled) The final total of an account or the most important fact in a situation.", example: "The bottom line is we cannot go below this price." },
         { item: "middle ground", explanation: "A position of compromise between two different opinions.", example: "Let's try to find some middle ground." }
     ],
-    didYouKnow: "A famous negotiation concept is the 'BATNA' - Best Alternative To a Negotiated Agreement. Before entering a negotiation, you should know what your best option is if you can't reach a deal. This gives you the power to walk away from a bad deal.",
-    functionalChunks: {
-        title: "Functional Chunks: Closing a Deal",
-        chunks: [
-            { chunk: "Our opening proposal is...", usage: "To start the negotiation with your initial offer." },
+    didYouKnow: "A famous negotiation concept is the 'BATNA' - Best Alternative To a Negotiated Agreement. Before entering a negotiation, you should know what your best option is if you can't reach a deal. This gives you the power to walk away from a bad deal. Functional Chunks: Closing a Deal Our opening proposal is...",
             { chunk: "What are your thoughts on these terms?", usage: "To ask for feedback on your proposal." },
             { chunk: "We might have some flexibility on [price], but [timeline] is a firm requirement.", usage: "To indicate where you can and cannot compromise." },
             { chunk: "Can we agree on a compromise?", usage: "To formally suggest finding a middle ground." },

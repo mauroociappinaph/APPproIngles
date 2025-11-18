@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson01: Lesson = {
     title: "Tech Policy Advocacy",
@@ -30,8 +30,7 @@ export const lesson01: Lesson = {
     phrasalVerbs: [
         { item: "call for", explanation: "To publicly demand or ask for something.", example: "We are calling for a moratorium on facial recognition technology." }
     ],
-    compoundWords: [
-        { item: "policy-making", explanation: "The process of formulating policies.", example: "The policy-making process should be transparent and inclusive." },
+    didYouKnow: "Technology ethics gained prominence with computing power. The Asilomar Conference on recombinant DNA (1975) set a precedent for ethical oversight in disruptive technologies. Technology ethics gained prominence with computing power. The Asilomar Conference on recombinant DNA (1975) set a precedent for ethical oversight in disruptive technologies. Technology ethics gained prominence with computing power. The Asilomar Conference on recombinant DNA (1975) set a precedent for ethical oversight in disruptive technologies. policy-making",
         { item: "public interest", explanation: "The welfare of the public.", example: "This regulation is in the public interest." }
     ]
 };

@@ -48,11 +48,7 @@ export const lesson03: Lesson = {
         { item: "one-on-one", explanation: "A meeting between two people, typically a manager and an employee.", example: "I have my weekly one-on-one with my manager this afternoon." },
         { item: "conflict resolution", explanation: "(Recycled) The process of resolving a dispute or disagreement.", example: "Conflict resolution is a crucial skill for any leader." }
     ],
-    didYouKnow: "A powerful coaching framework is GROW: Goal (What do you want?), Reality (Where are you now?), Options (What could you do?), and Will (What will you do?). This simple structure can guide a conversation from a problem to an actionable plan, all driven by the person being coached.",
-    functionalChunks: {
-        title: "Functional Chunks: Coaching & Leading",
-        chunks: [
-            { chunk: "What are your thoughts on how to proceed?", usage: "An open-ended question to empower your team member." },
+    didYouKnow: "A powerful coaching framework is GROW: Goal (What do you want?), Reality (Where are you now?), Options (What could you do?), and Will (What will you do?). This simple structure can guide a conversation from a problem to an actionable plan, all driven by the person being coached. Functional Chunks: Coaching & Leading What are your thoughts on how to proceed?",
             { chunk: "I appreciate the effort you've put into this.", usage: "To give positive feedback and recognition." },
             { chunk: "Let's work together to find a solution.", usage: "A collaborative approach to problem-solving." },
             { chunk: "My door is always open if you want to discuss this further.", usage: "To show that you are available and supportive." },

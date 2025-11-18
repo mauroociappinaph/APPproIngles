@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson13: Lesson = {
     title: "Software Internationalization (i18n)",
@@ -49,13 +49,5 @@ export const lesson13: Lesson = {
         { item: "character encoding", explanation: "A system that pairs characters from a given set with something else, like a sequence of numbers or electrical pulses, to facilitate the storage and transmission of text.", example: "UTF-8 is a common character encoding that supports most languages." },
         { item: "right-to-left (RTL)", explanation: "A writing system where writing starts from the right of the page and continues to the left, like Arabic and Hebrew.", example: "Our CSS needs to support RTL layouts for the Arabic version." }
     ],
-    didYouKnow: "The numbers in 'i18n' and 'l10n' are a type of numeronym. They represent the number of letters between the first and last letter of the word. 'Internationalization' has 'i', then 18 letters, then 'n'.",
-    readingActivity: {
-        title: "Reading: An i18n Bug Report",
-        text: "**Title**: [i18n] Incorrect date format for 'fr-FR' locale\n\n**Description**:\nIn the user dashboard, the date 'December 25, 2024' is displayed.\n\n**Steps to Reproduce**:\n1. Set the application language/locale to French (France).\n2. Navigate to the user dashboard.\n3. Observe the date display.\n\n**Expected Result**:\nThe date should be displayed in the DD/MM/YYYY format, as is standard for the 'fr-FR' locale. e.g., '25/12/2024'.\n\n**Actual Result**:\nThe date is displayed in the American MM/DD/YYYY format.",
-        comprehensionQuestions: [
-            { question: "What is the problem?", answer: "The date format is incorrect for the French locale." },
-            { question: "What is the correct format that is expected?", answer: "The DD/MM/YYYY format." }
-        ]
-    }
+    didYouKnow: "The numbers in 'i18n' and 'l10n' are a type of numeronym. They represent the number of letters between the first and last letter of the word. 'Internationalization' has 'i', then 18 letters, then 'n'."
 };

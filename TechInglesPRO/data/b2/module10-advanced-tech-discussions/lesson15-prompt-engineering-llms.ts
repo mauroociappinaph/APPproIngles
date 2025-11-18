@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson15: Lesson = {
     title: "Prompt Engineering & LLMs",
@@ -46,13 +46,5 @@ export const lesson15: Lesson = {
         { item: "prompt engineering", explanation: "The process of designing and refining prompts to get the best possible output from an AI model.", example: "Prompt engineering is becoming a crucial skill for developers." },
         { item: "zero-shot prompting", explanation: "Asking a model to do a task that it hasn't been explicitly trained on, without giving it any examples.", example: "I used zero-shot prompting to ask the model to write a poem." }
     ],
-    didYouKnow: "Some advanced prompting techniques include 'Chain of Thought' prompting, where you ask the AI to 'think step by step' to solve a problem, which often leads to more accurate results for complex reasoning tasks.",
-    readingActivity: {
-        title: "Reading: A Prompt Engineering Example",
-        text: "## A Basic vs. An Advanced Prompt\n\n**Basic Prompt**:\n'Write a function that sorts a list.'\n\n**Advanced Prompt**:\n'Act as a senior Python developer. Write a function called `sort_users_by_age` that takes a list of user dictionaries as input. Each dictionary has a 'name' (string) and 'age' (integer) key. The function should return the list sorted by age in descending order. Include a docstring to explain what the function does.'",
-        comprehensionQuestions: [
-            { question: "What are two things the advanced prompt includes that the basic prompt does not?", answer: "It specifies a role ('senior Python developer'), a function name, the input structure, the sorting order, and asks for a docstring." },
-            { question: "Why is the advanced prompt better?", answer: "It is much more specific, which will lead to a more accurate and useful output from the AI." }
-        ]
-    }
+    didYouKnow: "Some advanced prompting techniques include 'Chain of Thought' prompting, where you ask the AI to 'think step by step' to solve a problem, which often leads to more accurate results for complex reasoning tasks."
 };

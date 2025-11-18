@@ -52,23 +52,5 @@ export const lesson04: Lesson = {
         { item: "feedback session", explanation: "A meeting specifically for giving and receiving feedback.", example: "Our weekly feedback session is very productive." },
         { item: "peer review", explanation: "Evaluation of a person's work by others in the same field or team.", example: "We do anonymous peer reviews every quarter." }
     ],
-    didYouKnow: "In code reviews, a common format for constructive feedback is the 'Nitpick' prefix. A comment like '[Nitpick]: Could you add a space here?' signals that the suggestion is minor and not a blocker. This helps separate important feedback from small style preferences.",
-    readingActivity: {
-      title: "Reading: Constructive Feedback Email",
-      text: "Hi David,\n\nThanks for sending over the report. I really liked the data visualization; it's very clear. That's some **positive feedback** for you!\n\nI have one small **suggestion** to **improve** the document. **Perhaps you could** add an executive summary at the beginning? It would help the managers understand the key points quickly.\n\nOverall, it's great work. This is just a small **area for improvement**.\n\nBest,\nMaria",
-      comprehensionQuestions: [
-        { question: "What was Maria's positive feedback?", answer: "She liked the data visualization." },
-        { question: "What was her suggestion for improvement?", answer: "To add an executive summary at the beginning." }
-      ]
-    },
-    functionalChunks: {
-        title: "Functional Chunks: Giving Constructive Feedback",
-        chunks: [
-            { chunk: "I really liked how you...", usage: "To start with positive feedback." },
-            { chunk: "What went well was...", usage: "To praise a specific successful outcome." },
-            { chunk: "One thing we could improve is...", usage: "A collaborative way to introduce a point for improvement." },
-            { chunk: "Have you considered [verb]-ing...?", usage: "To suggest an alternative in the form of a question." },
-            { chunk: "Thanks for the feedback. That's a good point.", usage: "A polite and professional way to receive feedback." }
-        ]
-    }
+    didYouKnow: "In code reviews, a common format for constructive feedback is the 'Nitpick' prefix. A comment like '[Nitpick]: Could you add a space here?' signals that the suggestion is minor and not a blocker. This helps separate important feedback from small style preferences."
 };

@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson01: Lesson = {
     title: "Complex Presentations & Product Demos",
@@ -39,13 +39,5 @@ export const lesson01: Lesson = {
         { item: "stage presence", explanation: "(Recycled) The charisma and confidence to command an audience's attention.", example: "A great demo requires excellent stage presence." },
         { item: "live demo", explanation: "A demonstration performed in real-time in front of an audience.", example: "Live demos are risky but can be very powerful." }
     ],
-    didYouKnow: "Steve Jobs was famous for his 'One more thing...' moment in presentations. After appearing to conclude, he would return to the stage to announce a surprise, groundbreaking product. This created incredible drama and made his launches legendary.",
-    readingActivity: {
-        title: "Reading: A Keynote Speech Excerpt",
-        text: "Good morning. We are here today to talk about the future of productivity. For years, the industry has focused on adding more features. But we believe that's the wrong approach.\n\n**What we must focus on is** not more features, but less friction. **It is the seamless user experience that** will define the next generation of software.\n\n**Never before have** we had the technology to make this vision a reality. Let me walk you through what we've built. This is not just another app; it's a new way of working. Our key differentiator is our AI, which learns your workflow and automates the repetitive tasks. The call to action is simple: try it, and experience the future of productivity for yourself.",
-        comprehensionQuestions: [
-            { question: "What does the speaker use a cleft sentence to say the company must focus on?", answer: "Less friction ('What we must focus on is not more features, but less friction')." },
-            { question: "What is the final call to action for the audience?", answer: "To try the product." }
-        ]
-    }
+    didYouKnow: "Steve Jobs was famous for his 'One more thing...' moment in presentations. After appearing to conclude, he would return to the stage to announce a surprise, groundbreaking product. This created incredible drama and made his launches legendary."
 };

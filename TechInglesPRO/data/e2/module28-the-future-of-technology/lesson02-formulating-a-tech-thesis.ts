@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson02: Lesson = {
     title: "Formulating a 'Tech Thesis'",
@@ -37,11 +37,7 @@ export const lesson02: Lesson = {
         { item: "thought experiment", explanation: "An exercise of the imagination used to explore the potential consequences of a principle or theory.", example: "Let's conduct a thought experiment: what if storage were free and infinitely fast?" },
         { item: "long-term bet", explanation: "An investment or strategic decision that is expected to pay off in the distant future.", example: "Our research in quantum computing is a long-term bet." }
     ],
-    didYouKnow: "Elon Musk is a famous proponent of 'first principles thinking'. Instead of reasoning by analogy ('other rockets cost X, so ours will cost about the same'), he starts from the fundamental truths ('what are rockets made of? What is the market price of those materials?'). This allowed him to realize that rockets could be built for a fraction of the cost.",
-    functionalChunks: {
-        title: "Functional Chunks: Framing & Reframing Concepts",
-        chunks: [
-            { chunk: "The conventional way to look at this is...", usage: "To introduce a standard viewpoint before challenging it." },
+    didYouKnow: "Elon Musk is a famous proponent of 'first principles thinking'. Instead of reasoning by analogy ('other rockets cost X, so ours will cost about the same'), he starts from the fundamental truths ('what are rockets made of? What is the market price of those materials?'). This allowed him to realize that rockets could be built for a fraction of the cost. Functional Chunks: Framing & Reframing Concepts The conventional way to look at this is...",
             { chunk: "I'd like to propose a different framework for this problem.", usage: "To formally introduce your new conceptual model." },
             { chunk: "We need to reframe the question from 'Can we build it?' to 'Should we build it?'.", usage: "To shift the focus of a debate to a different level (e.g., from technical to ethical)." },
             { chunk: "This isn't a technical problem; it's a social one.", usage: "To reframe the category of the problem itself." }

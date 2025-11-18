@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson02: Lesson = {
     title: "Technical Blogging & Podcasting",
@@ -48,13 +48,5 @@ export const lesson02: Lesson = {
         { item: "target audience", explanation: "(Recycled) The specific group of people you want to reach with your content.", example: "My target audience is junior to mid-level developers." },
         { item: "content creation", explanation: "The process of generating material for any media.", example: "Content creation is a great way to build your personal brand." }
     ],
-    didYouKnow: "Many successful tech bloggers and podcasters follow the 'teach everything you know' principle. By sharing their learning process publicly, they not only help others but also solidify their own understanding and build a reputation as an expert.",
-    readingActivity: {
-        title: "Reading: A Tech Blog Introduction",
-        text: "**Title: You're Probably Using Async/Await Wrong. Here's Why.**\n\nI recently ran into a bug that crashed our entire server. After two days of debugging, I found the cause: a single line of misunderstood async/await code. It's a common mistake I see everywhere, and it can have disastrous consequences.\n\nIn this blog post, I'm going to tell you the story of that bug. First, I'll explain the common misunderstanding of how the event loop works with async/await. Then, I'll show you the simple pattern to avoid this problem forever. The key takeaway is that 'await' is not just about waiting; it's about how you manage the entire call stack.",
-        comprehensionQuestions: [
-            { question: "What is the 'hook' the author uses to get the reader's attention?", answer: "A personal story about a bug that crashed a server and a controversial title." },
-            { question: "What is the key takeaway the author promises to explain?", answer: "That 'await' is not just about waiting, but about managing the call stack." }
-        ]
-    }
+    didYouKnow: "Many successful tech bloggers and podcasters follow the 'teach everything you know' principle. By sharing their learning process publicly, they not only help others but also solidify their own understanding and build a reputation as an expert."
 };

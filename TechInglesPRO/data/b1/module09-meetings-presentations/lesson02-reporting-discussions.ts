@@ -56,33 +56,5 @@ export const lesson02: Lesson = {
     compoundWords: [
         { item: "meeting minutes", explanation: "El registro escrito de una reunión.", example: "Could you please send out the meeting minutes?" },
     ],
-    didYouKnow: "In distributed systems, a 'leader election' process is a discussion where servers (nodes) communicate to decide which one will be the 'leader'. The leader then has special responsibilities. When a new server takes over, it might report what the old leader said or what its last known state was, which is a technical form of 'reported speech'.",
-    readingActivity: {
-        title: "Reading: Meeting Minutes",
-        text: "Project Phoenix - Meeting Minutes\n\n**Summary**: The team discussed the Q3 release.\n\n*   Maria **said that** she **was working** on the final tests.\n*   Leo **told us that** he **had found** a critical bug.\n*   The project manager **asked if** the team **could fix** the bug before Friday.\n*   Leo **said that** he **would try** his best.\n\n**Action Item**: The manager told Leo to follow up with a status report.",
-        comprehensionQuestions: [
-            { question: "What did Maria say she was working on?", answer: "She said she was working on the final tests." },
-            { question: "What did the project manager ask?", answer: "He asked if the team could fix the bug before Friday." }
-        ]
-    },
-    globalAccentLab: [
-      {
-        accent: "American English (California)",
-        speakerBio: "Amy, Project Manager from San Francisco",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m09_l02_accent_us.mp3",
-        transcript: "So, to sum up, Jen said that she was working on the API. Mike asked what the deadline was, and she told him it would be ready by Friday."
-      },
-      {
-        accent: "British English (London)",
-        speakerBio: "George, Developer from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m09_l02_accent_uk.mp3",
-        transcript: "In the meeting, Sarah said that the deployment couldn't go ahead. She asked if we had finished the testing, and I told her we hadn't."
-      },
-      {
-        accent: "German English (Berlin)",
-        speakerBio: "Dieter, Engineer from Berlin",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m09_l02_accent_de.mp3",
-        transcript: "The manager asked what the problem was. I said that the tests were failing. He told me that I should fix it."
-      }
-    ]
+    didYouKnow: "In distributed systems, a 'leader election' process is a discussion where servers (nodes) communicate to decide which one will be the 'leader'. The leader then has special responsibilities. When a new server takes over, it might report what the old leader said or what its last known state was, which is a technical form of 'reported speech'."
 };

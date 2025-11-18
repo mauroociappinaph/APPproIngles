@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson04: Lesson = {
     title: "Digital Mental Health & AI Psychology",
@@ -35,13 +35,5 @@ export const lesson04: Lesson = {
     compoundWords: [
         { item: "affective computing", explanation: "The study and development of systems that can recognize, interpret, process, and simulate human affects (emotions).", example: "AI empathy is a key area of affective computing." }
     ],
-    didYouKnow: "Some advanced stress detection systems don't just use heart rate data. They can analyze the tone of your voice, your typing speed, and even the sentiment of your messages to create a more accurate picture of your stress level.",
-    readingActivity: {
-        title: "Reading: A Mental Health Tech Research Summary",
-        text: "Our study evaluated the psychological impact of our new digital wellbeing app, 'Serene'. The app's core feature is an AI chatbot designed to provide AI empathy and support.\n\n**Methods**: We conducted a pilot study with 100 users over four weeks. Stress levels were measured using self-reported surveys and data from a wearable stress detection device.\n\n**Findings**: The pilot study showed a 28% average reduction in self-reported anxiety. The algorithm's analysis of biometric data correlated strongly with these reports. The chatbot is designed to identify patterns indicative of a negative mental state and respond with calming exercises.\n\n**Conclusion**: The results suggest that mental health tech can have a measurable, positive impact on digital wellbeing.",
-        comprehensionQuestions: [
-            { question: "What is the core feature of the 'Serene' app?", answer: "An AI chatbot designed to provide empathy and support." },
-            { question: "What did the pilot study show?", answer: "A 28% average reduction in self-reported anxiety among users." }
-        ]
-    }
+    didYouKnow: "Some advanced stress detection systems don't just use heart rate data. They can analyze the tone of your voice, your typing speed, and even the sentiment of your messages to create a more accurate picture of your stress level."
 };

@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson02: Lesson = {
     title: "Simplifying Complex Ideas",
@@ -48,11 +48,7 @@ export const lesson02: Lesson = {
         { item: "visual metaphor", explanation: "Usar una imagen o idea visual para representar un concepto complejo.", example: "He used a visual metaphor of building blocks to explain components." },
         { item: "learning curve", explanation: "(Recycled) La velocidad con la que alguien aprende una nueva habilidad. 'Steep learning curve' significa que es difícil de aprender.", example: "This new framework has a steep learning curve." }
     ],
-    didYouKnow: "'Abstraction' is one of the most fundamental concepts in computer science. Every time you use a function or a library, you are using an abstraction. You don't need to know *how* it works internally, you only need to know *what* it does. Good abstractions are the key to managing complexity.",
-    functionalChunks: {
-        title: "Functional Chunks: Explaining for Clarity",
-        chunks: [
-            { chunk: "In simple terms, it's basically...", usage: "To introduce a simplified explanation." },
+    didYouKnow: "'Abstraction' is one of the most fundamental concepts in computer science. Every time you use a function or a library, you are using an abstraction. You don't need to know *how* it works internally, you only need to know *what* it does. Good abstractions are the key to managing complexity. Functional Chunks: Explaining for Clarity In simple terms, it's basically...",
             { chunk: "Think of it like a...", usage: "To introduce an analogy or metaphor." },
             { chunk: "At a high level, all it does is...", usage: "To provide an overview without technical details." },
             { chunk: "The important thing to understand is that...", usage: "To focus the audience on the key concept." },

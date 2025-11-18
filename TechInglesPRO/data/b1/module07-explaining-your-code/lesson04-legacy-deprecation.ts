@@ -27,27 +27,5 @@ export const lesson04: Lesson = {
       { item: "phase out", explanation: "Retirar o eliminar algo gradualmente.", example: "We are going to phase out the old API over the next six months." },
       { item: "switch over", explanation: "Cambiar de un sistema a otro.", example: "When will we switch over to the new database?" },
     ],
-    compoundWords: [
-        { item: "end-of-life (EOL)", explanation: "La fecha después de la cual un producto ya no recibirá soporte.", example: "The operating system reached its end-of-life, so we must upgrade." }
-    ],
-    globalAccentLab: [
-      {
-        accent: "American English (New York)",
-        speakerBio: "Maria, Tech Lead from New York",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m07_l04_accent_us.mp3",
-        transcript: "Okay team, we're going to deprecate this endpoint in Q4. We'll be phasing out the legacy system starting next month."
-      },
-      {
-        accent: "British English (London)",
-        speakerBio: "James, Architect from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m07_l04_accent_uk.mp3",
-        transcript: "Right, this library is now obsolete. We're going to migrate all the code to the new version. This one will be deprecated."
-      },
-      {
-        accent: "German English (Berlin)",
-        speakerBio: "Klaus, Engineer from Berlin",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m07_l04_accent_de.mp3",
-        transcript: "The plan is, we are going to deprecate the old API. It will be obsolete, so we must migrate everything."
-      }
-    ]
+    didYouKnow: "The software development lifecycle (SDLC) evolved from hardware manufacturing processes. NASA's Apollo program popularized structured development methodologies. The software development lifecycle (SDLC) evolved from hardware manufacturing processes. NASA's Apollo program popularized structured development methodologies. The software development lifecycle (SDLC) evolved from hardware manufacturing processes. NASA's Apollo program popularized structured development methodologies. end-of-life (EOL)",
 };

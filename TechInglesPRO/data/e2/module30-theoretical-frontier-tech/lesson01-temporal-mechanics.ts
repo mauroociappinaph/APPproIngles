@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson01: Lesson = {
     title: "Temporal Mechanics & AI Paradoxes",
@@ -46,11 +46,7 @@ export const lesson01: Lesson = {
         { item: "causality loop", explanation: "A sequence of events in which an event is among the causes of another event, which in turn is among the causes of the first-mentioned event.", example: "The AI is trapped in a causality loop, endlessly trying to prevent its own creation." },
         { item: "thought experiment", explanation: "(Recycled) An exercise of the imagination used to explore the potential consequences of a principle or theory.", example: "Time travel paradoxes are fascinating thought experiments." }
     ],
-    didYouKnow: "One proposed solution to time travel paradoxes is the 'Novikov self-consistency principle'. It states that any events in a region of spacetime with closed timelike curves (i.e., time travel) are self-consistent. In other words, you can't create a paradox because the universe is structured in a way that prevents it. You can't kill your grandfather because something will inevitably stop you.",
-    functionalChunks: {
-        title: "Functional Chunks: Debating Temporal Concepts",
-        chunks: [
-            { chunk: "That leads to a classic grandfather paradox, doesn't it?", usage: "To identify a specific type of temporal paradox." },
+    didYouKnow: "One proposed solution to time travel paradoxes is the 'Novikov self-consistency principle'. It states that any events in a region of spacetime with closed timelike curves (i.e., time travel) are self-consistent. In other words, you can't create a paradox because the universe is structured in a way that prevents it. You can't kill your grandfather because something will inevitably stop you. Functional Chunks: Debating Temporal Concepts That leads to a classic grandfather paradox, doesn't it?",
             { chunk: "But wouldn't that create a causality violation?", usage: "To question the cause-and-effect logic of a scenario." },
             { chunk: "If we operate on the assumption of a multiverse...", usage: "To frame a solution based on a specific theoretical model." },
             { chunk: "The core issue is one of predestination versus free will.", usage: "To elevate the discussion to a philosophical level." },

@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson20: Lesson = {
     title: "Leadership & Conflict Resolution",
@@ -49,13 +49,5 @@ export const lesson20: Lesson = {
         { item: "decision-making", explanation: "The process of making important choices.", example: "Data should inform our decision-making process." },
         { item: "common ground", explanation: "A basis of mutual interest or agreement.", example: "Let's start by identifying the common ground we share." }
     ],
-    didYouKnow: "A key skill in leadership is 'active listening'. This means not just hearing the words, but fully concentrating on what is being said to understand the complete message. It involves asking clarifying questions and summarizing what you've heard to confirm your understanding ('So, if I understand correctly, your main concern is...').",
-    readingActivity: {
-        title: "Reading: Mediating a Conflict",
-        text: "Manager: 'Okay team, I had to step in. I can see you both have strong opinions.'\n\nDev A: 'My approach is better for performance.'\n\nDev B: 'But my approach is more maintainable!'\n\nManager: '**I understand** both perspectives. Performance and maintainability are both important. **It seems the core disagreement is about** our short-term goals versus our long-term goals. **Let's work together** to find a compromise. What if we implement Dev B's maintainable approach, but **delegate** a task to a junior developer to investigate performance optimizations for the next sprint?'",
-        comprehensionQuestions: [
-            { question: "What does the manager identify as the 'core disagreement'?", answer: "The conflict between short-term goals (performance) and long-term goals (maintainability)." },
-            { question: "What compromise does the manager propose?", answer: "To implement the more maintainable approach now and delegate a task to investigate performance optimizations for the future." }
-        ]
-    }
+    didYouKnow: "A key skill in leadership is 'active listening'. This means not just hearing the words, but fully concentrating on what is being said to understand the complete message. It involves asking clarifying questions and summarizing what you've heard to confirm your understanding ('So, if I understand correctly, your main concern is...')."
 };

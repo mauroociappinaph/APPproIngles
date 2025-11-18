@@ -53,11 +53,7 @@ export const lesson02: Lesson = {
         { item: "sprint goal", explanation: "A short, one- or two-sentence description of what the team plans to achieve during the sprint.", example: "The sprint goal is to deliver the MVP of the payment feature." },
         { item: "product backlog", explanation: "The full, prioritized list of all desired features for the product.", example: "The product owner is responsible for managing the product backlog." }
     ],
-    didYouKnow: "During sprint planning, some teams use a technique called 'Planning Poker'. Each team member has cards with numbers (often from the Fibonacci sequence: 1, 2, 3, 5, 8...). For each user story, everyone shows their card at the same time. This is a quick way to get a consensus on the 'story point' estimate of a task.",
-    functionalChunks: {
-        title: "Functional Chunks: Negotiating in Planning",
-        chunks: [
-            { chunk: "What's our capacity for this sprint?", usage: "To ask about the team's available work volume." },
+    didYouKnow: "During sprint planning, some teams use a technique called 'Planning Poker'. Each team member has cards with numbers (often from the Fibonacci sequence: 1, 2, 3, 5, 8...). For each user story, everyone shows their card at the same time. This is a quick way to get a consensus on the 'story point' estimate of a task. Functional Chunks: Negotiating in Planning What's our capacity for this sprint?",
             { chunk: "Based on the story points, I think we can take on...", usage: "To make a suggestion based on estimated effort." },
             { chunk: "This user story seems too big. Can we break it down?", usage: "To suggest splitting a large task." },
             { chunk: "What are the acceptance criteria for this?", usage: "To ask for the specific requirements for a task to be considered 'done'." },

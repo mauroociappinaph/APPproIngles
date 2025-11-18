@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson08: Lesson = {
     title: "Advanced LegalTech & Digital Justice",
@@ -46,13 +46,5 @@ export const lesson08: Lesson = {
         { item: "amicus brief", explanation: "A legal document filed in appellate court cases by non-litigants with a strong interest in the subject matter.", example: "We are filing an amicus brief to provide our expert opinion on the AI's role." },
         { item: "expert witness", explanation: "A person who is permitted to testify at a trial because of special knowledge or proficiency in a particular field.", example: "She is serving as an expert witness on digital forensics." }
     ],
-    didYouKnow: "'E-discovery' is a huge part of modern litigation. It can involve analyzing millions of emails, chat messages, and documents. AI is now frequently used in e-discovery to sort through this data and find relevant evidence, a process called 'Technology Assisted Review' (TAR).",
-    readingActivity: {
-        title: "Reading: An Expert Witness Statement",
-        text: "**Expert Witness Statement: Dr. Anna Schmidt**\n\nI was retained by the prosecution to conduct a forensic analysis of the defendant's hard drive. The e-discovery process focused on recovering deleted files and analyzing network logs.\n\nMy analysis of the evidence shows that a file containing the stolen source code was copied to an external USB drive at 14:32 on the day of the incident. This evidence is admissible because a clear chain of custody was maintained.\n\nIt is my expert opinion that the digital evidence conclusively demonstrates that the defendant exfiltrated the intellectual property. I am prepared to testify to these findings in court.",
-        comprehensionQuestions: [
-            { question: "What did the expert witness's analysis show?", answer: "That a file with the stolen source code was copied to an external USB drive at a specific time." },
-            { question: "Why is the evidence considered 'admissible'?", answer: "Because a clear chain of custody was maintained." }
-        ]
-    }
+    didYouKnow: "'E-discovery' is a huge part of modern litigation. It can involve analyzing millions of emails, chat messages, and documents. AI is now frequently used in e-discovery to sort through this data and find relevant evidence, a process called 'Technology Assisted Review' (TAR)."
 };

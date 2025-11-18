@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson10: Lesson = {
     title: "Smart Cities, IoT & BIM",
@@ -52,11 +52,7 @@ export const lesson10: Lesson = {
         { item: "energy efficiency", explanation: "The goal to reduce the amount of energy required to provide products and services.", example: "The simulation will help us maximize the building's energy efficiency." },
         { item: "data visualization", explanation: "The graphical representation of information and data.", example: "The sensor dashboard will provide real-time data visualization." }
     ],
-    didYouKnow: "BIM is more than just a 3D model. It's often called a 'digital twin' of a building or even a whole city. This digital twin can be used throughout the asset's entire lifecycle, from initial design and construction to ongoing maintenance, management, and even eventual demolition.",
-    functionalChunks: {
-        title: "Functional Chunks: Presenting an IoT Project",
-        chunks: [
-            { chunk: "As you can see from the dashboard prototype...", usage: "To direct attention to a visual aid." },
+    didYouKnow: "BIM is more than just a 3D model. It's often called a 'digital twin' of a building or even a whole city. This digital twin can be used throughout the asset's entire lifecycle, from initial design and construction to ongoing maintenance, management, and even eventual demolition. Functional Chunks: Presenting an IoT Project As you can see from the dashboard prototype...",
             { chunk: "The simulation allows us to forecast...", usage: "To explain the benefit of running a simulation." },
             { chunk: "This real-time data will enable us to...", usage: "To connect the sensor data to a future benefit." },
             { chunk: "The key advantage of this IoT solution is...", usage: "To state the main selling point of the technology." }

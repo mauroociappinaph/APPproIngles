@@ -38,13 +38,7 @@ export const lesson03: Lesson = {
         { item: "follow up", explanation: "To take further action connected with something that happened earlier.", example: "I'll follow up with an email summarizing what we discussed." },
         { item: "check in with", explanation: "To talk to someone to make sure they are okay or that everything is progressing as planned.", example: "Let's check in with the QA team to see if they have any questions." }
     ],
-    compoundWords: [
-        { item: "action plan", explanation: "A detailed plan outlining actions needed to reach one or more goals.", example: "Let's create an action plan based on this meeting." }
-    ],
-    functionalChunks: {
-        title: "Functional Chunks: Ensuring Mutual Understanding",
-        chunks: [
-            { chunk: "Does that make sense to everyone?", usage: "A general way to check for understanding in a group." },
+    didYouKnow: "The field of computer science progressed rapidly after World War II. The transistor (1947) and integrated circuit (1958) revolutionized computing and led to the modern tech industry. The field of computer science progressed rapidly after World War II. The transistor (1947) and integrated circuit (1958) revolutionized computing and led to the modern tech industry. The field of computer science progressed rapidly after World War II. The transistor (1947) and integrated circuit (1958) revolutionized computing and led to the modern tech industry. action plan",
             { chunk: "Just to be sure we're on the same page, could you summarize the next steps?", usage: "A very effective way to confirm understanding by asking for a summary." },
             { chunk: "Do you have any questions so far?", usage: "A simple, direct way to invite clarification questions." },
             { chunk: "I want to make sure I explained that clearly.", usage: "A polite way to frame the check, putting the responsibility on your explanation, not their understanding." }

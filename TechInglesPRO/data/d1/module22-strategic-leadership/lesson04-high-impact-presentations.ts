@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson04: Lesson = {
     title: "High-Impact Presentations: Rhetoric & Emphasis",
@@ -31,11 +31,7 @@ export const lesson04: Lesson = {
     compoundWords: [
         { item: "thought experiment", explanation: "(Recycled) An imaginary scenario used to explore the implications of a theory.", example: "Let me propose a thought experiment to illustrate my point." }
     ],
-    didYouKnow: "In rhetoric, these structures are powerful because they disrupt the listener's expectations. A standard 'Subject-Verb-Object' sentence is easy to process. By inverting the order or splitting the sentence (clefting), you force the listener to pay closer attention to the part you want to emphasize.",
-    functionalChunks: {
-        title: "Functional Chunks: Using Strategic Analogies",
-        chunks: [
-            { chunk: "To draw a parallel, think of it as...", usage: "To formally introduce an analogy." },
+    didYouKnow: "In rhetoric, these structures are powerful because they disrupt the listener's expectations. A standard 'Subject-Verb-Object' sentence is easy to process. By inverting the order or splitting the sentence (clefting), you force the listener to pay closer attention to the part you want to emphasize. Functional Chunks: Using Strategic Analogies To draw a parallel, think of it as...",
             { chunk: "In many ways, this is similar to...", usage: "To connect your idea to a more familiar concept." },
             { chunk: "The best analogy for this is...", usage: "To present a powerful, clarifying comparison." },
         ]

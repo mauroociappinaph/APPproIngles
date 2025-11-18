@@ -48,23 +48,5 @@ export const lesson02: Lesson = {
     compoundWords: [
         { item: "support ticket", explanation: "A ticket created to request technical support.", example: "Please create a support ticket with the details of the problem." },
     ],
-    didYouKnow: "In developer communities like Stack Overflow or GitHub, asking a good question is a skill. A good question includes what you tried, what you expected to happen, and what actually happened (including error messages). This gives others the context they need to help you effectively.",
-    readingActivity: {
-        title: "Reading: A Support Ticket",
-        text: "**Ticket #801: Urgent - Cannot access the server**\n\n**User**: Hi, I can't connect to the production server. This is an urgent issue because I need to deploy a hotfix.\n\n**Support**: Hi. I see your ticket. Could you please tell me the exact error message you are seeing? Can you also confirm your username?\n\n**User**: The error is 'Permission Denied'. My username is 'alex.w'. Can you help me quickly?\n\n**Support**: Thanks. I'm looking into it now. It seems your permissions were revoked by mistake. I have restored them. Could you please try again now?",
-        comprehensionQuestions: [
-            { question: "Why is the user's issue urgent?", answer: "Because he needs to deploy a hotfix." },
-            { question: "What was the solution to the problem?", answer: "The support agent restored the user's permissions." }
-        ]
-    },
-    functionalChunks: {
-        title: "Functional Chunks: Polite Requests & Apologies",
-        chunks: [
-            { chunk: "I'm sorry to bother you, but...", usage: "A formal way to start a request or interrupt someone." },
-            { chunk: "Could you please help me with something?", usage: "A polite way to get someone's attention for a request." },
-            { chunk: "Do you mind if I ask a quick question?", usage: "A very polite way to ask for a moment of someone's time." },
-            { chunk: "I'd appreciate it if you could...", usage: "A formal and very polite way to make a request." },
-            { chunk: "I apologize for the delay.", usage: "A formal apology for being late with something." }
-        ]
-    }
+    didYouKnow: "In developer communities like Stack Overflow or GitHub, asking a good question is a skill. A good question includes what you tried, what you expected to happen, and what actually happened (including error messages). This gives others the context they need to help you effectively."
 };

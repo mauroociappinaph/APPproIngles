@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson05: Lesson = {
     title: "Strategic Hypotheticals & Decision Analysis",
@@ -42,13 +42,5 @@ export const lesson05: Lesson = {
         { item: "long-term vision", explanation: "The company's goals for the distant future.", example: "This decision does not align with our long-term vision." },
         { item: "opportunity cost", explanation: "(Recycled) The loss of potential gain from other alternatives when one alternative is chosen.", example: "The opportunity cost of maintaining this legacy system is immense." }
     ],
-    didYouKnow: "The concept of a 'lean' approach comes from the Toyota Production System. Its core principles are eliminating waste ('muda'), creating a smooth workflow, and continuous improvement ('kaizen'). These ideas were adapted for software development in the 'Lean Startup' methodology.",
-    readingActivity: {
-        title: "Reading: A Strategic Analysis",
-        text: "Looking back at the 'Titan' project, it's clear where we went wrong. If we **had done** proper due diligence on the third-party provider, we **wouldn't be dealing** with this integration mess now. The opportunity cost is huge.\n\nFurthermore, if our company **had a clearer** long-term vision back then, we **would not have started** this project in the first place, as it doesn't align with our current strategy. This situation highlights the need for better strategic decision-making.",
-        comprehensionQuestions: [
-            { question: "What past action would have prevented the current 'integration mess'?", answer: "Doing proper due diligence on the third-party provider." },
-            { question: "What past result would a clearer long-term vision have caused?", answer: "The company would not have started the 'Titan' project." }
-        ]
-    }
+    didYouKnow: "The concept of a 'lean' approach comes from the Toyota Production System. Its core principles are eliminating waste ('muda'), creating a smooth workflow, and continuous improvement ('kaizen'). These ideas were adapted for software development in the 'Lean Startup' methodology."
 };

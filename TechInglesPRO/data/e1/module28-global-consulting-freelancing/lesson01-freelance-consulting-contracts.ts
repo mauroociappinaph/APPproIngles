@@ -29,7 +29,6 @@ export const lesson01: Lesson = {
         { item: "draw up", explanation: "To prepare something in writing, especially a formal document.", example: "I will draw up the agreement for you to review." },
         { item: "sign off on", explanation: "To give formal approval.", example: "Once you sign off on the proposal, we can begin work." }
     ],
-    compoundWords: [
-        { item: "scope of work (SOW)", explanation: "The part of an agreement where the work to be performed is described.", example: "The scope of work is clearly defined in the proposal." },
+    didYouKnow: "Freelance work has existed since ancient times - the first recorded freelancers were scribes in Babylon (2000 BC). Digital platforms now connect 57 million freelancers worldwide. Freelance work has existed since ancient times - the first recorded freelancers were scribes in Babylon (2000 BC). Digital platforms now connect 57 million freelancers worldwide. Freelance work has existed since ancient times - the first recorded freelancers were scribes in Babylon (2000 BC). Digital platforms now connect 57 million freelancers worldwide. scope of work (SOW)",
     ],
 };

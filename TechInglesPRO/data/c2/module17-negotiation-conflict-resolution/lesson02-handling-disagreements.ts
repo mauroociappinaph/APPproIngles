@@ -37,32 +37,7 @@ export const lesson02: Lesson = {
         { item: "team dynamics", explanation: "La forma en que los miembros de un equipo interactúan y trabajan juntos.", example: "Healthy team dynamics are important for productivity." },
         { item: "conflict resolution", explanation: "El proceso de resolver una disputa o desacuerdo.", example: "She has great skills in conflict resolution." }
     ],
-    didYouKnow: "The phrase 'Let's agree to disagree' is common in English, but it can be perceived differently across cultures. In some direct cultures, it's a pragmatic way to end a debate. In some indirect, harmony-focused cultures, it can feel like a failure to find common ground. Knowing your audience is key.",
-    globalAccentLab: [
-      {
-        accent: "American English (US)",
-        speakerBio: "Emily, Senior Engineer from Seattle",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m17_l02_accent_us.mp3",
-        transcript: "I could be wrong, but it seems to me that this approach might cause performance issues. Have we considered the rationale for this choice?"
-      },
-      {
-        accent: "British English (UK)",
-        speakerBio: "Charles, Architect from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m17_l02_accent_uk.mp3",
-        transcript: "You might be right, but my main concern is the long-term maintainability. I think there might be a simpler way to sort this out."
-      },
-      {
-        accent: "German English (DE)",
-        speakerBio: "Anke, Developer from Hamburg",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m17_l02_accent_de.mp3",
-        transcript: "I understand your perspective. However, it seems to me that we should follow the original specification. Let us talk through the disagreement."
-      }
-    ],
-    readingActivity: {
-        title: "Reading: A Technical Disagreement",
-        text: "Dev A: 'I've implemented the new API endpoint. It returns all the user data.'\n\nDev B: 'Thanks for that. **I was just looking at it, and it seems to me that** it returns a lot of data that the frontend doesn't need. This **might** affect performance on mobile devices.'\n\nDev A: 'But it's simpler to send everything in one go.'\n\nDev B: '**You might be right about simplicity, but** have we considered the user's perspective? **I could be wrong, but** I think a lighter payload would provide a better user experience. **Perhaps we could** add a parameter to request only the essential fields?'",
-        comprehensionQuestions: [
-            { question: "What is Dev B's main concern about Dev A's implementation?", answer: "That it returns too much data and might affect performance on mobile devices." },
+    didYouKnow: "The phrase 'Let's agree to disagree' is common in English, but it can be perceived differently across cultures. In some direct cultures, it's a pragmatic way to end a debate. In some indirect, harmony-focused cultures, it can feel like a failure to find common ground. Knowing your audience is key. American English (US) Emily, Senior Engineer from Seattle https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m17_l02_accent_us.mp3 I could be wrong, but it seems to me that this approach might cause performance issues. Have we considered the rationale for this choice?",
             { question: "What is one example of hedging language that Dev B uses?", answer: "Any of these: 'it seems to me that...', 'This might affect...', 'You might be right, but...', 'I could be wrong, but...', 'Perhaps we could...'" }
         ]
     }

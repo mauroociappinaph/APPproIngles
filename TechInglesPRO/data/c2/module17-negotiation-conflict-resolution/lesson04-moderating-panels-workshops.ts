@@ -49,13 +49,5 @@ export const lesson04: Lesson = {
         { item: "open-ended question", explanation: "A question that cannot be answered with a 'yes' or 'no'.", example: "Open-ended questions encourage more detailed responses." },
         { item: "time-keeping", explanation: "The activity of recording the time something takes.", example: "The moderator is responsible for time-keeping." }
     ],
-    didYouKnow: "In workshop facilitation, a common technique to manage disagreements is to use a 'parking lot'. If a topic is important but off-topic or too contentious to resolve quickly, the facilitator 'parks' it by writing it on a flip chart to be addressed later. This acknowledges the point without derailing the agenda.",
-    readingActivity: {
-        title: "Reading: A Panel Discussion",
-        text: "Moderator: 'Welcome everyone. Today's topic is the future of remote work. Let's start with our first question. Maria, how do you see this evolving?'\n\nMaria: 'I believe hybrid models are the future...'\n\nJohn: 'I disagree completely. I think full remote is the only way forward...'\n\nModerator: 'Thank you both for those strong opening statements. So, if I can summarize, Maria sees a future of flexibility, while John sees a future of full decentralization. **That connects to what our audience is asking about productivity. Sarah, what are your thoughts on that?** We have about 15 minutes left, so let's try to keep our answers concise.'",
-        comprehensionQuestions: [
-            { question: "How does the moderator connect the two differing opinions to a new topic?", answer: "By synthesizing their views and connecting them to an audience question about productivity." },
-            { question: "What phrase does the moderator use to manage the time?", answer: "'We have about 15 minutes left, so let's try to keep our answers concise.'" }
-        ]
-    }
+    didYouKnow: "In workshop facilitation, a common technique to manage disagreements is to use a 'parking lot'. If a topic is important but off-topic or too contentious to resolve quickly, the facilitator 'parks' it by writing it on a flip chart to be addressed later. This acknowledges the point without derailing the agenda."
 };

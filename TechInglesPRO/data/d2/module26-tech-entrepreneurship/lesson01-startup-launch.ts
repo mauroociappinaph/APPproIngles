@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson01: Lesson = {
     title: "Startup Launch & Funding Strategy",
@@ -34,13 +34,5 @@ export const lesson01: Lesson = {
     compoundWords: [
         { item: "target market", explanation: "The specific group of consumers that a company aims to sell its products to.", example: "Our target market is small to medium-sized businesses." },
     ],
-    didYouKnow: "In startup culture, the different stages of funding are often called 'rounds' (Seed, Series A, Series B, etc.). Each round represents a new stage of growth for the company and typically involves a higher valuation.",
-    readingActivity: {
-        title: "Reading: An Investor Pitch",
-        text: "Founder: 'Good morning. For years, freelance developers have struggled to manage their finances. Our solution, 'FinDev', is an all-in-one platform for invoicing, taxes, and project management. We launched our MVP three months ago and already have 500 paying users with zero marketing spend. Our go-to-market strategy is to partner with developer communities. We are seeking $500,000 in seed funding to scale up our team and capture the market.'",
-        comprehensionQuestions: [
-            { question: "What problem is the startup solving?", answer: "Freelance developers struggle to manage their finances." },
-            { question: "What is the 'ask' in this pitch?", answer: "$500,000 in seed funding." }
-        ]
-    }
+    didYouKnow: "In startup culture, the different stages of funding are often called 'rounds' (Seed, Series A, Series B, etc.). Each round represents a new stage of growth for the company and typically involves a higher valuation."
 };

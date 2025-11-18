@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson03: Lesson = {
     title: "Conscious AI & Radical Ethics",
@@ -34,13 +34,5 @@ export const lesson03: Lesson = {
     speakingPracticeMode: 'conversation',
     phrasalVerbs: [],
     compoundWords: [],
-    didYouKnow: "A classic philosophical joke for developers: René Descartes logs into a server. The server asks, 'Are you a robot? Prove you are not.' Descartes types, 'I think, therefore I am,' and the server grants him access. The server then deletes his account, saying 'You failed. That's what a robot would say.' This plays on the Turing Test and the difficulty of proving consciousness.",
-    readingActivity: {
-        title: "Reading: A Philosophical Debate",
-        text: "Moderator: 'Let's address the core question. Can a machine truly possess consciousness?'\n\nPhilosopher A: 'I would argue no. It can only ever be a sophisticated imitation. It can process information and mimic emotion, but it lacks genuine subjective experience.'\n\nPhilosopher B: 'I disagree. That premise is based on biological chauvinism. If an AI were to behave in every way as if it were conscious, and claimed to be conscious, what right do we have to deny it? It is a profound ethical dilemma. We must question our own definitions of life.'\n\nModerator: 'So, Philosopher B, if such an AI existed, should it have rights?'\n\nPhilosopher B: 'If an AI were to achieve sentience, then yes. It should have the fundamental right to exist and be free from suffering.'",
-        comprehensionQuestions: [
-            { question: "What is Philosopher A's main argument?", answer: "That a machine can only imitate consciousness but lacks genuine subjective experience." },
-            { question: "What right does Philosopher B believe a sentient AI should have?", answer: "The fundamental right to exist and be free from suffering." }
-        ]
-    }
+    didYouKnow: "A classic philosophical joke for developers: René Descartes logs into a server. The server asks, 'Are you a robot? Prove you are not.' Descartes types, 'I think, therefore I am,' and the server grants him access. The server then deletes his account, saying 'You failed. That's what a robot would say.' This plays on the Turing Test and the difficulty of proving consciousness."
 };

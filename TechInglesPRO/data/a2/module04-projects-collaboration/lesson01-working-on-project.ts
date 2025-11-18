@@ -49,57 +49,5 @@ export const lesson01: Lesson = {
         { item: "pull request", explanation: "A request to 'merge' (combine) your code changes into the main branch.", example: "I've opened a pull request for your review." },
         { item: "feature branch", explanation: "A branch created specifically to develop a new feature.", example: "All the code for the login is on the feature branch." }
     ],
-    didYouKnow: "In Git, the main branch of a project is often called 'main' or 'master'. Developers create a 'feature branch' to work on a new feature in isolation. This prevents unstable code from breaking the main version of the application. Once the feature is complete and tested, it is 'merged' back into the main branch.",
-    readingActivity: {
-      title: "Reading: A Developer's Chat",
-      text: "Anna: Hey Ben, are you working on the login issue?\n\nBen: No, I work on the database schema this week. I think Maria is debugging that right now. You should check the 'feature-bugfix-login' branch in the repository.\n\nAnna: Oh, okay. Thanks! I'll look at her branch.",
-      comprehensionQuestions: [
-        { question: "What is Ben working on this week?", answer: "He works on the database schema." },
-        { question: "What is Maria doing right now?", answer: "She is debugging the login issue." }
-      ]
-    },
-    listeningActivity: {
-        title: "Listening: Daily Stand-up Update",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a2_m04_l01_listening.mp3",
-        transcript: "Morning team. Today I'm working on issue #456. I'm creating a new branch for it, and I'm looking at the repository history to understand the bug. I have no blockers.",
-        comprehensionQuestions: [
-            { question: "What is the speaker working on today?", answer: "He is working on issue #456." },
-            { question: "What is he doing to understand the bug?", answer: "He is looking at the repository history." }
-        ]
-    },
-    pronunciationClinic: {
-      title: "Pronunciation Clinic: Project Vocabulary",
-      explanation: "Let's practice the sounds in some key words for project collaboration.",
-      examples: [
-        { term: "re-pos-i-to-ry", phonetic: "/rɪˈpɒzɪtəri/", tip: "Stress the second syllable: 're-POS-i-tory'." },
-        { term: "is-sue", phonetic: "/ˈɪʃuː/", tip: "The 'ss' makes a 'sh' sound, not a simple /s/ sound." },
-        { term: "merge", phonetic: "/mɜːdʒ/", tip: "The 'er' sound is like in 'her' or 'bird'." }
-      ]
-    },
-    globalAccentLab: [
-      {
-        accent: "Indian English (Bangalore)",
-        speakerBio: "Priya, DevOps Engineer from Bangalore",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a2_m04_l01_accent_in.mp3",
-        transcript: "Hello, I am just checking your pull request now. Please create a new branch for the next issue, okay?"
-      },
-      {
-        accent: "American English (Midwest)",
-        speakerBio: "Tom, Frontend Developer from Chicago",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a2_m04_l01_accent_us.mp3",
-        transcript: "Hey, so I'm working on a feature branch for the login screen. I'll push my commits to the repository by EOD."
-      },
-      {
-        accent: "British English (London)",
-        speakerBio: "Chris, Developer from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a2_m04_l01_accent_uk.mp3",
-        transcript: "Right, I'm working on the issue in a new branch. I'll open a pull request for review once I'm done. Should be ready this afternoon."
-      },
-      {
-        accent: "German English (Hamburg)",
-        speakerBio: "Petra, Engineer from Hamburg",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a2_m04_l01_accent_de.mp3",
-        transcript: "I am working on this ticket now. I created a branch and I will make a commit. Then you can merge it."
-      }
-    ]
+    didYouKnow: "In Git, the main branch of a project is often called 'main' or 'master'. Developers create a 'feature branch' to work on a new feature in isolation. This prevents unstable code from breaking the main version of the application. Once the feature is complete and tested, it is 'merged' back into the main branch."
 };

@@ -52,33 +52,5 @@ export const lesson03: Lesson = {
         { item: "cause and effect", explanation: "The relationship between an event (the cause) and a second event (the effect).", example: "We need to understand the cause and effect of this bug." },
         { item: "if-then statement", explanation: "A conditional programming statement.", example: "The logic is a simple if-then statement." }
     ],
-    didYouKnow: "In debugging, finding the 'root cause' is essential. A single bug can cause a chain reaction of failures (a 'cascading failure'). Debugging is the process of working backward from the final effect to find the initial cause.",
-    readingActivity: {
-      title: "Reading: System Logic",
-      text: "This document explains the logic for the notification system.\n\nIf a user **creates** a new post, it **triggers** an event. The system listens for this event. **Since** we need to notify followers, the system gets the follower list from the database. **Although** this process is usually fast, it can be slow if the user has many followers.\n\nThe database query was slow, **so** we added a cache. The result is a big performance improvement.",
-      comprehensionQuestions: [
-        { question: "What is the trigger for the notification event?", answer: "A user creates a new post." },
-        { question: "Why was a cache added?", answer: "Because the database query was slow." }
-      ]
-    },
-    globalAccentLab: [
-      {
-        accent: "American English (California)",
-        speakerBio: "Chris, QA Engineer from San Jose",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m07_l03_accent_us.mp3",
-        transcript: "So, the logic is simple. If the user clicks this button, it triggers the API call. If the call is successful, then the result is displayed."
-      },
-      {
-        accent: "British English (London)",
-        speakerBio: "Ben, Developer from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m07_l03_accent_uk.mp3",
-        transcript: "Right, it's a zero conditional. When the condition is true, this event is fired. If it's false, nothing happens."
-      },
-      {
-        accent: "German English (Berlin)",
-        speakerBio: "Anna, Engineer from Berlin",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m07_l03_accent_de.mp3",
-        transcript: "The cause and effect is clear. If the memory is full, the application crashes. This is a predictable result."
-      }
-    ]
+    didYouKnow: "In debugging, finding the 'root cause' is essential. A single bug can cause a chain reaction of failures (a 'cascading failure'). Debugging is the process of working backward from the final effect to find the initial cause."
 };

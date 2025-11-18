@@ -52,13 +52,5 @@ export const lesson06: Lesson = {
         { item: "user interface (UI)", explanation: "(Recycled) The visual part of an application.", example: "The user interface should be responsive during data fetching." },
         { item: "API request", explanation: "A request to an API.", example: "The component makes an API request on load." }
     ],
-    didYouKnow: "Modern web applications often manage asynchronous data fetching with a 'state machine'. A component can be in one of several states: 'idle' (before the request starts), 'loading' (waiting for the response), 'success' (data arrived), or 'error' (the request failed). The UI automatically updates to reflect the current state.",
-    readingActivity: {
-      title: "Reading: Developer Notes on UI States",
-      text: "When the user opens the page, the component is in an **idle** state.\n\nWhen the user clicks 'Load Data', the component **is fetching** the data from the API. This is the **loading state**. The page shows a spinner because it **is loading**.\n\nIf the API request is good, the component moves to the **success state**. The data shows up.\n\nIf the request fails, the component moves to the **error state**. An error message is displayed because the data **is not loading** correctly.",
-      comprehensionQuestions: [
-        { question: "What is the UI state when the component is waiting for data?", answer: "The loading state." },
-        { question: "What happens in the error state?", answer: "An error message is displayed." }
-      ]
-    },
+    didYouKnow: "Modern web applications often manage asynchronous data fetching with a 'state machine'. A component can be in one of several states: 'idle' (before the request starts), 'loading' (waiting for the response), 'success' (data arrived), or 'error' (the request failed). The UI automatically updates to reflect the current state."
 };

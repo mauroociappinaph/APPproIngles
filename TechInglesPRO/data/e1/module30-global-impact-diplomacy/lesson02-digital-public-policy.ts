@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson02: Lesson = {
     title: "Advocacy & Digital Public Policy",
@@ -39,13 +39,5 @@ export const lesson02: Lesson = {
         { item: "policy brief", explanation: "A concise summary of a particular issue and its policy recommendations.", example: "We submitted a policy brief to the legislative committee." },
         { item: "human rights", explanation: "The basic rights and freedoms that belong to every person in the world.", example: "Access to the internet is considered a human right by some." }
     ],
-    didYouKnow: "Estonia is often considered one of the world's most advanced digital societies. It has a comprehensive digital identity system, and citizens can vote, pay taxes, and access health records online. This makes it a key case study in public policy debates about digital democracy and governance.",
-    readingActivity: {
-        title: "Reading: A Policy Brief",
-        text: "**Policy Brief: Regulating Facial Recognition Technology**\n\n**Issue**: The unregulated use of facial recognition technology poses a significant threat to digital rights and the public interest.\n\n**Recommendation**: We advocate for a moratorium on the use of this technology by law enforcement until clear, human rights-based regulations are established. Any future regulation **must** include provisions for transparency and public accountability. This new public policy **should be adopted** at a national level to ensure consistent protection for all citizens.\n\n**Conclusion**: The potential for misuse is too great to allow this technology to be deployed without strong legal safeguards. It is imperative that we act now to protect our fundamental freedoms.",
-        comprehensionQuestions: [
-            { question: "What is the main recommendation of the policy brief?", answer: "A moratorium (a temporary prohibition) on the use of facial recognition by law enforcement until regulations are established." },
-            { question: "What does the brief say 'must' be included in any future regulation?", answer: "Provisions for transparency and public accountability." }
-        ]
-    }
+    didYouKnow: "Estonia is often considered one of the world's most advanced digital societies. It has a comprehensive digital identity system, and citizens can vote, pay taxes, and access health records online. This makes it a key case study in public policy debates about digital democracy and governance."
 };

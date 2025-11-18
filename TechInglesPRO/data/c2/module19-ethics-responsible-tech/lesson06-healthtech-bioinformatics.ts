@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson06: Lesson = {
     title: "HealthTech & Bioinformatics",
@@ -47,13 +47,5 @@ export const lesson06: Lesson = {
         { item: "data governance", explanation: "(Recycled) The overall management of the availability, usability, integrity, and security of data.", example: "Our healthtech platform has a robust data governance framework." },
         { item: "regulatory compliance", explanation: "Adherence to laws, regulations, guidelines and specifications relevant to a business.", example: "Regulatory compliance is non-negotiable in the healthtech industry." }
     ],
-    didYouKnow: "In bioinformatics, one of the biggest challenges is not just analyzing the data, but integrating different types of data (genomics, proteomics, clinical data) into a single, coherent model. This requires a combination of deep biological knowledge and advanced data engineering.",
-    readingActivity: {
-        title: "Reading: A HealthTech Research Abstract",
-        text: "**Objective**: To evaluate the efficacy of a new AI algorithm for early disease detection.\n\n**Methods**: A diagnostic algorithm **was developed** using machine learning. It **was trained** on a dataset of 50,000 anonymized patient records. The model's performance **was then validated** against a separate control group.\n\n**Results**: The findings **conclusively demonstrate** that the algorithm can identify disease markers with 98% accuracy. This is a 25% improvement over traditional methods. All patient data **was handled** in full compliance with international privacy regulations.\n\n**Conclusion**: This bioinformatics tool shows significant promise for improving patient outcomes.",
-        comprehensionQuestions: [
-            { question: "How was the algorithm's performance validated?", answer: "It was validated against a separate control group." },
-            { question: "What do the findings 'conclusively demonstrate'?", answer: "That the algorithm can identify disease markers with 98% accuracy." }
-        ]
-    }
+    didYouKnow: "In bioinformatics, one of the biggest challenges is not just analyzing the data, but integrating different types of data (genomics, proteomics, clinical data) into a single, coherent model. This requires a combination of deep biological knowledge and advanced data engineering."
 };

@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson02: Lesson = {
     title: "Portfolio & Personal Branding",
@@ -35,8 +35,7 @@ export const lesson02: Lesson = {
     phrasalVerbs: [
         { item: "walk through", explanation: "(Recycled) To guide someone through a process or story.", example: "Let me walk you through the design process for this project." }
     ],
-    compoundWords: [
-        { item: "case study", explanation: "A detailed account of a project, including the problem, process, and outcome.", example: "Each project in my portfolio is presented as a case study." },
+    didYouKnow: "The field of computer science progressed rapidly after World War II. The transistor (1947) and integrated circuit (1958) revolutionized computing and led to the modern tech industry. The field of computer science progressed rapidly after World War II. The transistor (1947) and integrated circuit (1958) revolutionized computing and led to the modern tech industry. The field of computer science progressed rapidly after World War II. The transistor (1947) and integrated circuit (1958) revolutionized computing and led to the modern tech industry. case study",
         { item: "elevator pitch", explanation: "A short, persuasive speech that you can use to introduce yourself and your work.", example: "Every professional should have a polished elevator pitch." }
     ],
     readingActivity: {

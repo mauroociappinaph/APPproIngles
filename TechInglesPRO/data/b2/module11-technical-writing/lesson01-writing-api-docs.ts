@@ -50,25 +50,7 @@ export const lesson01: Lesson = {
         { item: "request body", explanation: "Sinónimo de 'payload', los datos enviados en una solicitud.", example: "The request body must be a valid JSON object." },
         { item: "data schema", explanation: "La estructura que deben tener los datos.", example: "The data schema defines all the properties and their types." }
     ],
-    didYouKnow: "When writing for a global audience, be mindful of regional differences. For example, in American English, 'to table a discussion' means to postpone it, but in British English, it means to discuss it now! Sticking to clear, universal terms and noting spelling differences (e.g., color/colour, organize/organise) makes your documentation much more effective.",
-    globalAccentLab: [
-      {
-        accent: "American English (California)",
-        speakerBio: "Chad, Developer Advocate from San Francisco",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b2_m11_l01_accent_us.mp3",
-        transcript: "To use this endpoint, send a POST request with the user details in the payload. Make sure you include your API key in the header."
-      },
-      {
-        accent: "British English (London)",
-        speakerBio: "Penelope, Technical Writer from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b2_m11_l01_accent_uk.mp3",
-        transcript: "Right, for this endpoint, do not send more than 50 requests per second. The response will be a JSON object with a 200 status code on success."
-      },
-      {
-        accent: "German English (Berlin)",
-        speakerBio: "Gisela, API Developer from Berlin",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b2_m11_l01_accent_de.mp3",
-        transcript: "You must refer to the data schema for the correct payload structure. Send the request to this endpoint and include the token in the header."
+    didYouKnow: "When writing for a global audience, be mindful of regional differences. For example, in American English, 'to table a discussion' means to postpone it, but in British English, it means to discuss it now! Sticking to clear, universal terms and noting spelling differences (e.g., color/colour, organize/organise) makes your documentation much more effective. American English (California) Chad, Developer Advocate from San Francisco https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b2_m11_l01_accent_us.mp3 To use this endpoint, send a POST request with the user details in the payload. Make sure you include your API key in the header.",
       }
     ],
     readingActivity: {

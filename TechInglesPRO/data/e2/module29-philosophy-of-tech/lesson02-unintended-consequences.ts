@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson02: Lesson = {
     title: "Technology's Unintended Consequences",
@@ -39,13 +39,5 @@ export const lesson02: Lesson = {
         { item: "moral hazard", explanation: "A situation where one party gets involved in a risky event knowing that it is protected against the risk and the other party will incur the cost.", example: "Does platform immunity create a moral hazard for social media companies?" },
         { item: "precautionary principle", explanation: "The principle that the introduction of a new product or process whose ultimate effects are disputed or unknown should be resisted.", example: "Some argue we should apply the precautionary principle to the development of artificial general intelligence." }
     ],
-    didYouKnow: "A relevant concept is 'Goodhart's Law', often summarized as: 'When a measure becomes a target, it ceases to be a good measure.' For example, if a developer's performance is measured by 'lines of code written', they may write a lot of useless code just to meet the target. This is a classic unintended consequence of a poorly chosen metric.",
-    readingActivity: {
-        title: "Reading: A Case Study in Unintended Consequences",
-        text: "The invention of the automobile is a powerful example. The intended consequence was faster, more convenient personal transport. This was the first-order effect.\n\nHowever, it gave rise to massive, unforeseen second-order effects. It led to the creation of suburbs, which in turn changed the nature of cities and communities. It also created a dependency on fossil fuels, giving rise to geopolitical conflicts and a major negative externality: pollution and climate change.\n\nHad the inventors foreseen these ramifications, they might have pursued a different path. This case study shows that we must think about the long-term societal impact of our innovations, not just their immediate benefits.",
-        comprehensionQuestions: [
-            { question: "What was the 'first-order effect' of the automobile?", answer: "Faster, more convenient personal transport." },
-            { question: "What is one of the 'second-order effects' mentioned in the text?", answer: "The creation of suburbs, dependency on fossil fuels, geopolitical conflicts, or pollution and climate change." }
-        ]
-    }
+    didYouKnow: "A relevant concept is 'Goodhart's Law', often summarized as: 'When a measure becomes a target, it ceases to be a good measure.' For example, if a developer's performance is measured by 'lines of code written', they may write a lot of useless code just to meet the target. This is a classic unintended consequence of a poorly chosen metric."
 };

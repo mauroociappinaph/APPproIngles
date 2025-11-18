@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson03: Lesson = {
     title: "NGOs & Sustainable Development",
@@ -40,13 +40,5 @@ export const lesson03: Lesson = {
         { item: "grant writing", explanation: "The practice of writing a proposal to request funding.", example: "Grant writing is a very competitive and specialized skill." },
         { item: "tech for good", explanation: "A movement and community that uses technology to create solutions for social and environmental problems.", example: "The 'Tech for Good' sector is growing rapidly." }
     ],
-    didYouKnow: "Many tech companies offer grants and volunteer programs to support 'Tech for Good' initiatives. For example, Google.org provides funding and employee expertise to non-profits using technology to tackle global challenges.",
-    readingActivity: {
-        title: "Reading: A Grant Proposal Summary",
-        text: "**Project Title**: Connect & Learn: Bridging the Digital Divide in Rural Communities.\n\n**Abstract**: This grant proposal outlines a project to provide internet access and digital literacy training to 5,000 students in underserved rural areas. By installing solar-powered community internet hubs, we aim to address the digital divide.\n\n**Alignment with SDGs**: This initiative directly contributes to Sustainable Development Goal 4 (Quality Education) and SDG 10 (Reduced Inequalities).\n\n**Impact Assessment**: Our pilot program in a similar region demonstrates a 40% improvement in educational outcomes and a 25% increase in access to online resources. We advocate for the expansion of this successful model.",
-        comprehensionQuestions: [
-            { question: "What is the main goal of the proposed project?", answer: "To provide internet access and digital literacy training to 5,000 students in rural areas." },
-            { question: "Which two Sustainable Development Goals (SDGs) does the project align with?", answer: "SDG 4 (Quality Education) and SDG 10 (Reduced Inequalities)." }
-        ]
-    }
+    didYouKnow: "Many tech companies offer grants and volunteer programs to support 'Tech for Good' initiatives. For example, Google.org provides funding and employee expertise to non-profits using technology to tackle global challenges."
 };

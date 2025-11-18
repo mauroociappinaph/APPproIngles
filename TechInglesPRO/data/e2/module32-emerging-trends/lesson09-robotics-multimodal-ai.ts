@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson09: Lesson = {
     title: "Robotic Automation & Multimodal AI",

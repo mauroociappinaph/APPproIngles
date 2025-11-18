@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson04: Lesson = {
     title: "Writing Formal Reports & Proposals",
@@ -46,18 +46,7 @@ export const lesson04: Lesson = {
     compoundWords: [
         { item: "technical report", explanation: "A document describing the process, progress, or results of technical research.", example: "The technical report is over 50 pages long." },
     ],
-    didYouKnow: "In formal writing, participle clauses ('Having analyzed the data,...') are a sophisticated way to combine sentences and show the relationship between ideas, making your writing more fluent and professional.",
-    functionalChunks: {
-        title: "Functional Chunks: Writing Reports & Emails",
-        chunks: [
-            { chunk: "Attached you’ll find the weekly summary. Please let me know if you have questions.", usage: "A standard, professional way to introduce an attached report in an email." }
-        ]
-    },
-    readingActivity: {
-        title: "Reading: A Formal Proposal",
-        text: "## Proposal: Migration of the Legacy CRM System\n\n**Executive Summary**\nThis document proposes a complete overhaul of our legacy CRM system, **which is now over 15 years old and unsupported**.\n\n**Having analyzed the maintenance costs and security risks**, our team has concluded that a full migration is the only viable long-term solution. The current system, **which suffers from frequent outages**, is hindering our sales team's productivity.\n\nOur recommendation is to migrate to a modern, cloud-based platform. We will **have the migration plan audited** by an external security firm before we begin. The proposal suggests a phased rollout to minimize disruption.",
-        comprehensionQuestions: [
-            { question: "What is the extra, non-essential information given about the legacy CRM system?", answer: "That it is now over 15 years old and unsupported." },
+    didYouKnow: "In formal writing, participle clauses ('Having analyzed the data,...') are a sophisticated way to combine sentences and show the relationship between ideas, making your writing more fluent and professional. Functional Chunks: Writing Reports & Emails Attached you’ll find the weekly summary. Please let me know if you have questions.",
             { question: "What did the team do before concluding that a migration is needed?", answer: "They analyzed the maintenance costs and security risks." }
         ]
     }

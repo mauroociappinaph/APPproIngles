@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson02: Lesson = {
     title: "Communicating with Executives (Managing Up)",
@@ -58,11 +58,7 @@ export const lesson02: Lesson = {
         { item: "executive summary", explanation: "A brief overview of a long report, designed for high-level decision-makers.", example: "Just read the executive summary; it has all you need to know." },
         { item: "business impact", explanation: "The effect that an event or project has on a business.", example: "Focus on the business impact, not the implementation details." }
     ],
-    didYouKnow: "The 'elevator pitch' is a key skill for managing up. The concept comes from the idea that you should be able to explain your project's value to an executive in the time it takes to share an elevator ride (about 30-60 seconds). It forces you to be concise and focus on the 'bottom line'.",
-    functionalChunks: {
-        title: "Functional Chunks: Framing Tech for Business",
-        chunks: [
-            { chunk: "This isn't a cost; it's an investment in our future scalability.", usage: "To reframe an expense as a strategic investment." },
+    didYouKnow: "The 'elevator pitch' is a key skill for managing up. The concept comes from the idea that you should be able to explain your project's value to an executive in the time it takes to share an elevator ride (about 30-60 seconds). It forces you to be concise and focus on the 'bottom line'. Functional Chunks: Framing Tech for Business This isn't a cost; it's an investment in our future scalability.",
             { chunk: "To put it in business terms, this technical debt is costing us X in lost productivity each quarter.", usage: "To translate a technical problem into a financial impact." },
             { chunk: "The primary business driver for this migration is risk mitigation.", usage: "To justify a technical project by connecting it to a core business need." },
             { chunk: "This initiative will directly impact our [revenue/cost/retention] KPI by...", usage: "To connect your project's outcome to a specific, measurable business metric." },

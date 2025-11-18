@@ -61,22 +61,5 @@ export const lesson05: Lesson = {
     compoundWords: [
         { item: "access rights", explanation: "The permissions an individual user holds for a specific system or resource.", example: "The system administrator manages the access rights." }
     ],
-    didYouKnow: "In computer security, the 'Principle of Least Privilege' states that a user should only be given the minimum levels of access – or permissions – that they need to perform their job functions. This is why you often need to ask for permission to access new systems.",
-    readingActivity: {
-        title: "Reading: Asking for Help",
-        text: "Hi Sarah,\n\nI have a blocker. I **can** write the code for the new feature, but I **can't** test it. I **need** access to the staging server. I don't have permission.\n\n**Can I have** access, please? I **want** to finish this task today, but I **can't** without your help.\n\nThanks,\nLeo",
-        comprehensionQuestions: [
-            { question: "What can Leo do?", answer: "He can write the code for the new feature." },
-            { question: "What does he need?", answer: "He needs access to the staging server." }
-        ]
-    },
-    functionalChunks: {
-        title: "Functional Chunks: Asking for Help",
-        chunks: [
-            { chunk: "I'm having a problem with...", usage: "To introduce a problem." },
-            { chunk: "I can't seem to...", usage: "A common phrase to describe an action you are unable to do, even after trying." },
-            { chunk: "Could you help me with this?", usage: "A polite way to ask for direct help." },
-            { chunk: "I need [X] to continue.", usage: "To state a specific blocker." }
-        ]
-    }
+    didYouKnow: "In computer security, the 'Principle of Least Privilege' states that a user should only be given the minimum levels of access – or permissions – that they need to perform their job functions. This is why you often need to ask for permission to access new systems."
 };

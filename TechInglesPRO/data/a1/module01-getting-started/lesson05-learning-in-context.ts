@@ -55,26 +55,12 @@ export const lesson05: Lesson = {
     readingActivity: {
       title: "Reading: The Two Brains",
       text: "Imagine you have two 'brains' for learning. The Analytical Brain (explicit) is slow, conscious, and effortful. It loves rules and theories. The Intuitive Brain (implicit) is fast, automatic, and works without you realizing it. It loves patterns and examples. When you first learn a language in school, you use your Analytical Brain to memorize grammar. But to become fluent, you need to train your Intuitive Brain. You do this with lots of practice, listening, and reading. The goal is to make English feel as natural and instinctive as your first language.",
-      comprehensionQuestions: [
-        { question: "Which 'brain' is slow and effortful?", answer: "The Analytical Brain (explicit learning)." },
-        { question: "How do you train the 'Intuitive Brain'?", answer: "With lots of practice, listening, and reading." }
+        comprehensionQuestions: [
+        {
+          question: "Which 'brain' is slow and effortful?",
+          answer: "The Analytical Brain (explicit)."
+        }
       ]
     },
-    listeningActivity: {
-        title: "Listening: Senior Dev Mentoring",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a1_m01_l05_listening.mp3",
-        transcript: "Junior Dev: 'I don't understand, how do you know this code is wrong? It works.' \nSenior Dev: 'That's a good question. It's... a feeling. I've just seen this pattern lead to bugs hundreds of time before. That's the implicit part of learning to code. The explicit part is knowing the name for it: it's called a 'race condition'. Let's talk about what that is.'",
-        comprehensionQuestions: [
-            { question: "What does the Senior Dev call his ability to see the wrong code?", answer: "A feeling." },
-            { question: "What is the 'explicit' part of the knowledge, according to the Senior Dev?", answer: "Knowing the name for the pattern ('race condition')." }
-        ]
-    },
-    functionalChunks: {
-        title: "Functional Chunks: Talking About Learning",
-        chunks: [
-            { chunk: "I'm starting to get the hang of it.", usage: "To say you are beginning to understand or become competent at a new skill." },
-            { chunk: "I learn best by doing.", usage: "A phrase to say that you learn well from practice, not just theory." },
-            { chunk: "It's starting to click.", usage: "An informal way to say you are beginning to understand something." },
-        ]
-    }
+
 };

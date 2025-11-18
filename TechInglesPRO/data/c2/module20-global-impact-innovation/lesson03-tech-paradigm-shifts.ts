@@ -49,13 +49,7 @@ export const lesson03: Lesson = {
     compoundWords: [
         { item: "tipping point", explanation: "(Recycled) El punto en el que una serie de pequeños cambios se vuelve lo suficientemente significativa como para causar un cambio mayor.", example: "We may have reached a tipping point for the adoption of electric vehicles." }
     ],
-    didYouKnow: "The 'S-curve' model of technology adoption was popularized by Everett Rogers in his book 'Diffusion of Innovations'. He categorized adopters into five groups: Innovators, Early Adopters, Early Majority, Late Majority, and Laggards. A technology 'crosses the chasm' when it moves from the Early Adopters to the Early Majority.",
-    globalAccentLab: [
-      {
-        accent: "American English (US)",
-        speakerBio: "Alex, Tech Analyst from New York",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m20_l03_accent_us.mp3",
-        transcript: "You can see on the S-curve that this is more than an incremental improvement. We're at a tipping point for a major paradigm shift that will disrupt incumbent players."
+    didYouKnow: "The 'S-curve' model of technology adoption was popularized by Everett Rogers in his book 'Diffusion of Innovations'. He categorized adopters into five groups: Innovators, Early Adopters, Early Majority, Late Majority, and Laggards. A technology 'crosses the chasm' when it moves from the Early Adopters to the Early Majority. American English (US) Alex, Tech Analyst from New York https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m20_l03_accent_us.mp3 You can see on the S-curve that this is more than an incremental improvement. We're at a tipping point for a major paradigm shift that will disrupt incumbent players.",
       },
       {
         accent: "British English (UK)",

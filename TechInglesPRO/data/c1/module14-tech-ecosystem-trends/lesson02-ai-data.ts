@@ -50,19 +50,7 @@ export const lesson02: Lesson = {
         { item: "neural network", explanation: "Un modelo computacional inspirado en el cerebro humano, fundamental en el 'deep learning'.", example: "Transformers are a type of neural network architecture." },
         { item: "data pipeline", explanation: "Una serie de pasos de procesamiento de datos.", example: "We have a data pipeline to clean and prepare the information for the model." }
     ],
-    didYouKnow: "'Fine-tuning' is a powerful concept in AI. A massive Large Language Model is 'pre-trained' on the entire internet, which is very expensive. Then, you can take this general model and do a much cheaper, shorter 'fine-tuning' training on a specific dataset (like your company's documents) to make it an expert in a specific domain.",
-    globalAccentLab: [
-      {
-        accent: "American English (California)",
-        speakerBio: "Megan, Machine Learning Engineer from San Francisco",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c1_m14_l02_accent_us.mp3",
-        transcript: "So, the LLM is a type of neural network. The inference process refers to when the model makes a prediction based on your prompt."
-      },
-      {
-        accent: "British English (London)",
-        speakerBio: "Samir, AI Product Manager from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c1_m14_l02_accent_uk.mp3",
-        transcript: "We're using the Gemini API to interact with the model. We've fine-tuned it on our own dataset to improve the responses for our use case."
+    didYouKnow: "'Fine-tuning' is a powerful concept in AI. A massive Large Language Model is 'pre-trained' on the entire internet, which is very expensive. Then, you can take this general model and do a much cheaper, shorter 'fine-tuning' training on a specific dataset (like your company's documents) to make it an expert in a specific domain. American English (California) Megan, Machine Learning Engineer from San Francisco https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c1_m14_l02_accent_us.mp3 So, the LLM is a type of neural network. The inference process refers to when the model makes a prediction based on your prompt.",
       },
       {
         accent: "German English (Berlin)",

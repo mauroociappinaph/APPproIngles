@@ -48,8 +48,7 @@ export const lesson02: Lesson = {
     speaking: "Describe a recent task you completed. First, use simple, active verbs. Then, describe it again using nominalization to sound more formal.",
     speakingPracticeMode: 'feedback',
     phrasalVerbs: [],
-    compoundWords: [
-        { item: "post-mortem", explanation: "A meeting or document that analyzes an incident after it has occurred.", example: "We have a post-mortem scheduled for this afternoon." },
+    didYouKnow: "Technical writing evolved from military and engineering documentation in the 1940s. The first computer manuals were written as punch card instructions. Technical writing evolved from military and engineering documentation in the 1940s. The first computer manuals were written as punch card instructions. Technical writing evolved from military and engineering documentation in the 1940s. The first computer manuals were written as punch card instructions. post-mortem",
         { item: "technical report", explanation: "A formal document that describes the process, progress, or results of a technical investigation.", example: "He is writing a technical report on the performance tests." }
     ],
     globalAccentLab: [

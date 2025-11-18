@@ -49,57 +49,5 @@ export const lesson02: Lesson = {
         { item: "chat thread", explanation: "A conversation or series of messages about a specific topic.", example: "Let's discuss this in the chat thread." },
         { item: "inbox zero", explanation: "A rigorous approach to email management that aims to keep the inbox empty at all times.", example: "I try to reach inbox zero every day to stay organized." }
     ],
-    didYouKnow: "The term 'chat thread' is related to the programming concept of 'threading'. In programming, 'threading' allows a program to split itself into multiple 'threads' or parallel lines of execution. Similarly, a 'chat thread' allows a conversation to split into a parallel line of discussion, keeping the main channel clean.",
-    readingActivity: {
-      title: "Reading: An Email to the Team",
-      text: "Subject: Update on the new design\n\nHi Team,\n\nI sent the designer an email with our feedback. She can't make the changes today, but she can work on them tomorrow morning. Please read her comments in the #design channel thread.\n\nThanks,\nLeo",
-      comprehensionQuestions: [
-        { question: "Who did Leo send an email to?", answer: "He sent an email to the designer." },
-        { question: "Where can the team read the designer's comments?", answer: "In the #design channel thread." }
-      ]
-    },
-    listeningActivity: {
-        title: "Listening: A Slack Message",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a2_m04_l02_listening.mp3",
-        transcript: "Hi Sarah, can you look at my comment on ticket #789? I can't reproduce the bug, so I think we can close the issue.",
-        comprehensionQuestions: [
-            { question: "What does the speaker want Sarah to do?", answer: "He wants her to look at his comment on ticket #789." },
-            { question: "Why does he think they can close the issue?", answer: "Because he can't reproduce the bug." }
-        ]
-    },
-    pronunciationClinic: {
-      title: "Pronunciation Clinic: Communication Words",
-      explanation: "Let's practice some key words for team communication.",
-      examples: [
-        { term: "mes-sage", phonetic: "/ˈmesɪdʒ/", tip: "The second syllable has a short 'i' sound, like in 'sit'." },
-        { term: "com-ment", phonetic: "/ˈkɒment/", tip: "Stress the first syllable: 'COM-ment'." },
-        { term: "feed-back", phonetic: "/ˈfiːdbæk/", tip: "Stress the first syllable: 'FEED-back'." }
-      ]
-    },
-    globalAccentLab: [
-      {
-        accent: "British English (London)",
-        speakerBio: "Chloe, Product Manager from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a2_m04_l02_accent_uk.mp3",
-        transcript: "Right, I'll send an email with the feedback. Can you follow up with a message in the main channel?"
-      },
-      {
-        accent: "Australian English (Sydney)",
-        speakerBio: "Liam, Developer from Sydney",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a2_m04_l02_accent_au.mp3",
-        transcript: "No worries, mate. I'll reach out to the designer. I can't do it today, but I'll get it done tomorrow."
-      },
-       {
-        accent: "American English (California)",
-        speakerBio: "Brian, Developer from California",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a2_m04_l02_accent_us.mp3",
-        transcript: "Hey, can you check your email? I sent you a message with my feedback. Just reply in the thread."
-      },
-      {
-        accent: "German English (Berlin)",
-        speakerBio: "Gunter, Engineer from Berlin",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a2_m04_l02_accent_de.mp3",
-        transcript: "I cannot find the comment. Can you send me a message on Slack with the link to the thread?"
-      }
-    ]
+    didYouKnow: "The term 'chat thread' is related to the programming concept of 'threading'. In programming, 'threading' allows a program to split itself into multiple 'threads' or parallel lines of execution. Similarly, a 'chat thread' allows a conversation to split into a parallel line of discussion, keeping the main channel clean."
 };

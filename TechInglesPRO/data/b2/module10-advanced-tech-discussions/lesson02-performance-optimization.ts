@@ -56,19 +56,7 @@ export const lesson02: Lesson = {
         { item: "cache hit", explanation: "Cuando se encuentra un dato solicitado en la caché.", example: "A high cache hit ratio is good for performance." },
         { item: "request queue", explanation: "Una cola donde se almacenan las solicitudes entrantes antes de ser procesadas.", example: "The request queue is getting too long, we need more servers." }
     ],
-    didYouKnow: "A famous saying in performance optimization is, 'Premature optimization is the root of all evil.' This means that developers should not waste time making code faster until they have proof (from a 'benchmark' or 'profiling' tool) that a specific part of the code is actually a bottleneck.",
-    globalAccentLab: [
-      {
-        accent: "American English (California)",
-        speakerBio: "Kevin, Performance Engineer from San Francisco",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b2_m10_l02_accent_us.mp3",
-        transcript: "The response time is too high. It might be a caching issue. It could also be a bottleneck in the database. It can't be the network, I already checked that."
-      },
-      {
-        accent: "British English (London)",
-        speakerBio: "Clare, SRE from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b2_m10_l02_accent_uk.mp3",
-        transcript: "This must be the cause of the slowdown. The benchmarks show a clear regression. This change could be the optimization we need to speed things up."
+    didYouKnow: "A famous saying in performance optimization is, 'Premature optimization is the root of all evil.' This means that developers should not waste time making code faster until they have proof (from a 'benchmark' or 'profiling' tool) that a specific part of the code is actually a bottleneck. American English (California) Kevin, Performance Engineer from San Francisco https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b2_m10_l02_accent_us.mp3 The response time is too high. It might be a caching issue. It could also be a bottleneck in the database. It can't be the network, I already checked that.",
       },
       {
         accent: "German English (Berlin)",

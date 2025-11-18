@@ -50,13 +50,5 @@ export const lesson01: Lesson = {
         { item: "long-term vision", explanation: "The company's or product's goals for the distant future.", example: "Every technical decision should be aligned with our long-term vision." },
         { item: "strategic alignment", explanation: "The process of linking an organization's structure and resources with its strategy and business goals.", example: "We need to ensure strategic alignment between engineering and product." }
     ],
-    didYouKnow: "A common mistake with roadmaps is treating them as a fixed timeline of features. A modern product roadmap focuses on outcomes, not outputs. Instead of listing features ('Output: Build a new search bar'), it lists customer problems or business goals ('Outcome: Improve user's ability to find products by 20%'). This gives the team autonomy to find the best solution.",
-    readingActivity: {
-        title: "Reading: Technical Roadmap Excerpt",
-        text: "**Technical Roadmap 2025-2026**\n\n**Vision**: To create the industry's most reliable and scalable platform.\n\n**H1 2025: Foundational Stability.** In the first half of 2025, we **will be focusing** on paying down critical technical debt. By the end of H1, we **will have migrated** the main database to a more robust solution.\n\n**H2 2025: Scalability Enhancements.** During this period, our teams **will be implementing** a new microservices architecture. By the end of the year, all legacy monolith services **will have been phased out**.\n\nThis initiative is a trade-off: it means fewer new features in 2025, but it provides the foundation for faster growth in 2026 and beyond.",
-        comprehensionQuestions: [
-            { question: "What will the teams be focusing on in the first half of 2025?", answer: "Paying down critical technical debt." },
-            { question: "What will have happened by the end of 2025?", answer: "All legacy monolith services will have been phased out." }
-        ]
-    }
+    didYouKnow: "A common mistake with roadmaps is treating them as a fixed timeline of features. A modern product roadmap focuses on outcomes, not outputs. Instead of listing features ('Output: Build a new search bar'), it lists customer problems or business goals ('Outcome: Improve user's ability to find products by 20%'). This gives the team autonomy to find the best solution."
 };

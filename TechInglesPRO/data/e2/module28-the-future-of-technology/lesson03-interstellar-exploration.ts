@@ -43,11 +43,7 @@ export const lesson03: Lesson = {
         { item: "thought experiment", explanation: "An exercise of the imagination to explore the consequences of a theory.", example: "Let's conduct a thought experiment about the paradoxes of time travel." },
         { item: "prime directive", explanation: "A guiding principle that is not to be violated. (Popularized by Star Trek)", example: "The mission's prime directive is non-interference." }
     ],
-    didYouKnow: "The Drake Equation is a famous formula created by astronomer Frank Drake in 1961. It's a probabilistic argument used to estimate the number of active, communicative extraterrestrial civilizations in the Milky Way galaxy. It's a great example of a 'thought experiment' used in science.",
-    functionalChunks: {
-        title: "Functional Chunks: Debating Frontier Science",
-        chunks: [
-            { chunk: "From a relativistic standpoint...", usage: "To frame an argument within the context of relativity." },
+    didYouKnow: "The Drake Equation is a famous formula created by astronomer Frank Drake in 1961. It's a probabilistic argument used to estimate the number of active, communicative extraterrestrial civilizations in the Milky Way galaxy. It's a great example of a 'thought experiment' used in science. Functional Chunks: Debating Frontier Science From a relativistic standpoint...",
             { chunk: "The ethical imperative must be...", usage: "To state a strong moral or ethical position." },
             { chunk: "Hypothetically, if we were to encounter...", usage: "To begin a speculative scenario." },
             { chunk: "That premise rests on the assumption that...", usage: "To challenge the underlying assumption of an argument." },

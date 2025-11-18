@@ -44,13 +44,5 @@ export const lesson09: Lesson = {
         { item: "state management", explanation: "(Recycled) The process of managing the data that an application needs.", example: "Choosing a state management library is a key architectural decision." },
         { item: "race condition", explanation: "(Recycled) An error where the outcome depends on the unpredictable sequence of events.", example: "Libraries like Redux Saga have built-in tools to help manage race conditions." }
     ],
-    didYouKnow: "An 'optimistic UI' is a great example of a user experience trade-off. You are 'optimistically' assuming the server request will succeed and updating the UI instantly. This feels much faster to the user. The trade-off is that you have to write extra code to handle the case where the request fails and you need to 'roll back' the UI change.",
-    readingActivity: {
-        title: "Reading: State Management Trade-offs",
-        text: "Team Lead: 'We need to choose a state management library.'\n\nDev A: 'I think a simple library is **better**. It has **less boilerplate** and it's **easier** to learn.'\n\nDev B: 'I agree it's easier, but it's also **less powerful**. If our application **grows** more complex in the future, we **will have** problems. A more advanced library like Redux is **more scalable**.'\n\nDev A: 'That's true. But Redux is **more complex**. If we **use** Redux, our new developers **will take longer** to become productive.'\n\nTeam Lead: 'It's a classic trade-off. We need to decide what is **more important** for us right now: speed of development or long-term scalability.'",
-        comprehensionQuestions: [
-            { question: "What is the main advantage of the simple library, according to Dev A?", answer: "It has less boilerplate and is easier to learn." },
-            { question: "What is the main advantage of Redux, according to Dev B?", answer: "It is more scalable." }
-        ]
-    }
+    didYouKnow: "An 'optimistic UI' is a great example of a user experience trade-off. You are 'optimistically' assuming the server request will succeed and updating the UI instantly. This feels much faster to the user. The trade-off is that you have to write extra code to handle the case where the request fails and you need to 'roll back' the UI change."
 };

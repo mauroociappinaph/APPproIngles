@@ -53,33 +53,5 @@ export const lesson02: Lesson = {
         { item: "set up", explanation: "Instalar y configurar un nuevo dispositivo o software.", example: "I'm setting up a new development environment." },
     ],
     compoundWords: [],
-    didYouKnow: "The difference between a 'framework' and a 'library' is a key concept. With a library, *you* call the code (e.g., `myChart = new ChartLibrary()`). With a framework, *it* calls your code (the framework tells your component when to render). This is called 'Inversion of Control'.",
-    readingActivity: {
-        title: "Reading: Choosing an Editor",
-        text: "I am a new developer. I need **a** code editor. I see two popular options: VS Code and Sublime Text.\n\nVS Code is **more popular** than Sublime Text. It has a larger community. I think it is **better** for beginners.\n\nSublime Text is **older**, and some people say it is **faster** than VS Code. However, I **prefer** to use VS Code because it has more features.\n\n**The** best editor for you depends on your personal preference.",
-        comprehensionQuestions: [
-            { question: "Which editor does the author say is more popular?", answer: "VS Code." },
-            { question: "Why does the author prefer VS Code?", answer: "Because it has more features." }
-        ]
-    },
-    globalAccentLab: [
-      {
-        accent: "American English (New York)",
-        speakerBio: "Alex, DevOps Engineer from New York",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a1_m02_l02_accent_us.mp3",
-        transcript: "For the frontend, we use **a** React **framework**. I **prefer** it because its ecosystem is **better than** Angular's. We also use **a** Node.js **API**, and the code's in **a** GitHub **repository**."
-      },
-      {
-        accent: "British English (London)",
-        speakerBio: "Ben, Tech Lead from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a1_m02_l02_accent_uk.mp3",
-        transcript: "Right, for this project, we're using **the** Django **framework**. I **like** it because it's **more integrated** than Flask. The code is stored in **a** Git **repository** and we have **an API** for the mobile app."
-      },
-      {
-        accent: "German English (Berlin)",
-        speakerBio: "Anke, Software Architect from Berlin",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a1_m02_l02_accent_de.mp3",
-        transcript: "Our tech stack is **a** Java **framework** for the backend. For the frontend, we use **a library** called Vue. I think it is **easier** to learn than React. The **version control** is Git."
-      }
-    ]
+    didYouKnow: "The difference between a 'framework' and a 'library' is a key concept. With a library, *you* call the code (e.g., `myChart = new ChartLibrary()`). With a framework, *it* calls your code (the framework tells your component when to render). This is called 'Inversion of Control'."
 };

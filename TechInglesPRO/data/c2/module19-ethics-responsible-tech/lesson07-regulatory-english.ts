@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson07: Lesson = {
     title: "Regulatory English for International Standards",
@@ -49,11 +49,7 @@ export const lesson07: Lesson = {
         { item: "quality management system (QMS)", explanation: "A formalized system that documents processes, procedures, and responsibilities for achieving quality policies and objectives.", example: "Our QMS is certified under ISO 9001." },
         { item: "regulatory body", explanation: "A public authority or government agency responsible for exercising autonomous authority over some area of human activity in a regulatory or supervisory capacity.", example: "The FDA is a powerful regulatory body." }
     ],
-    didYouKnow: "The FDA approval process in the U.S. and the CE marking process in Europe are fundamentally different. The FDA directly reviews and approves products (a 'pre-market approval' system). For many products, the CE mark is a self-certification where the manufacturer declares conformity, though for higher-risk products, a 'Notified Body' (a third-party organization) must be involved.",
-    functionalChunks: {
-        title: "Functional Chunks: Handling a Regulatory Audit",
-        chunks: [
-            { chunk: "As you can see in section [X] of our dossier...", usage: "To direct an auditor to specific evidence in your documentation." },
+    didYouKnow: "The FDA approval process in the U.S. and the CE marking process in Europe are fundamentally different. The FDA directly reviews and approves products (a 'pre-market approval' system). For many products, the CE mark is a self-certification where the manufacturer declares conformity, though for higher-risk products, a 'Notified Body' (a third-party organization) must be involved. Functional Chunks: Handling a Regulatory Audit As you can see in section [X] of our dossier...",
             { chunk: "This process ensures our conformity with the [ISO/FDA] standard.", usage: "To explicitly state compliance with a specific regulation." },
             { chunk: "We maintain a complete audit trail for all changes.", usage: "To demonstrate traceability and accountability." },
             { chunk: "Our quality management system is designed to...", usage: "To explain the purpose and function of your QMS." },

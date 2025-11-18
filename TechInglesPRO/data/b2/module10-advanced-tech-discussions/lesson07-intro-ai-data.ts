@@ -46,32 +46,7 @@ export const lesson07: Lesson = {
     compoundWords: [
         { item: "machine learning", explanation: "Un subcampo de la IA que da a las computadoras la capacidad de aprender sin ser explícitamente programadas.", example: "Machine learning is the technology behind recommendation engines." }
     ],
-    didYouKnow: "The term 'training' a model is a powerful analogy. Just like a human, a model learns from examples. If you show it a biased dataset (e.g., only photos of doctors who are men), it will develop a biased 'worldview' and make biased predictions. This is a major ethical concern in AI.",
-    globalAccentLab: [
-      {
-        accent: "American English (California)",
-        speakerBio: "Emily, AI Researcher from Palo Alto",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b2_m10_l07_accent_us.mp3",
-        transcript: "So, training is the process we use to teach the model. We feed it a huge dataset, and the algorithm learns to recognize patterns."
-      },
-      {
-        accent: "British English (London)",
-        speakerBio: "Charles, Data Scientist from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b2_m10_l07_accent_uk.mp3",
-        transcript: "Right, so a model is essentially a program that's been trained on a dataset. It uses that training to make predictions on new data."
-      },
-      {
-        accent: "German English (Berlin)",
-        speakerBio: "Katrin, ML Engineer from Berlin",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b2_m10_l07_accent_de.mp3",
-        transcript: "Artificial Intelligence is a big field. Machine learning is a type of AI. For this, you need a model, an algorithm, and a dataset for the training."
-      }
-    ],
-    readingActivity: {
-        title: "Reading: How AI Learns",
-        text: "Artificial Intelligence (AI) learns from examples. Imagine you want to teach an AI to identify photos of dogs. First, you need a **dataset**, which **is** a large collection of photos. Some photos have dogs, and some do not. This process **is called** **training**.\n\nDuring training, a learning **algorithm** analyzes the dataset. The algorithm's job is to find the patterns that define a 'dog' (e.g., fur, four legs, a tail). The result of this training **is** a **model**. This model **refers to** the program that can now look at a new photo and predict if it contains a dog.",
-        comprehensionQuestions: [
-            { question: "What is a 'dataset' in this context?", answer: "A large collection of photos, some with dogs and some without." },
+    didYouKnow: "The term 'training' a model is a powerful analogy. Just like a human, a model learns from examples. If you show it a biased dataset (e.g., only photos of doctors who are men), it will develop a biased 'worldview' and make biased predictions. This is a major ethical concern in AI. American English (California) Emily, AI Researcher from Palo Alto https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b2_m10_l07_accent_us.mp3 So, training is the process we use to teach the model. We feed it a huge dataset, and the algorithm learns to recognize patterns.",
             { question: "What is the final result of the training process?", answer: "A 'model', which is a program that can make predictions." }
         ]
     }

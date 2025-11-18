@@ -30,37 +30,6 @@ export const lesson05: Lesson = {
     phrasalVerbs: [],
     compoundWords: [],
     didYouKnow: "In negotiations, asking 'How?' and 'What?' questions ('What are the main challenges here?') instead of 'Why?' questions ('Why did you do it that way?') can be more constructive. 'Why' can sound accusatory, while 'What' and 'How' are more collaborative and future-focused.",
-    readingActivity: {
-        title: "Reading: A Code Review Negotiation",
-        text: "Alex: 'Thanks for the PR. The code works. I was just wondering, **do you think we could** use a 'map' function here instead of a 'for' loop? It might be a bit more readable.'\n\nBen: 'I used a 'for' loop because it's more performant in this specific case.'\n\nAlex: 'Ah, I see your point about performance. That's a valid concern. **How about we** add a short comment explaining why the 'for' loop was chosen? That way, we get the performance benefit and future developers will understand the decision.'\n\nBen: 'That's a good compromise. I can do that.'",
-        comprehensionQuestions: [
-            { question: "How does Alex first suggest the change?", answer: "With a polite, open-ended question: '...do you think we could use a 'map' function here...?'" },
-            { question: "What is the final compromise?", answer: "To keep the 'for' loop for performance but add a comment to explain the decision." }
-        ]
-    },
-    listeningActivity: {
-        title: "Listening: A Planning Meeting",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/cc_m02_l05_listening.mp3",
-        transcript: "Manager: 'So we'll assign this task to you, David.'\nDavid: 'I understand this is a priority, but I already have a lot on my plate. I'd appreciate it if we could perhaps assign the documentation part to someone else. Would you mind if we explored that option?'",
-        comprehensionQuestions: [
-            { question: "What is David's concern?", answer: "That he already has too much work ('a lot on his plate')." },
-            { question: "What polite phrases does he use to negotiate?", answer: "'I'd appreciate it if we could...' and 'Would you mind if we...?'" }
-        ]
-    },
-    globalAccentLab: [
-      {
-        accent: "American English (US)",
-        speakerBio: "A team lead giving feedback.",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/cc_m02_l05_accent_us.mp3",
-        transcript: "That's a good start. Do you think we could maybe simplify this part a little? How about we try using the new library for this?"
-      },
-      {
-        accent: "British English (UK)",
-        speakerBio: "A colleague making a suggestion.",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/cc_m02_l05_accent_uk.mp3",
-        transcript: "I see your point, and it's a valid one. I was just wondering if it might be an idea to add a test case for this as well? Would you mind doing that?"
-      }
-    ],
     functionalChunks: {
         title: "Phrases for Micro-Negotiation",
         chunks: [

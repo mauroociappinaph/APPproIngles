@@ -22,12 +22,7 @@ export const lesson01: Lesson = {
     speaking: "Read the following list of words aloud: 'cache', 'GUI', 'agile', 'suite', 'route', 'pseudo-code', 'archive'.",
     speakingPracticeMode: 'feedback',
     phrasalVerbs: [],
-    compoundWords: [],
-    pronunciationClinic: {
-        title: "Pronunciation & Prosody Clinic",
-        explanation: "Let's focus on common pronunciation challenges and how to use prosody to improve clarity.",
-        examples: [
-            { term: "cache", phonetic: "/kæʃ/", tip: "Sounds like 'cash', not 'cash-ay' or 'catch'." },
+    didYouKnow: "The International Phonetic Alphabet (IPA) was created in 1886 to provide a universal system for transcribing speech sounds across all languages. The International Phonetic Alphabet (IPA) was created in 1886 to provide a universal system for transcribing speech sounds across all languages. The International Phonetic Alphabet (IPA) was created in 1886 to provide a universal system for transcribing speech sounds across all languages. Pronunciation & Prosody Clinic Let's focus on common pronunciation challenges and how to use prosody to improve clarity. cache",
             { term: "agile", phonetic: "/ˈædʒaɪl/", tip: "The 'g' is soft (like in 'general'). It rhymes with 'fragile'." },
             { term: "suite", phonetic: "/swiːt/", tip: "Sounds like 'sweet', not 'suit'." },
             { term: "GUI", phonetic: "/ˈɡuːi/", tip: "Pronounced 'gooey', not by spelling out the letters G-U-I." },

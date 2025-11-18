@@ -49,11 +49,7 @@ export const lesson02: Lesson = {
         { item: "job application", explanation: "The process of applying for a job.", example: "I spent all weekend working on my job application." },
         { item: "skill set", explanation: "(Recycled) The range of your skills and abilities.", example: "Highlight your most relevant skill set for the job." }
     ],
-    didYouKnow: "Many large companies use an Applicant Tracking System (ATS) to scan CVs for keywords from the job description. Tailoring your CV with the right keywords for each application is essential for passing this first automated filter.",
-    functionalChunks: {
-        title: "Functional Chunks: Formal Closings & Calls to Action",
-        chunks: [
-            { chunk: "I am writing to request information regarding...", usage: "A formal way to start an email asking for information." },
+    didYouKnow: "Many large companies use an Applicant Tracking System (ATS) to scan CVs for keywords from the job description. Tailoring your CV with the right keywords for each application is essential for passing this first automated filter. Functional Chunks: Formal Closings & Calls to Action I am writing to request information regarding...",
             { chunk: "I am writing to express my concern about...", usage: "A formal way to begin an email about a problem or claim." },
             { chunk: "Could you please provide me with an update on the status of my request?", usage: "A polite way to follow up on a previous request." },
             { chunk: "Looking forward to your feedback.", usage: "A professional closing when you expect a response or review." },

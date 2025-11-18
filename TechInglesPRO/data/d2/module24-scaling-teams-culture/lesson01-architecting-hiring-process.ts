@@ -49,13 +49,5 @@ export const lesson01: Lesson = {
         { item: "hiring pipeline", explanation: "The flow of candidates through the recruitment process, from sourcing to hiring.", example: "We need to improve the diversity of our hiring pipeline." },
         { item: "job description", explanation: "A formal account of an employee's responsibilities.", example: "The job description needs to be updated to reflect the new requirements." }
     ],
-    didYouKnow: "A common technique for answering behavioral interview questions ('Tell me about a time when...') is the STAR method: Situation (describe the context), Task (describe your responsibility), Action (explain the steps you took), and Result (share the outcome). This structured approach helps provide clear and compelling answers.",
-    readingActivity: {
-        title: "Reading: Hiring Process Document",
-        text: "**Proposal: Revised Interview Loop for Senior Engineers**\n\n**Rationale**: Our current process is not consistently identifying strong architectural skills. If we **had had** this revised process last year, we **would have avoided** some costly hiring mistakes.\n\n**Proposed Loop**:\n1.  Recruiter Screen\n2.  Hiring Manager Screen\n3.  Technical Deep Dive (Coding)\n4.  System Design Interview (New Stage)\n5.  Behavioral & Values Interview\n\n**Justification for New Stage**: The system design interview is crucial. **Were we to** continue without it, we **would continue** to risk hiring engineers who are strong coders but weak architects. This new stage is designed to raise the hiring bar and reduce unconscious bias by focusing on a structured, objective assessment of architectural thinking.",
-        comprehensionQuestions: [
-            { question: "What is the main reason for proposing a new interview loop?", answer: "The current process is not consistently identifying strong architectural skills." },
-            { question: "What is the new stage being added to the loop?", answer: "A System Design Interview." }
-        ]
-    }
+    didYouKnow: "A common technique for answering behavioral interview questions ('Tell me about a time when...') is the STAR method: Situation (describe the context), Task (describe your responsibility), Action (explain the steps you took), and Result (share the outcome). This structured approach helps provide clear and compelling answers."
 };

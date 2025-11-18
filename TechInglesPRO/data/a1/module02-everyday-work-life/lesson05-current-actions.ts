@@ -50,42 +50,5 @@ export const lesson05: Lesson = {
     compoundWords: [
         { item: "in progress", explanation: "Una tarea o proceso que ha comenzado pero no ha terminado.", example: "The deployment is currently in progress." }
     ],
-    didYouKnow: "In programming, the concept of a 'current action' is called 'state'. The UI shows a 'loading' spinner because the application's state is currently 'fetching data'. When the data arrives, the state changes to 'success' and the UI updates to show the information.",
-    readingActivity: {
-        title: "Reading: A Live Debugging Chat",
-        text: "Ben: Hi Anna. Are you busy?\n\nAnna: Hey Ben. I **am working** on the new feature, but what's up?\n\nBen: I'm having a problem. The test server **is not responding**. It's just **loading** forever.\n\nAnna: Oh, that's not good. **Are you running** the latest version of the code?\n\nBen: I think so. I'm **looking for** the version number now. Hold on...",
-        comprehensionQuestions: [
-            { question: "What is Anna working on?", answer: "She is working on the new feature." },
-            { question: "What problem is Ben having?", answer: "The test server is not responding; it is just loading." }
-        ]
-    },
-    listeningActivity: {
-        title: "Listening: Daily Stand-up Update",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a1_m02_l05_listening_update.mp3",
-        transcript: "Good morning. Today I'm working on the new user profile page. I am trying to connect to the test API, but I'm having a problem. I think I don't have the correct permissions. So, I am blocked. I'm looking for the documentation now to see who to ask for help.",
-        comprehensionQuestions: [
-            { question: "What is the developer working on today?", answer: "He is working on the new user profile page." },
-            { question: "What is his blocker?", answer: "He doesn't have the correct permissions for the test API." }
-        ]
-    },
-    globalAccentLab: [
-      {
-        accent: "American English (California)",
-        speakerBio: "Emily, Developer from San Francisco",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a1_m02_l05_accent_us.mp3",
-        transcript: "Hey, what are you working on? I'm debugging a weird issue with the login page. The main service seems to be loading forever."
-      },
-      {
-        accent: "British English (Manchester)",
-        speakerBio: "Tom, Developer from Manchester",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a1_m02_l05_accent_uk.mp3",
-        transcript: "Alright? Just so you know, I'm working on ticket 123. I'm just running the tests now. Shouldn't be long."
-      },
-      {
-        accent: "German English (Berlin)",
-        speakerBio: "Sabine, QA Engineer from Berlin",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a1_m02_l05_accent_de.mp3",
-        transcript: "I am testing the new feature. It is not working correctly. The page is loading, but the data is not appearing."
-      }
-    ]
+    didYouKnow: "In programming, the concept of a 'current action' is called 'state'. The UI shows a 'loading' spinner because the application's state is currently 'fetching data'. When the data arrives, the state changes to 'success' and the UI updates to show the information."
 };

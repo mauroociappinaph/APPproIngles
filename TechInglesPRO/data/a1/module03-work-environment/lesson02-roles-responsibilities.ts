@@ -46,33 +46,5 @@ export const lesson02: Lesson = {
         { item: "team lead", explanation: "The person who leads a team, often a developer as well.", example: "Our team lead is very experienced." },
         { item: "code review", explanation: "The process of reviewing another developer's code.", example: "Code review is an important part of our process." }
     ],
-    didYouKnow: "In many programming languages, the 'Single Responsibility Principle' states that a class or function should have only one specific responsibility. This makes the code easier to understand, test, and maintain, just like having clear roles in a team makes the work more efficient.",
-    readingActivity: {
-        title: "Reading: Team Introduction",
-        text: "Hi everyone,\n\nI want to introduce our project team. Sarah is our **Product Manager**. The **Product Manager's** main responsibility is to define the features.\n\nJohn is our **Team Lead**. **John's** role is to guide the developers. Maria is the team's **designer**. Her job is to create the mockups. The **designer's** work is very important for the user interface.",
-        comprehensionQuestions: [
-            { question: "What is Sarah's role?", answer: "She is the Product Manager." },
-            { question: "What is the designer's main job mentioned in the text?", answer: "To create the mockups." }
-        ]
-    },
-    globalAccentLab: [
-      {
-        accent: "American English (California)",
-        speakerBio: "Mark, Engineering Manager from San Francisco",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a1_m03_l02_accent_us.mp3",
-        transcript: "So on our team, Sarah is the designer. Her responsibility is the UI/UX. The DevOps engineer's job is to manage the infrastructure."
-      },
-      {
-        accent: "British English (London)",
-        speakerBio: "Helen, Product Manager from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a1_m03_l02_accent_uk.mp3",
-        transcript: "Right, so who's responsible for this? That's the QA team's job. My role as the Product Manager is to define the requirements."
-      },
-      {
-        accent: "German English (Berlin)",
-        speakerBio: "Lukas, Team Lead from Berlin",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a1_m03_l02_accent_de.mp3",
-        transcript: "This is Maria's task. She is our designer. The team lead's responsibility is to help the team with blockers."
-      }
-    ]
+    didYouKnow: "In many programming languages, the 'Single Responsibility Principle' states that a class or function should have only one specific responsibility. This makes the code easier to understand, test, and maintain, just like having clear roles in a team makes the work more efficient."
 };

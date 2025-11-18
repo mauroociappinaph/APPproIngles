@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson23: Lesson = {
     title: "Presenting Data: Describing Graphs & Charts",
@@ -52,11 +52,7 @@ export const lesson23: Lesson = {
         { item: "data visualization", explanation: "(Recycled) The graphical representation of data.", example: "Good data visualization makes complex data easier to understand." },
         { item: "time series", explanation: "A series of data points indexed in time order. A line graph is a common way to visualize a time series.", example: "This chart is a time series of our daily active users." }
     ],
-    didYouKnow: "Anscombe's quartet comprises four datasets that have nearly identical simple statistical properties, yet appear very different when graphed. It's a famous example that demonstrates the importance of visualizing data before analyzing it and the effect of outliers on statistical properties.",
-    functionalChunks: {
-        title: "Functional Chunks: Presenting a Graph",
-        chunks: [
-            { chunk: "This chart illustrates...", usage: "To introduce a graph and its purpose." },
+    didYouKnow: "Anscombe's quartet comprises four datasets that have nearly identical simple statistical properties, yet appear very different when graphed. It's a famous example that demonstrates the importance of visualizing data before analyzing it and the effect of outliers on statistical properties. Functional Chunks: Presenting a Graph This chart illustrates...",
             { chunk: "As you can see from the graph...", usage: "To draw the audience's attention to the visual data." },
             { chunk: "The horizontal axis represents [time], and the vertical axis shows [quantity].", usage: "To explain the axes of your graph." },
             { chunk: "What's particularly interesting here is...", usage: "To highlight a key insight or data point." },

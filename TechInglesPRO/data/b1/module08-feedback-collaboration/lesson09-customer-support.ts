@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson09: Lesson = {
     title: "Customer Support & Ticket Resolution",
@@ -54,23 +54,5 @@ export const lesson09: Lesson = {
         { item: "support ticket", explanation: "The ticket that tracks a customer's support request.", example: "Your support ticket number is 12345." },
         { item: "customer satisfaction", explanation: "A measurement of how happy customers are with a company's products and services.", example: "We use surveys to measure customer satisfaction." }
     ],
-    didYouKnow: "In IT support, issues are often categorized by tiers. 'Tier 1' support handles common, simple issues. If they can't solve it, they 'escalate' the ticket to 'Tier 2', which has more technical expertise. The most complex problems are escalated to 'Tier 3', which is often the core engineering team that built the product.",
-    readingActivity: {
-        title: "Reading: A Support Ticket Exchange",
-        text: "**Customer**: I can't log in! This is urgent.\n\n**Support Agent**: Thank you for reaching out. I understand this is frustrating. To help me solve this, **could you please** tell me the error message you see?\n\n**Customer**: It says 'Invalid Credentials'.\n\n**Support Agent**: Thank you. That's helpful. **Please try** to reset your password. First, **go to** the login page. Then, **click** the 'Forgot Password' link. If that doesn't work, I will escalate this ticket to our Tier 2 team.",
-        comprehensionQuestions: [
-            { question: "What was the customer's initial problem?", answer: "They couldn't log in." },
-            { question: "What was the first troubleshooting step the support agent suggested?", answer: "To try to reset the password." }
-        ]
-    },
-    functionalChunks: {
-        title: "Functional Chunks: Handling Support Tickets",
-        chunks: [
-            { chunk: "Thank you for reaching out. I'm happy to help.", usage: "A polite and professional opening." },
-            { chunk: "I understand how frustrating that must be.", usage: "To show empathy for the customer's problem." },
-            { chunk: "To help me investigate, could you please provide...?", usage: "To request more information needed to solve the issue." },
-            { chunk: "I've escalated this issue to our engineering team.", usage: "To inform the customer that the problem requires more specialized help." },
-            { chunk: "We've resolved the issue. Please let me know if you have any other questions.", usage: "To close the ticket after a successful resolution." }
-        ]
-    }
+    didYouKnow: "In IT support, issues are often categorized by tiers. 'Tier 1' support handles common, simple issues. If they can't solve it, they 'escalate' the ticket to 'Tier 2', which has more technical expertise. The most complex problems are escalated to 'Tier 3', which is often the core engineering team that built the product."
 };

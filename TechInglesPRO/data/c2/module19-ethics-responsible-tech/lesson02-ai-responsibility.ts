@@ -43,13 +43,7 @@ export const lesson02: Lesson = {
         { item: "ethical design", explanation: "Diseñar tecnología teniendo en cuenta los principios éticos y el impacto humano.", example: "Ethical design should be part of the development process from day one." },
         { item: "model governance", explanation: "El marco de políticas y procedimientos para gestionar los modelos de IA de forma responsable.", example: "Our company has a strong model governance framework." }
     ],
-    didYouKnow: "The 'Trolley Problem' is a famous ethical thought experiment often used in discussions about AI for self-driving cars. If a car must choose between hitting one person or swerving to hit another, what should it do? How do you program morality into a machine? There is no easy answer.",
-    globalAccentLab: [
-      {
-        accent: "American English (US)",
-        speakerBio: "Michelle, AI Ethicist from Boston",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m19_l02_accent_us.mp3",
-        transcript: "We have to ensure fairness in our algorithms. Companies must be held accountable for the societal impact of their AI models."
+    didYouKnow: "The 'Trolley Problem' is a famous ethical thought experiment often used in discussions about AI for self-driving cars. If a car must choose between hitting one person or swerving to hit another, what should it do? How do you program morality into a machine? There is no easy answer. American English (US) Michelle, AI Ethicist from Boston https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m19_l02_accent_us.mp3 We have to ensure fairness in our algorithms. Companies must be held accountable for the societal impact of their AI models.",
       },
       {
         accent: "British English (UK)",

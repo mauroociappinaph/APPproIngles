@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson01: Lesson = {
     title: "Geoengineering & Planetary Health",
@@ -39,12 +39,7 @@ export const lesson01: Lesson = {
         { item: "tipping point", explanation: "(Recycled) The point at which a series of small changes or incidents becomes significant enough to cause a larger, more important change.", example: "Some scientists believe we are close to an irreversible climate tipping point." },
         { item: "moral hazard", explanation: "(Recycled) Lack of incentive to guard against risk where one is protected from its consequences.", example: "Geoengineering could create a moral hazard, reducing the incentive to cut emissions." }
     ],
-    didYouKnow: "Some proposed geoengineering techniques, like stratospheric aerosol injection, are inspired by large volcanic eruptions such as Mount Pinatubo in 1991, which temporarily cooled the planet by about 0.5°C.",
-    readingActivity: {
-        title: "Abstract from 'Geosystems Journal'",
-        text: "Our latest simulation of stratospheric aerosol injection (SAI) indicates a potential 0.8°C reduction in mean global temperatures within a decade. However, the model also shows a significant and potentially irreversible disruption to the Asian monsoon cycle. The data compellingly suggests that while the cooling effects are achievable, the regional climatic ramifications must be considered a critical risk factor.",
-        comprehensionQuestions: [
-            { question: "What is the potential temperature reduction mentioned in the abstract?", answer: "A 0.8°C reduction within a decade." },
+    didYouKnow: "Some proposed geoengineering techniques, like stratospheric aerosol injection, are inspired by large volcanic eruptions such as Mount Pinatubo in 1991, which temporarily cooled the planet by about 0.5°C. Abstract from 'Geosystems Journal' Our latest simulation of stratospheric aerosol injection (SAI) indicates a potential 0.8°C reduction in mean global temperatures within a decade. However, the model also shows a significant and potentially irreversible disruption to the Asian monsoon cycle. The data compellingly suggests that while the cooling effects are achievable, the regional climatic ramifications must be considered a critical risk factor. What is the potential temperature reduction mentioned in the abstract?",
             { question: "What is the main risk identified by the simulation?", answer: "A significant and potentially irreversible disruption to the Asian monsoon cycle." }
         ]
     },

@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson02: Lesson = {
     title: "OSS Stewardship & Governance",
@@ -43,8 +43,7 @@ export const lesson02: Lesson = {
     phrasalVerbs: [
         { item: "rally around", explanation: "To come together in support of something.", example: "We need the community to rally around the development of version 2.0." },
     ],
-    compoundWords: [
-        { item: "community management", explanation: "The process of building, growing, and managing a community.", example: "Good community management is essential for a successful OSS project." },
+    didYouKnow: "Open source software began with the GNU Project (1983) and the Free Software Foundation. The term 'open source' was coined in 1998 during the Netscape browser release. Open source software began with the GNU Project (1983) and the Free Software Foundation. The term 'open source' was coined in 1998 during the Netscape browser release. Open source software began with the GNU Project (1983) and the Free Software Foundation. The term 'open source' was coined in 1998 during the Netscape browser release. community management",
     ],
     functionalChunks: {
         title: "Functional Chunks for Sector Influence",

@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson02: Lesson = {
     title: "High-Impact Keynotes & Panels",
@@ -41,13 +41,5 @@ export const lesson02: Lesson = {
     compoundWords: [
         { item: "standing ovation", explanation: "When the audience stands up to applaud, a sign of a highly successful presentation.", example: "His keynote received a standing ovation." },
     ],
-    didYouKnow: "Steve Jobs was a master of the keynote. Two of his signature techniques were the 'rule of three' (presenting information in groups of three) and using slides with a single, powerful image or word instead of bullet points. This forced the audience to listen to him, the speaker, rather than read the screen.",
-    readingActivity: {
-        title: "Reading: A Keynote Outline",
-        text: "**Title**: The Future is Composable\n\n**Opening Hook**: Start with a rhetorical question: 'What if building software was as easy as playing with Lego bricks?'\n\n**Main Argument (Rule of Three)**:\n1.  **The Problem**: Software development is still too complex and monolithic.\n2.  **The Shift**: The industry is moving towards a 'composable' architecture, with independent, reusable components.\n3.  **The Opportunity**: This is a pivotal moment. The companies that embrace this will build faster, more resilient, and more innovative products.\n\n**Closing Remarks**: 'The future is not about building monolithic applications. It's about composing elegant solutions. Let's start composing. Thank you.'",
-        comprehensionQuestions: [
-            { question: "What rhetorical device is used for the opening hook?", answer: "A rhetorical question." },
-            { question: "What is the final, inspiring message of the closing remarks?", answer: "That the future is about 'composing' solutions, followed by the call to action 'Let's start composing'." }
-        ]
-    }
+    didYouKnow: "Steve Jobs was a master of the keynote. Two of his signature techniques were the 'rule of three' (presenting information in groups of three) and using slides with a single, powerful image or word instead of bullet points. This forced the audience to listen to him, the speaker, rather than read the screen."
 };

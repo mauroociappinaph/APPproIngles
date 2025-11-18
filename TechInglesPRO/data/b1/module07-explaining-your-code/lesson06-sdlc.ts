@@ -48,33 +48,5 @@ export const lesson06: Lesson = {
     compoundWords: [
         { item: "build process", explanation: "The series of steps that convert source code into an executable software.", example: "Our build process is managed by Jenkins." }
     ],
-    didYouKnow: "A CI/CD pipeline is often visualized as a series of stages: Source -> Build -> Test -> Deploy. If any stage fails (e.g., a test fails), the pipeline stops, and the developer is notified. This prevents broken code from ever reaching users.",
-    readingActivity: {
-        title: "Reading: CI/CD Pipeline Overview",
-        text: "Our CI/CD pipeline is a fully automated process.\n\n1.  A change **is pushed** to the code repository.\n2.  The CI pipeline **is kicked off** automatically.\n3.  The code **is built** into an application.\n4.  A series of automated tests **are run** against the build.\n5.  If all tests pass, the new version **is deployed** to the staging environment.",
-        comprehensionQuestions: [
-            { question: "What happens after a change is pushed to the repository?", answer: "The CI pipeline is kicked off automatically." },
-            { question: "When is the new version deployed?", answer: "After all the automated tests pass." }
-        ]
-    },
-    globalAccentLab: [
-      {
-        accent: "American English (Seattle)",
-        speakerBio: "Michelle, DevOps Engineer from Seattle",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m07_l06_accent_us.mp3",
-        transcript: "In our SDLC, once the code is committed, a new build is kicked off in the CI pipeline. Then it's deployed to staging."
-      },
-      {
-        accent: "British English (London)",
-        speakerBio: "Simon, Engineering Manager from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m07_l06_accent_uk.mp3",
-        transcript: "So, our process is that the code is reviewed, then it's merged, and then the CD pipeline is triggered. After that, it's deployed to production."
-      },
-      {
-        accent: "German English (Berlin)",
-        speakerBio: "Ute, QA Engineer from Berlin",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m07_l06_accent_de.mp3",
-        transcript: "Our pipeline is fully automated. First, the tests are run. If they are passed, the new code is deployed."
-      }
-    ]
+    didYouKnow: "A CI/CD pipeline is often visualized as a series of stages: Source -> Build -> Test -> Deploy. If any stage fails (e.g., a test fails), the pipeline stops, and the developer is notified. This prevents broken code from ever reaching users."
 };

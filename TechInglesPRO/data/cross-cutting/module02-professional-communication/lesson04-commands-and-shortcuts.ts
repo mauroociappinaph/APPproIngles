@@ -36,42 +36,5 @@ export const lesson04: Lesson = {
     compoundWords: [
         { item: "key combination", explanation: "Un conjunto de teclas presionadas juntas para realizar una acción.", example: "That's a useful key combination to know." }
     ],
-    didYouKnow: "The famous 'copy' and 'paste' commands (Ctrl+C, Ctrl+V) were invented by Larry Tesler at Xerox PARC in the 1970s. His goal was to make computers more user-friendly.",
-    readingActivity: {
-        title: "Reading: A 'How-To' Guide for Shortcuts",
-        text: "Here are some essential keyboard shortcuts for text editing:\n\n*   To copy selected text, **hold down** the Ctrl key and **press** 'C'.\n*   To cut selected text, **hold down** Ctrl and **press** 'X'.\n*   To paste the text, **hold down** Ctrl and **press** 'V'.\n*   If you make a mistake, **press** Ctrl and 'Z' together to undo your last action.",
-        comprehensionQuestions: [
-            { question: "What is the shortcut to 'cut' text?", answer: "Hold down Ctrl and press 'X'." },
-            { question: "What does the 'undo' shortcut do?", answer: "It reverts your last action." }
-        ]
-    },
-    listeningActivity: {
-        title: "Listening: IT Support Call",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/cc_m02_l04_listening.mp3",
-        transcript: "Support: 'Okay, to open the task manager, please hold down the Control, Shift, and Escape keys all at the same time.'\nUser: 'Control, Shift, and Escape. Okay, I've pressed them. A window just opened.'",
-        comprehensionQuestions: [
-            { question: "What key combination did the support agent ask the user to press?", answer: "Control, Shift, and Escape." },
-            { question: "What was the result of pressing the keys?", answer: "The task manager window opened." }
-        ]
-    },
-    globalAccentLab: [
-      {
-        accent: "American English (US)",
-        speakerBio: "Jake, from IT Support",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/cc_m02_l04_accent_us.mp3",
-        transcript: "Okay, just hold down 'Control' and press 'S'. That's the shortcut to save. If you mess up, just use 'Control Z' to undo."
-      },
-      {
-        accent: "British English (UK)",
-        speakerBio: "Chloe, a colleague",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/cc_m02_l04_accent_uk.mp3",
-        transcript: "Right, so to copy that, you press Control and C. Then to paste it, it's Control and V. It's a very common keyboard shortcut."
-      },
-      {
-        accent: "German English (DE)",
-        speakerBio: "Gunther, a new employee",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/cc_m02_l04_accent_de.mp3",
-        transcript: "How do I save the file? Ah, I must hold the Control key and then press the S key. Okay, thank you."
-      }
-    ]
+    didYouKnow: "The famous 'copy' and 'paste' commands (Ctrl+C, Ctrl+V) were invented by Larry Tesler at Xerox PARC in the 1970s. His goal was to make computers more user-friendly."
 };

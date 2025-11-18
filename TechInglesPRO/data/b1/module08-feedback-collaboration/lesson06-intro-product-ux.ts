@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson06: Lesson = {
     title: "Introduction to Product & UX",
@@ -58,11 +58,7 @@ export const lesson06: Lesson = {
         { item: "user feedback", explanation: "Feedback collected from users.", example: "We need to analyze the user feedback from the survey." },
         { item: "design decision", explanation: "A choice made during the design process.", example: "That was a difficult design decision, but it improved usability." }
     ],
-    didYouKnow: "UI and UX are related but different. UI (User Interface) is about the look and feel—the buttons, the colors, the layout. UX (User Experience) is about the overall feeling of using the product—is it easy? Is it logical? A beautiful UI with bad UX is like a beautiful car with the steering wheel in the back seat.",
-    functionalChunks: {
-        title: "Functional Chunks: Discussing UX/UI",
-        chunks: [
-            { chunk: "In my opinion...", usage: "To give your personal view." },
+    didYouKnow: "UI and UX are related but different. UI (User Interface) is about the look and feel—the buttons, the colors, the layout. UX (User Experience) is about the overall feeling of using the product—is it easy? Is it logical? A beautiful UI with bad UX is like a beautiful car with the steering wheel in the back seat. Functional Chunks: Discussing UX/UI In my opinion...",
             { chunk: "From a user's perspective...", usage: "To focus the argument on the user experience." },
             { chunk: "On one hand, [Design A] is simpler. On the other hand, [Design B]...", usage: "To compare the pros and cons of two options." },
             { chunk: "I'm concerned about the usability of...", usage: "To express a worry about how easy something is to use." },

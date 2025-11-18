@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson03: Lesson = {
     title: "Accessible & Inclusive Documentation",
@@ -46,13 +46,7 @@ export const lesson03: Lesson = {
         { item: "color contrast", explanation: "The difference in light between font (or graphics) and its background.", example: "Good color contrast is essential for readability." },
         { item: "keyboard navigation", explanation: "The ability to navigate through a user interface using only a keyboard.", example: "All interactive elements must be accessible via keyboard navigation." }
     ],
-    didYouKnow: "Making your product accessible not only helps people with disabilities but also improves the experience for everyone. For example, high-contrast text is easier for everyone to read in bright sunlight, and clear captions on videos help people in noisy environments.",
-    listeningActivity: {
-        title: "Listening: Accessibility Podcast",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b2_m11_l03_listening.mp3",
-        transcript: "So, a common mistake is forgetting alt text for images. It's a simple thing, but it makes a huge difference. Without it, a screen reader user has no idea what the image is. It's like having a blank space on the page. The WCAG guidelines are very clear on this. Every image should have descriptive alt text.",
-        comprehensionQuestions: [
-            { question: "What is the common mistake the speaker mentions?", answer: "Forgetting to add alt text to images." },
+    didYouKnow: "Making your product accessible not only helps people with disabilities but also improves the experience for everyone. For example, high-contrast text is easier for everyone to read in bright sunlight, and clear captions on videos help people in noisy environments. Listening: Accessibility Podcast https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b2_m11_l03_listening.mp3 So, a common mistake is forgetting alt text for images. It's a simple thing, but it makes a huge difference. Without it, a screen reader user has no idea what the image is. It's like having a blank space on the page. The WCAG guidelines are very clear on this. Every image should have descriptive alt text. What is the common mistake the speaker mentions?",
             { question: "What is the consequence of this mistake for a screen reader user?", answer: "They have no idea what the image is." }
         ]
     },

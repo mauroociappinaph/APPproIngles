@@ -48,44 +48,5 @@ export const lesson02: Lesson = {
         { item: "common ground", explanation: "Shared opinions or interests.", example: "Let's find some common ground before we make a decision." },
         { item: "trade-off", explanation: "A situation in which you must choose between two things that cannot be had at the same time; a compromise.", example: "There is a trade-off between performance and code readability." }
     ],
-    didYouKnow: "In distributed systems, reaching 'consensus' is a fundamental and very difficult problem. A consensus algorithm (like Paxos or Raft) is a process used to achieve agreement on a single data value among a group of servers. It's how a distributed database can agree that a transaction has been successfully committed, even if some servers crash.",
-    readingActivity: {
-        title: "Reading: A Technical Debate",
-        text: "Anna: I think we should use Library A. It's the **newest** and **most modern** solution.\n\nBen: **I see your point, but** I'm not so sure. My main **concern** is that Library A is very new. Library B is **older**, but it is also **more stable** and has a larger community.\n\nAnna: **That's a good point**. But Library A is **faster**. The performance is **better**.\n\nBen: I **agree** that performance is important. But stability is the **most important** factor for this project. There is a **trade-off** here. I think Library B is the **least risky** option.",
-        comprehensionQuestions: [
-            { question: "What is Ben's main concern about Library A?", answer: "That it is very new and might not be stable." },
-            { question: "What does Ben think is the most important factor for the project?", answer: "Stability." }
-        ]
-    },
-    functionalChunks: {
-        title: "Functional Chunks: Debating Technical Options",
-        chunks: [
-            { chunk: "I see your point about [topic], but have we considered...", usage: "To politely disagree and introduce an alternative." },
-            { chunk: "That's a valid concern. However, the trade-off is...", usage: "To acknowledge a point and present a counter-argument." },
-            { chunk: "From my perspective, the main advantage of [my idea] is...", usage: "To state your opinion clearly." },
-            { chunk: "Could you elaborate on how that would work?", usage: "To ask for more detail before refuting." },
-            { chunk: "I'm not entirely convinced that... because...", usage: "To express doubt and provide a reason." },
-            { chunk: "What if we tried a hybrid approach?", usage: "To propose a compromise or a middle ground." }
-        ]
-    },
-    globalAccentLab: [
-      {
-        accent: "American English (California)",
-        speakerBio: "Jennifer, Product Manager from San Francisco",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m08_l02_accent_us.mp3",
-        transcript: "I see your point about the deadline, but I'm not so sure we can cut corners on testing. That's a good point about the trade-off, though."
-      },
-      {
-        accent: "British English (London)",
-        speakerBio: "Oliver, Developer from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m08_l02_accent_uk.mp3",
-        transcript: "I agree completely, we should use the new library. I see your point about the learning curve, but I think the performance benefits are worth it."
-      },
-      {
-        accent: "German English (Berlin)",
-        speakerBio: "Markus, Architect from Berlin",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m08_l02_accent_de.mp3",
-        transcript: "I have a different perspective. This solution is too complex. I agree that it is powerful, but I think so, too, that simplicity is better here."
-      }
-    ]
+    didYouKnow: "In distributed systems, reaching 'consensus' is a fundamental and very difficult problem. A consensus algorithm (like Paxos or Raft) is a process used to achieve agreement on a single data value among a group of servers. It's how a distributed database can agree that a transaction has been successfully committed, even if some servers crash."
 };

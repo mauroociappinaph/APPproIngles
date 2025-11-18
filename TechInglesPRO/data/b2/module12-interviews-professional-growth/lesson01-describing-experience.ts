@@ -42,11 +42,7 @@ export const lesson01: Lesson = {
         { item: "step up", explanation: "Asumir más responsabilidad.", example: "I'm ready to step up and take on a leadership role." },
         { item: "move on", explanation: "Dejar un trabajo para empezar uno nuevo.", example: "I decided to move on to a new company to face new challenges." },
     ],
-    compoundWords: [],
-    functionalChunks: {
-        title: "Functional Chunks: Nailing the Interview",
-        chunks: [
-            { chunk: "In my previous role, I was responsible for...", usage: "To clearly describe your past responsibilities." },
+    didYouKnow: "Behavioral interviews became popular after research by Harvard and Google showed they predicted job performance 2x better than traditional interviews. Behavioral interviews became popular after research by Harvard and Google showed they predicted job performance 2x better than traditional interviews. Behavioral interviews became popular after research by Harvard and Google showed they predicted job performance 2x better than traditional interviews. Functional Chunks: Nailing the Interview In my previous role, I was responsible for...",
             { chunk: "I have extensive experience in...", usage: "To highlight your key skills." },
             { chunk: "One of my key achievements was when I...", usage: "To provide a concrete example of your success (STAR method)." },
             { chunk: "I'm passionate about... and I'm looking for a role where I can...", usage: "To connect your interests with the job opportunity." },

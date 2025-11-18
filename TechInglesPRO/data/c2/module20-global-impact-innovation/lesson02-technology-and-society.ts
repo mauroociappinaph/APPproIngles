@@ -48,32 +48,7 @@ export const lesson02: Lesson = {
         { item: "social impact", explanation: "El efecto de una organización o acción en la comunidad.", example: "We measure not only financial return but also our social impact." },
         { item: "digital divide", explanation: "La brecha entre quienes tienen acceso a la tecnología moderna y quienes no.", example: "We need to work to close the digital divide." }
     ],
-    didYouKnow: "The 'digital divide' doesn't just refer to access to the internet. It also refers to the gap in 'digital literacy'—the skills needed to use technology effectively. Simply providing internet access is not enough; education is also crucial to bridge the divide.",
-    globalAccentLab: [
-      {
-        accent: "American English (US)",
-        speakerBio: "Maria, Sociologist from New York",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m20_l02_accent_us.mp3",
-        transcript: "Automation will certainly lead to progress. However, we must consider the social impact. Therefore, we need better programs for digital literacy."
-      },
-      {
-        accent: "British English (UK)",
-        speakerBio: "Jonathan, Journalist from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m20_l02_accent_uk.mp3",
-        transcript: "The digital divide is a major issue. Furthermore, we aren't factoring in the ethical implications of this new technology. It could bring about huge changes."
-      },
-      {
-        accent: "German English (DE)",
-        speakerBio: "Heike, Policy Maker from Brussels",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m20_l02_accent_de.mp3",
-        transcript: "Sustainability must be a priority. Moreover, we should focus on inclusion. Technological progress must benefit everyone."
-      }
-    ],
-    readingActivity: {
-        title: "Reading: The Two Sides of Automation",
-        text: "The rapid advance of automation offers tremendous benefits for productivity and economic growth. Many routine tasks can be performed faster and more accurately by machines. **Furthermore**, this can free up human workers to focus on more creative and strategic tasks.\n\n**However**, we must also consider the significant social impact. The transition could lead to job displacement for many people. **Therefore**, it is not enough to simply develop new technology. **In addition**, we must invest in education and reskilling programs to ensure that everyone can benefit from this technological progress.",
-        comprehensionQuestions: [
-            { question: "What is the main positive point made about automation?", answer: "It increases productivity and can free up human workers for more creative tasks." },
+    didYouKnow: "The 'digital divide' doesn't just refer to access to the internet. It also refers to the gap in 'digital literacy'—the skills needed to use technology effectively. Simply providing internet access is not enough; education is also crucial to bridge the divide. American English (US) Maria, Sociologist from New York https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m20_l02_accent_us.mp3 Automation will certainly lead to progress. However, we must consider the social impact. Therefore, we need better programs for digital literacy.",
             { question: "What discourse marker is used to introduce the main counter-argument or problem?", answer: "'However'." }
         ]
     }

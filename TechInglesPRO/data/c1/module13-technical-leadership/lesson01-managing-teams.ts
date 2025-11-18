@@ -113,46 +113,5 @@ export const lesson01: Lesson = {
       example: "We encourage task ownership in our team.",
     },
   ],
-  didYouKnow:
-    "In retrospectives, the 'Five Whys' is a simple technique to find the root cause of a problem. You start with the problem (e.g., 'The deployment failed') and ask 'Why?' five times. Each answer forms the basis of the next question. This helps move from blaming people ('Who made a mistake?') to understanding systemic issues ('Why did our process allow this mistake to happen?').",
-  functionalChunks: {
-    title: "Functional Chunks: Mentoring & Guidance",
-    chunks: [
-      {
-        chunk: "Have you thought about approaching it this way?",
-        usage: "To suggest an alternative without being direct.",
-      },
-      {
-        chunk: "That's a good start. Let's think about the edge cases.",
-        usage:
-          "To provide encouraging feedback while guiding the conversation forward.",
-      },
-      {
-        chunk: "Let me show you how I would approach this.",
-        usage: "To demonstrate leadership through example.",
-      },
-    ],
-  },
-  pronunciationClinic: {
-    title: "Pronunciation Focus: Leadership Language",
-    explanation:
-      "Clear pronunciation of leadership terms helps you sound more confident and authoritative.",
-    examples: [
-      {
-        term: "delegate",
-        phonetic: "/ˈdɛlɪɡeɪt/",
-        tip: "Stress the second syllable and don't forget the 't' at the end.",
-      },
-      {
-        term: "mentoring",
-        phonetic: "/ˈmɛntɔːrɪŋ/",
-        tip: "The middle syllable gets secondary stress.",
-      },
-      {
-        term: "roadmap",
-        phonetic: "/ˈroʊdmæp/",
-        tip: "Two syllables, with stress on the first.",
-      },
-    ],
-  },
+    didYouKnow: "In retrospectives, the 'Five Whys' is a simple technique to find the root cause of a problem. You start with the problem (e.g., 'The deployment failed') and ask 'Why?' five times. Each answer forms the basis of the next question. This helps move from blaming people ('Who made a mistake?') to understanding systemic issues ('Why did our process allow this mistake to happen?'). Functional Chunks: Mentoring & Guidance Have you thought about approaching it this way? To suggest an alternative without being direct.",
 };

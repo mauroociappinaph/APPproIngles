@@ -48,34 +48,5 @@ export const lesson05: Lesson = {
     compoundWords: [
         { item: "end-of-life (EOL)", explanation: "The date after which a product will no longer receive support.", example: "The operating system reached its end-of-life, so we must upgrade." }
     ],
-    didYouKnow: "When a function is 'deprecated' in a programming language or library, it still works, but the compiler or linter will show a warning. This gives developers time to 'migrate' their code to the new function before the old one is removed completely in a future version.",
-    readingActivity: {
-        title: "Reading: Deprecation Notice",
-        text: "Subject: Important: Deprecation of v1 API\n\nHello Developers,\n\nPlease be advised that we **are going to deprecate** the v1 API. The v1 API endpoints **will become** obsolete on 2025-01-01.\n\nWe **are going to release** the new v2 API next month. This new version is faster and more secure. We have a plan to help you **migrate**. We **will provide** full documentation for the migration process.\n\nSupport for the v1 API **will end** completely on 2025-06-30.",
-        comprehensionQuestions: [
-            { question: "When will the v1 API become obsolete?", answer: "On January 1st, 2025." },
-            { question: "What is the company going to do to help developers?", answer: "They are going to provide full documentation for the migration process." }
-        ]
-    },
-    globalAccentLab: [
-      {
-        accent: "American English (New York)",
-        speakerBio: "Maria, Tech Lead from New York",
-        // FIX: Corrected audio source URL and added missing transcript property.
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m07_l05_accent_us.mp3",
-        transcript: "Okay team, we're going to deprecate this endpoint in Q4. We'll be phasing out the legacy system starting next month."
-      },
-      {
-        accent: "British English (London)",
-        speakerBio: "James, Architect from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m07_l05_accent_uk.mp3",
-        transcript: "Right, this library is now obsolete. We're going to migrate all the code to the new version. This one will be deprecated."
-      },
-      {
-        accent: "German English (Berlin)",
-        speakerBio: "Klaus, Engineer from Berlin",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m07_l05_accent_de.mp3",
-        transcript: "The plan is, we are going to deprecate the old API. It will be obsolete, so we must migrate everything."
-      }
-    ]
+    didYouKnow: "When a function is 'deprecated' in a programming language or library, it still works, but the compiler or linter will show a warning. This gives developers time to 'migrate' their code to the new function before the old one is removed completely in a future version."
 };

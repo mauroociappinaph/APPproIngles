@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson01: Lesson = {
     title: "The Philosophy of Code",
@@ -36,13 +36,5 @@ export const lesson01: Lesson = {
         { item: "technical taste", explanation: "A subjective sense of quality and elegance in technical solutions.", example: "Different senior engineers often have different technical tastes." },
         { item: "code quality", explanation: "(Recycled) A measure of the excellence of code. Here, it is discussed in a more philosophical, aesthetic sense.", example: "Code quality is not just about being bug-free; it's about clarity and elegance." }
     ],
-    didYouKnow: "In modern global and inclusive English, using the singular 'they' as a default gender-neutral pronoun is standard practice ('A developer should test **their** code.'). This is crucial for writing documentation and communicating in diverse, international teams, ensuring everyone feels included.",
-    readingActivity: {
-        title: "Reading: On Software Craftsmanship",
-        text: "Is software development a science or an art? I believe it is a craft. Like a master carpenter, a software craftsman cares not just about the final product, but how it is built. They choose their tools with care, value elegance and simplicity, and build things that are meant to last.\n\nThis approach is not about speed; it's about quality. A well-crafted piece of code is not just functional; it is also readable, maintainable, and a pleasure to work with. It tells a clear story. The legacy we leave behind as developers is not just the software we ship, but the quality of the code we write. It is a reflection of our technical taste and our professionalism.",
-        comprehensionQuestions: [
-            { question: "What is the main metaphor the author uses to describe a good developer?", answer: "A master carpenter or a craftsman." },
-            { question: "According to the text, what are the qualities of 'well-crafted' code?", answer: "It is functional, readable, maintainable, and a pleasure to work with." }
-        ]
-    }
+    didYouKnow: "In modern global and inclusive English, using the singular 'they' as a default gender-neutral pronoun is standard practice ('A developer should test **their** code.'). This is crucial for writing documentation and communicating in diverse, international teams, ensuring everyone feels included."
 };

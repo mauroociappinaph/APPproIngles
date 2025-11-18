@@ -49,13 +49,7 @@ export const lesson01: Lesson = {
         { item: "proof of concept", explanation: "Una pequeña demostración para verificar que un concepto o teoría tiene potencial práctico (un 'PoC').", example: "We built a proof of concept to show to investors." },
         { item: "business model", explanation: "El plan de una empresa para ganar dinero.", example: "Our business model is based on a monthly subscription." }
     ],
-    didYouKnow: "The term 'Minimum Viable Product' (MVP) was popularized by Eric Ries in 'The Lean Startup'. The idea is not to build a bad product, but to build the simplest possible version that delivers value to a user and allows you to start learning from real feedback as quickly as possible.",
-    globalAccentLab: [
-      {
-        accent: "American English (US)",
-        speakerBio: "Jessica, Startup Founder from Silicon Valley",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m20_l01_accent_us.mp3",
-        transcript: "Imagine if you could launch a global application in minutes. That's our value proposition. We've built an MVP and now we're looking for funding."
+    didYouKnow: "The term 'Minimum Viable Product' (MVP) was popularized by Eric Ries in 'The Lean Startup'. The idea is not to build a bad product, but to build the simplest possible version that delivers value to a user and allows you to start learning from real feedback as quickly as possible. American English (US) Jessica, Startup Founder from Silicon Valley https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m20_l01_accent_us.mp3 Imagine if you could launch a global application in minutes. That's our value proposition. We've built an MVP and now we're looking for funding.",
       },
       {
         accent: "British English (UK)",

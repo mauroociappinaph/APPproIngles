@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson04: Lesson = {
     title: "Formulating & Defending a Tech Thesis",
@@ -46,13 +46,5 @@ export const lesson04: Lesson = {
         { item: "thought experiment", explanation: "An exercise of the imagination used to explore the potential consequences of a principle or theory.", example: "Let's conduct a thought experiment: what if storage were free and infinitely fast?" },
         { item: "logical fallacy", explanation: "A flaw in reasoning that renders an argument invalid.", example: "The 'straw man' argument is a common logical fallacy." }
     ],
-    didYouKnow: "Elon Musk is a famous proponent of 'first principles thinking'. Instead of reasoning by analogy ('other rockets cost X, so ours will cost about the same'), he starts from the fundamental truths ('what are rockets made of? What is the market price of those materials?'). This allowed him to realize that rockets could be built for a fraction of the cost.",
-    readingActivity: {
-        title: "Reading: A Tech Thesis Abstract",
-        text: "**Thesis**: The future of user interfaces is not graphical, but conversational.\n\n**Argument**: My thesis is that graphical user interfaces (GUIs) are a temporary phase in human-computer interaction. If we reason from first principles, humans have communicated through language for millennia; it is our most natural interface. The rise of powerful LLMs makes conversational interfaces viable for the first time.\n\n**Counter-Argument & Rebuttal**: While one might argue that GUIs are better for complex, visual tasks, I contend that this overlooks the potential of multimodal conversational AIs that can understand and generate visual information as part of the conversation. The shift is, in my view, inevitable.",
-        comprehensionQuestions: [
-            { question: "What is the author's main thesis?", answer: "That the future of user interfaces is conversational, not graphical." },
-            { question: "What is the 'first principle' the author uses to support the argument?", answer: "That language is the most natural human interface." }
-        ]
-    }
+    didYouKnow: "Elon Musk is a famous proponent of 'first principles thinking'. Instead of reasoning by analogy ('other rockets cost X, so ours will cost about the same'), he starts from the fundamental truths ('what are rockets made of? What is the market price of those materials?'). This allowed him to realize that rockets could be built for a fraction of the cost."
 };

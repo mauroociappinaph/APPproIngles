@@ -45,11 +45,7 @@ export const lesson21: Lesson = {
     compoundWords: [
         { item: "blameless culture", explanation: "(Recycled) A work environment focused on fixing systemic problems, not blaming individuals.", example: "In a blameless culture, we can ask 'what would we have done differently?' without fear." }
     ],
-    didYouKnow: "Conditional Type 3 is the language of 'hindsight is 20/20'. It's a powerful tool in blameless post-mortems because it allows the team to explore alternative pasts to find systemic improvements, rather than blaming individuals for past decisions made with incomplete information.",
-    functionalChunks: {
-        title: "Functional Chunks: Discussing Past Alternatives",
-        chunks: [
-            { chunk: "If we had [done X], we would have [avoided Y].", usage: "To directly state a past alternative and its positive outcome." },
+    didYouKnow: "Conditional Type 3 is the language of 'hindsight is 20/20'. It's a powerful tool in blameless post-mortems because it allows the team to explore alternative pasts to find systemic improvements, rather than blaming individuals for past decisions made with incomplete information. Functional Chunks: Discussing Past Alternatives If we had [done X], we would have [avoided Y].",
             { chunk: "This wouldn't have happened if...", usage: "To introduce a counterfactual cause for a negative event." },
             { chunk: "Looking back, if we had known about [X]...", usage: "To frame a hypothetical based on information that was not available at the time." },
             { chunk: "What would have happened if we had [done Z] instead?", usage: "To ask the team to consider an alternative past action." }

@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson05: Lesson = {
     title: "Debating Responsible Innovation",
@@ -47,13 +47,5 @@ export const lesson05: Lesson = {
         { item: "policy statement", explanation: "(Recycled) A formal document outlining an organization's stance on an issue.", example: "The company released a policy statement on ethical innovation." },
         { item: "risk assessment", explanation: "The process of identifying potential hazards and analyzing what could happen if a hazard occurs.", example: "A full risk assessment must be conducted." }
     ],
-    didYouKnow: "The 'Precautionary Principle' is a key concept in debates about innovation and ethics. It states that if an action or policy has a suspected risk of causing harm to the public or to the environment, in the absence of scientific consensus that the action or policy is not harmful, the burden of proof that it is not harmful falls on those taking the action.",
-    readingActivity: {
-        title: "Reading: An Ethics Panel Debate",
-        text: "Moderator: 'So, should we regulate AI innovation more strictly?'\n\nSpeaker A: 'Absolutely. We **have an obligation to** protect the public. The risk of unintended consequences is too high. **From a safety standpoint**, we must prioritize caution over speed.'\n\nSpeaker B: 'I disagree. While I agree that safety is important, over-regulation stifles innovation. The long-term **risk of inaction**—of not solving major problems like climate change with AI—**outweighs** the risk of moving too fast. Our policy **is based on the principle of** encouraging responsible experimentation, not stopping it.'",
-        comprehensionQuestions: [
-            { question: "What is Speaker A's main argument?", answer: "That we have an obligation to protect the public and should prioritize caution over speed." },
-            { question: "How does Speaker B counter this argument?", answer: "By arguing that the risk of inaction (not solving big problems) is greater than the risk of moving too fast." }
-        ]
-    }
+    didYouKnow: "The 'Precautionary Principle' is a key concept in debates about innovation and ethics. It states that if an action or policy has a suspected risk of causing harm to the public or to the environment, in the absence of scientific consensus that the action or policy is not harmful, the burden of proof that it is not harmful falls on those taking the action."
 };

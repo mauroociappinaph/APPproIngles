@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson04: Lesson = {
     title: "DevOps Culture & Incident Management",
@@ -50,11 +50,7 @@ export const lesson04: Lesson = {
         { item: "blameless culture", explanation: "A work environment where the focus is on identifying and fixing systemic problems, not on blaming individuals.", example: "Blameless post-mortems are a core part of our DevOps culture." },
         { item: "action item", explanation: "(Recycled) A discrete task that must be accomplished, usually arising from a meeting.", example: "Let's assign owners to each action item from the retrospective." }
     ],
-    didYouKnow: "A 'blameless post-mortem' culture was pioneered by companies like Etsy and Google. The core idea is that human error is a symptom of a systemic problem, not the root cause. Instead of asking 'Who made a mistake?', you ask 'Why was it possible for this mistake to be made?'",
-    functionalChunks: {
-        title: "Functional Chunks: Leading a Post-Mortem",
-        chunks: [
-            { chunk: "The purpose of this meeting is not to assign blame, but to learn.", usage: "To set the tone for a blameless retrospective." },
+    didYouKnow: "A 'blameless post-mortem' culture was pioneered by companies like Etsy and Google. The core idea is that human error is a symptom of a systemic problem, not the root cause. Instead of asking 'Who made a mistake?', you ask 'Why was it possible for this mistake to be made?' Functional Chunks: Leading a Post-Mortem The purpose of this meeting is not to assign blame, but to learn.",
             { chunk: "Let's establish a clear timeline of events.", usage: "To start the analysis phase of the meeting." },
             { chunk: "What was the business impact of this incident?", usage: "To ensure the team understands the consequences." },
             { chunk: "What can we do to prevent this from happening again?", usage: "To shift the conversation towards actionable improvements." },

@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson05: Lesson = {
     title: "Extreme Sustainability & Ultra-Futurist Ethics",
@@ -33,13 +33,5 @@ export const lesson05: Lesson = {
     compoundWords: [
         { item: "thought experiment", explanation: "An imaginary scenario used to explore the implications of a concept.", example: "The 'AI in a box' is a famous thought experiment in AI safety." }
     ],
-    didYouKnow: "The concept of 'longtermism' is a key idea in some futurist ethics circles. It argues that the most important moral obligation is to ensure the long-term survival and flourishing of humanity, and that the trillions of potential future lives outweigh the concerns of the present.",
-    readingActivity: {
-        title: "Reading: A Futurist Ethics Debate",
-        text: "Moderator: 'Let's consider an ultra-futurist thought experiment. If an AI were to become a superintelligent 'AI humanitarian', with the sole goal of maximizing human wellbeing, should it have the authority to override the decisions of a democratically elected government?'\n\nSpeaker A: 'Absolutely not. That's a direct path to tyranny, benevolent or not. The right to self-determination is a fundamental human right that cannot be superseded.'\n\nSpeaker B: 'I disagree. This raises the question of competence. If the AI could prove, with near-certainty, that a government's policy would lead to catastrophic consequences, does it not have a moral obligation to intervene? We must hypothesize about a future where machine intelligence surpasses our own in wisdom and foresight. The ethics are not so simple.'",
-        comprehensionQuestions: [
-            { question: "What is the hypothetical scenario being debated?", answer: "Whether a superintelligent 'AI humanitarian' should be able to override a government's decisions." },
-            { question: "What is Speaker A's main ethical argument?", answer: "That the human right to self-determination cannot be superseded, regardless of the AI's intentions." }
-        ]
-    }
+    didYouKnow: "The concept of 'longtermism' is a key idea in some futurist ethics circles. It argues that the most important moral obligation is to ensure the long-term survival and flourishing of humanity, and that the trillions of potential future lives outweigh the concerns of the present."
 };

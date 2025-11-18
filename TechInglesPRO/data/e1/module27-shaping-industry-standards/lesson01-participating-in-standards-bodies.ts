@@ -37,13 +37,5 @@ export const lesson01: Lesson = {
     compoundWords: [
         { item: "request for comments (RFC)", explanation: "A formal document used by the IETF to describe new standards and protocols.", example: "HTTP/3 is defined in a series of RFCs." },
     ],
-    didYouKnow: "In technical specifications, the words MUST, SHOULD, and MAY have very precise meanings defined by a document called RFC 2119. MUST means an absolute requirement. SHOULD means a strong recommendation that can be ignored with a good reason. MAY means a truly optional feature. This precision avoids ambiguity.",
-    readingActivity: {
-        title: "Reading: A Working Group Email",
-        text: "Subject: Re: Draft Proposal for new <widget> element\n\nTo the working group,\n\nThank you for the latest draft proposal. I'd like to propose an amendment. While I agree that a new element is needed, there appears to be some ambiguity in the current specification.\n\nAs per section 3.2, the element **SHOULD** support attribute 'X'. However, for true interoperability, I believe it **MUST** be a requirement. If it is optional, we risk inconsistent implementations.\n\nI recommend that this point **be clarified** before the draft moves forward to ratification.",
-        comprehensionQuestions: [
-            { question: "What is the main concern raised in the email?", answer: "There is ambiguity in the specification regarding whether attribute 'X' is required or just recommended." },
-            { question: "What is the formal recommendation made at the end?", answer: "That the point about attribute 'X' be clarified before the draft moves to ratification." }
-        ]
-    }
+    didYouKnow: "In technical specifications, the words MUST, SHOULD, and MAY have very precise meanings defined by a document called RFC 2119. MUST means an absolute requirement. SHOULD means a strong recommendation that can be ignored with a good reason. MAY means a truly optional feature. This precision avoids ambiguity."
 };

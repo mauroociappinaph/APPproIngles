@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson01: Lesson = {
     title: "Web3 & Decentralized Finance (DeFi)",
@@ -31,22 +31,5 @@ export const lesson01: Lesson = {
     compoundWords: [
         { item: "paradigm shift", explanation: "(Recycled) A fundamental change in approach or underlying assumptions.", example: "Web3 represents a potential paradigm shift for the internet." }
     ],
-    didYouKnow: "The concept of a 'smart contract' was first described by computer scientist Nick Szabo in 1994, long before Bitcoin or Ethereum existed. His classic analogy was a vending machine: you put in money (the input), and the machine automatically follows the programmed rules to give you a product (the output), without needing a human intermediary.",
-    readingActivity: {
-      title: "Reading: TechCrunch Article Snippet on DeFi",
-      text: "While cryptocurrencies like Bitcoin are well-known, the real innovation in Web3 might be Decentralized Finance (DeFi). Proponents argue that by using smart contracts on a blockchain, DeFi can create a financial system that is more open, transparent, and accessible to everyone, without the need for traditional banks. However, the regulatory uncertainty and the technical complexity of these platforms remain significant hurdles to mainstream adoption.",
-      comprehensionQuestions: [
-        { question: "What technology does DeFi use to operate without traditional banks?", answer: "Smart contracts on a blockchain." },
-        { question: "What are two hurdles mentioned for DeFi?", answer: "Regulatory uncertainty and technical complexity." }
-      ]
-    },
-    listeningActivity: {
-        title: "Listening: A Venture Capitalist's Pitch Analysis",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/e2_m32_l01_listening.mp3",
-        transcript: "So the startup is building a DeFi platform. Their vision is to completely change the lending market. They believe smart contracts can make the process more transparent and efficient. It's a bold idea, and it could be hugely disruptive if it pans out. The big question is whether they can attract enough users to make the ecosystem viable.",
-        comprehensionQuestions: [
-            { question: "What kind of platform is the startup building?", answer: "A DeFi (Decentralized Finance) platform." },
-            { question: "What is the 'big question' the speaker has about the startup?", answer: "Whether they can attract enough users to make the ecosystem viable." }
-        ]
-    }
+    didYouKnow: "The concept of a 'smart contract' was first described by computer scientist Nick Szabo in 1994, long before Bitcoin or Ethereum existed. His classic analogy was a vending machine: you put in money (the input), and the machine automatically follows the programmed rules to give you a product (the output), without needing a human intermediary."
 };

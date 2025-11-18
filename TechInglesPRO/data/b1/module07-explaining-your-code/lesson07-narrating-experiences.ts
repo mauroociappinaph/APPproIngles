@@ -48,13 +48,5 @@ export const lesson07: Lesson = {
     compoundWords: [
         { item: "case study", explanation: "A detailed account of a project or situation.", example: "I have prepared a case study of that project for my portfolio." }
     ],
-    didYouKnow: "Using the STAR method (Situation, Task, Action, Result) is an excellent way to structure your answers in an interview. You can use narrative tenses to tell the 'story' of your experience: Set the 'Situation' with Past Continuous, and describe the 'Action' and 'Result' with Past Simple and Present Perfect.",
-    readingActivity: {
-        title: "Reading: Project Post-Mortem",
-        text: "Project Phoenix Post-Mortem:\n\n**Background**: For six months, the team **was working** on a new payment system. The team **had planned** a release date of May 1st.\n\n**Incident**: On April 28th, while the team **was doing** the final tests, a critical bug **appeared**. The system **crashed** completely.\n\n**Resolution**: The team **worked** all night to find the root cause. They **realized** that a third-party library, which they **had integrated** weeks before, was the problem. They **rolled back** to an older version and the system **became** stable.\n\n**Lesson Learned**: We have learned that we need more rigorous testing for external dependencies.",
-        comprehensionQuestions: [
-            { question: "What was the team doing when the bug appeared?", answer: "They were doing the final tests." },
-            { question: "What had they realized was the problem?", answer: "A third-party library that they had integrated weeks before was the problem." }
-        ]
-    },
+    didYouKnow: "Using the STAR method (Situation, Task, Action, Result) is an excellent way to structure your answers in an interview. You can use narrative tenses to tell the 'story' of your experience: Set the 'Situation' with Past Continuous, and describe the 'Action' and 'Result' with Past Simple and Present Perfect."
 };

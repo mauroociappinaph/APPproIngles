@@ -44,11 +44,7 @@ export const lesson02: Lesson = {
         { item: "pull request", explanation: "Also called a PR. It is where code changes are proposed and reviewed.", example: "I left some comments on your pull request." },
         { item: "code quality", explanation: "A measure of how good, maintainable, and readable the code is.", example: "We use linters to maintain our code quality." }
     ],
-    didYouKnow: "In GitHub, you can make a 'suggestion' directly in a pull request review. This allows you to propose a specific change to a line of code. The author of the pull request can then accept your suggestion with a single click, which automatically commits the change. It's a very efficient way to collaborate.",
-    functionalChunks: {
-        title: "Functional Chunks: Making Suggestions",
-        chunks: [
-            { chunk: "I have a suggestion...", usage: "To formally introduce an idea." },
+    didYouKnow: "In GitHub, you can make a 'suggestion' directly in a pull request review. This allows you to propose a specific change to a line of code. The author of the pull request can then accept your suggestion with a single click, which automatically commits the change. It's a very efficient way to collaborate. Functional Chunks: Making Suggestions I have a suggestion...",
             { chunk: "Why don't we [verb]...?", usage: "A common way to suggest a group action (e.g., 'Why don't we refactor this?')." },
             { chunk: "How about [verb]-ing...?", usage: "A common way to suggest an action (e.g., 'How about adding a comment?')." },
             { chunk: "Maybe we could...", usage: "A soft, polite way to propose something." },

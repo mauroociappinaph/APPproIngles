@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson11: Lesson = {
     title: "AgroTech & FoodTech Innovation",
@@ -52,11 +52,7 @@ export const lesson11: Lesson = {
         { item: "carbon footprint", explanation: "The amount of carbon dioxide released into the atmosphere as a result of the activities of a particular individual, organization, or community.", example: "Our solution helps farms reduce their carbon footprint." },
         { item: "supply chain", explanation: "The sequence of processes involved in the production and distribution of a commodity.", example: "Blockchain brings transparency to the entire supply chain." }
     ],
-    didYouKnow: "Blockchain's immutability is key for traceability. Once a 'block' of data (like a harvest record) is added to the 'chain', it cannot be changed. This creates a tamper-proof audit trail that is visible to everyone in the supply chain, building trust between producers and consumers.",
-    functionalChunks: {
-        title: "Functional Chunks: Presenting Data-Driven Results",
-        chunks: [
-            { chunk: "The data indicates a X% increase/decrease in...", usage: "To report a key metric." },
+    didYouKnow: "Blockchain's immutability is key for traceability. Once a 'block' of data (like a harvest record) is added to the 'chain', it cannot be changed. This creates a tamper-proof audit trail that is visible to everyone in the supply chain, building trust between producers and consumers. Functional Chunks: Presenting Data-Driven Results The data indicates a X% increase/decrease in...",
             { chunk: "This resulted in a significant improvement in...", usage: "To state the positive outcome of your findings." },
             { chunk: "As you can see from this case study...", usage: "To introduce a specific example to support your point." },
             { chunk: "The key takeaway is that our technology enables...", usage: "To summarize the main benefit and conclusion." }

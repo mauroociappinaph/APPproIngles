@@ -28,8 +28,7 @@ export const lesson06: Lesson = {
         { item: "show up", explanation: "Aparecer o hacerse visible.", example: "The data isn't showing up on the page." },
         { item: "fall back to", explanation: "Usar una opción de respaldo si la principal falla.", example: "If the image fails to load, we fall back to a default avatar." }
     ],
-    compoundWords: [
-        { item: "user interface (UI)", explanation: "(Recycled) La parte visual de una aplicación.", example: "The user interface should be responsive during data fetching." },
+    didYouKnow: "The field of computer science progressed rapidly after World War II. The transistor (1947) and integrated circuit (1958) revolutionized computing and led to the modern tech industry. The field of computer science progressed rapidly after World War II. The transistor (1947) and integrated circuit (1958) revolutionized computing and led to the modern tech industry. The field of computer science progressed rapidly after World War II. The transistor (1947) and integrated circuit (1958) revolutionized computing and led to the modern tech industry. user interface (UI)",
         { item: "API request", explanation: "Una petición a una API.", example: "The component makes an API request on load." }
     ]
 };

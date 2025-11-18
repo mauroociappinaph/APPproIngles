@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson03: Lesson = {
     title: "Organizational Health & Transformation",
@@ -47,11 +47,7 @@ export const lesson03: Lesson = {
     compoundWords: [
         { item: "360° feedback", explanation: "A feedback process where an employee receives confidential, anonymous feedback from the people who work around them, including their manager, peers, and direct reports.", example: "We are introducing 360° feedback for all team leads." },
     ],
-    didYouKnow: "High-performing teams, as identified in Google's 'Project Aristotle' study, have one thing in common above all else: psychological safety. It's the foundation for trust, open communication, and innovation.",
-    functionalChunks: {
-        title: "Functional Chunks: Driving Organizational Change",
-        chunks: [
-            { chunk: "drive change", usage: "To cause a fundamental shift or transformation in an organization." },
+    didYouKnow: "High-performing teams, as identified in Google's 'Project Aristotle' study, have one thing in common above all else: psychological safety. It's the foundation for trust, open communication, and innovation. Functional Chunks: Driving Organizational Change drive change",
             { chunk: "align incentives", usage: "To ensure that the rewards system (e.g., bonuses, promotions) encourages the desired behaviors and outcomes." },
             { chunk: "close the loop", usage: "To follow up on feedback that was given, and communicate the actions or decisions that were made as a result." }
         ]

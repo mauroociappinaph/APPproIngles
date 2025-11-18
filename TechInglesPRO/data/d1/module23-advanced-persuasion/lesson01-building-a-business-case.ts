@@ -50,13 +50,5 @@ export const lesson01: Lesson = {
         { item: "value proposition", explanation: "(Recycled) A promise of value to be delivered.", example: "The core value proposition of this project is increased developer productivity." },
         { item: "competitive advantage", explanation: "A condition that puts a company in a favorable or superior business position.", example: "This new technology will give us a significant competitive advantage." }
     ],
-    didYouKnow: "At Amazon, major decisions are made based on a 'Six Pager'—a six-page, narratively structured memo that lays out a business case in detail. Meetings often begin with 20-30 minutes of silent reading before any discussion. This practice forces clarity of thought and ensures everyone is fully informed.",
-    readingActivity: {
-      title: "Reading: Calculating a Credible TAM",
-      text: "A common mistake when pitching to investors is the 'TAM fallacy' (Total Addressable Market). A founder might say: 'The fitness industry is worth US$6B. If we capture just 1%...'. This is a 'Top-down' approach and lacks credibility.\n\nInvestors, especially in regions like LATAM, prefer a 'Bottom-up' calculation that proves you know who will actually pay for your product. Here’s how to calculate a credible TAM for an investor, using a fitness app as an example:\n\n👉🏻 **Define your paying customer**: It's not 'people who go to the gym', it's 'personal trainers who use paid apps'.\n👉🏻 **Measure the real universe**: Of the 200,000 trainers in LATAM, how many are in the formal sector and use technology? (e.g., 25% = 50,000 potential customers).\n👉🏻 **Apply your price (ARPPU)**: 50,000 customers x US$15/month x 12 months = a TAM of US$9 million.\n\nNow, your projection is believable. If you capture 10% of this real universe, your realistic revenue potential in Year 3 is US$900,000/year.\n\nA TAM of US$9M (Bottom-up) is much more valuable to an investor than a fantasy of US$6B (Top-down) because it shows you understand your specific market.",
-      comprehensionQuestions: [
-        { question: "What is the 'TAM fallacy'?", answer: "It's a top-down calculation of the Total Addressable Market that uses the total GDP of an industry, which is not a credible measure of a startup's actual market." },
-        { question: "What are the three steps for a 'Bottom-up' TAM calculation?", answer: "1. Define your specific paying customer. 2. Measure the real universe of those customers. 3. Apply your price to that universe." }
-      ]
-    }
+    didYouKnow: "At Amazon, major decisions are made based on a 'Six Pager'—a six-page, narratively structured memo that lays out a business case in detail. Meetings often begin with 20-30 minutes of silent reading before any discussion. This practice forces clarity of thought and ensures everyone is fully informed."
 };

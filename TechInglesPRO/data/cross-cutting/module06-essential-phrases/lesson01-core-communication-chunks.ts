@@ -18,12 +18,7 @@ export const lesson01: Lesson = {
     speaking: "Introduce yourself and ask for help with a technical problem using phrases from the list.",
     speakingPracticeMode: 'conversation',
     phrasalVerbs: [],
-    compoundWords: [],
-    functionalChunks: {
-        title: "The Ultimate IT & Business Phrasebook",
-        chunks: [
-            // General Introductions & Basics
-            { chunk: "I’m a [role]. / I work as a [developer/designer].", usage: "To introduce your job." },
+    didYouKnow: "English became the world's lingua franca after World War II, but the foundations were laid during the British Empire's global reach and American technological dominance. English became the world's lingua franca after World War II, but the foundations were laid during the British Empire's global reach and American technological dominance. English became the world's lingua franca after World War II, but the foundations were laid during the British Empire's global reach and American technological dominance. The Ultimate IT & Business Phrasebook I’m a [role]. / I work as a [developer/designer].",
             { chunk: "I work on [feature/task].", usage: "To describe your current work." },
             { chunk: "I’m from [country/city].", usage: "To say where you are from." },
             

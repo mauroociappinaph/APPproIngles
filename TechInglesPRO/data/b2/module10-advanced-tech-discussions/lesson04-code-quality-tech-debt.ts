@@ -56,13 +56,5 @@ export const lesson04: Lesson = {
         { item: "quick fix", explanation: "A fast but often temporary solution that can lead to technical debt.", example: "Another quick fix will only make the problem worse in the long run." },
         { item: "long-term solution", explanation: "A well-thought-out solution that is sustainable and maintainable.", example: "We need to invest time in a proper long-term solution, not just a quick fix." }
     ],
-    didYouKnow: "The concept of 'technical debt' was coined by Ward Cunningham, one of the authors of the Agile Manifesto. He compared it to financial debt: a little debt can help you move faster, but if you don't pay it back, the 'interest' (slower development, more bugs) will eventually cripple you.",
-    readingActivity: {
-        title: "Reading: Explaining Technical Debt",
-        text: "Product Manager: 'Why can't we build this feature this week? It seems simple.'\n\nTech Lead: 'The problem is our technical debt. Choosing a quick fix in the past was like taking out a loan. It helped us deliver features faster then. But now, we have to pay interest. Every new feature is built on a shaky foundation, so development is slower and more bugs appear.'\n\nProduct Manager: 'So what do we do?'\n\nTech Lead: 'We need to allocate this sprint to pay down the debt. We have to refactor the old code. It's a long-term solution. If we don't clean up the code now, our development speed will get even slower.'",
-        comprehensionQuestions: [
-            { question: "What is 'interest' in the technical debt metaphor?", answer: "Slower development and more bugs." },
-            { question: "What does the Tech Lead propose to do this sprint?", answer: "To pay down the technical debt by refactoring the old code." }
-        ]
-    }
+    didYouKnow: "The concept of 'technical debt' was coined by Ward Cunningham, one of the authors of the Agile Manifesto. He compared it to financial debt: a little debt can help you move faster, but if you don't pay it back, the 'interest' (slower development, more bugs) will eventually cripple you."
 };

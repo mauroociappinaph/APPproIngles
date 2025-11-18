@@ -33,13 +33,5 @@ export const lesson03: Lesson = {
         { item: "boil down to", explanation: "(Recycled) To be summarized as; to have something as a main part.", example: "The entire debate boils down to one question: speed or stability?" },
     ],
     compoundWords: [],
-    didYouKnow: "Inversions with 'No sooner...than...' and 'Hardly...when...' are used to describe two things that happen in immediate succession. They are quite formal and are a hallmark of a C2-level speaker.",
-    readingActivity: {
-        title: "Reading: Formal Incident Report",
-        text: "The system outage on May 15th was a critical failure. **Never before have we** experienced a downtime of this length. The primary cause was a memory leak in the authentication service.\n\nThe service was consuming memory, and the monitoring system was, **too**. This prevented any alerts from being sent. **Not only did the service fail**, but the monitoring system also failed silently alongside it.\n\nThe engineering team responded quickly, but the operations team **did not**. **It was only after two hours that** the incident was escalated correctly. **Rarely have we seen** such a breakdown in communication.",
-        comprehensionQuestions: [
-            { question: "What inversion is used to emphasize the unprecedented nature of the downtime?", answer: "'Never before have we experienced...'" },
-            { question: "What substitution is used to say 'the monitoring system was also consuming memory' more concisely?", answer: "...and the monitoring system was, too." }
-        ]
-    }
+    didYouKnow: "Inversions with 'No sooner...than...' and 'Hardly...when...' are used to describe two things that happen in immediate succession. They are quite formal and are a hallmark of a C2-level speaker."
 };

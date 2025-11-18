@@ -45,19 +45,7 @@ export const lesson02: Lesson = {
         { item: "code smell", explanation: "A surface-level indicator in code that might reveal a deeper problem.", example: "A very long function is a classic code smell." },
         { item: "edge case", explanation: "A problem or situation that occurs only at an extreme (maximum or minimum) operating parameter.", example: "We need to write a test for that edge case." }
     ],
-    didYouKnow: "Developer Joke Translation: 'Why do programmers prefer dark mode? Because light attracts bugs!' This is a pun. 'Bugs' refers to both insects (attracted to light) and errors in code. Understanding this requires both linguistic and technical context.",
-    globalAccentLab: [
-      {
-        accent: "American English (US)",
-        speakerBio: "Mike, Developer from California",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m21_l02_accent_us.mp3",
-        transcript: "Yo, can you take a look at my PR? Just LGTM it if it's all good, wanna ship this before EOD."
-      },
-      {
-        accent: "British English (UK)",
-        speakerBio: "Eleanor, Senior Developer from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m21_l02_accent_uk.mp3",
-        transcript: "Good morning. Would you mind reviewing my pull request when you have a moment? The ticket number is in the description. Thank you."
+    didYouKnow: "Developer Joke Translation: 'Why do programmers prefer dark mode? Because light attracts bugs!' This is a pun. 'Bugs' refers to both insects (attracted to light) and errors in code. Understanding this requires both linguistic and technical context. American English (US) Mike, Developer from California https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/c2_m21_l02_accent_us.mp3 Yo, can you take a look at my PR? Just LGTM it if it's all good, wanna ship this before EOD.",
       },
       {
         accent: "German English (DE)",

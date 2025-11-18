@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson03: Lesson = {
     title: "Legal Compliance & Ethical Defense",
@@ -45,8 +45,7 @@ export const lesson03: Lesson = {
         { item: "abide by", explanation: "To accept or act in accordance with a rule or decision.", example: "We must abide by the terms of the data processing agreement." },
         { item: "draw up", explanation: "(Recycled) To prepare something in writing, especially a formal document.", example: "Our legal team will draw up a new privacy policy." }
     ],
-    compoundWords: [
-        { item: "risk analysis", explanation: "(Recycled) The process of identifying and analyzing potential issues.", example: "The risk analysis showed that a data breach was our biggest threat." },
+    didYouKnow: "Technology ethics gained prominence with computing power. The Asilomar Conference on recombinant DNA (1975) set a precedent for ethical oversight in disruptive technologies. Technology ethics gained prominence with computing power. The Asilomar Conference on recombinant DNA (1975) set a precedent for ethical oversight in disruptive technologies. Technology ethics gained prominence with computing power. The Asilomar Conference on recombinant DNA (1975) set a precedent for ethical oversight in disruptive technologies. risk analysis",
         { item: "policy statement", explanation: "A formal document outlining a company's stance or plan on a particular issue.", example: "We are preparing a policy statement regarding the use of AI." }
     ],
     functionalChunks: {

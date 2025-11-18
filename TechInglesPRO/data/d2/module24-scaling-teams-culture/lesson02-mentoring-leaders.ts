@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson02: Lesson = {
     title: "Mentoring Leaders (Train the Trainer)",
@@ -49,13 +49,5 @@ export const lesson02: Lesson = {
         { item: "growth mindset", explanation: "The belief that abilities can be developed through dedication and hard work.", example: "We try to encourage a growth mindset in all our leaders." },
         { item: "psychological safety", explanation: "A belief that one will not be punished or humiliated for speaking up with ideas, questions, concerns, or mistakes.", example: "Psychological safety is the foundation of a high-performing team." }
     ],
-    didYouKnow: "There's a key difference between mentoring and coaching. A mentor shares their experience and gives advice ('Here's what I did in a similar situation'). A coach asks questions to help the person find their own answer ('What are the options you've considered?'). Effective leaders use both techniques.",
-    readingActivity: {
-        title: "Reading: A Coaching Dialogue",
-        text: "New Lead: 'I'm really struggling. My team is not motivated, and we're falling behind.'\n\nMentor: 'That does sound tough. Tell me more. **How** do you see the situation?'\n\nNew Lead: 'I feel like I have to tell them exactly what to do for every task.'\n\nMentor: 'I see. And **what's** the impact of that on you and the team?'\n\nNew Lead: 'It's exhausting for me, and I think they feel micromanaged. There's no autonomy.'\n\nMentor: 'That's a great insight. **What** would a successful outcome look like to you in three months?'\n\nNew Lead: 'I want the team to take more ownership.'\n\nMentor: 'Excellent. **What's** the very first, small step you could take this week towards that goal?'",
-        comprehensionQuestions: [
-            { question: "Instead of giving a solution, what kind of question does the mentor first ask?", answer: "An open-ended question: 'How do you see the situation?'" },
-            { question: "How does the mentor move the conversation from the problem to a solution?", answer: "By asking what a successful outcome would look like, and then asking about the first small step towards that goal." }
-        ]
-    }
+    didYouKnow: "There's a key difference between mentoring and coaching. A mentor shares their experience and gives advice ('Here's what I did in a similar situation'). A coach asks questions to help the person find their own answer ('What are the options you've considered?'). Effective leaders use both techniques."
 };

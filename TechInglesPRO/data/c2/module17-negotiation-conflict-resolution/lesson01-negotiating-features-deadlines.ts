@@ -37,11 +37,7 @@ export const lesson01: Lesson = {
         { item: "project scope", explanation: "El trabajo total que se necesita para entregar un producto o servicio.", example: "Any new feature request is outside the project scope." },
         { item: "delivery timeline", explanation: "El cronograma para la entrega de un proyecto.", example: "We need to agree on a realistic delivery timeline." }
     ],
-    didYouKnow: "'Scope creep' is often caused by not having a clear definition of 'done'. In Agile, a 'Definition of Done' is a formal checklist that a feature must satisfy before it can be considered complete. This makes it harder for stakeholders to ask for 'just one more small thing'.",
-    functionalChunks: {
-        title: "Functional Chunks: Diplomatic Negotiation",
-        chunks: [
-            { chunk: "I understand the importance of [feature], but given our current resources, it would be challenging to meet the [date] deadline.", usage: "To state a problem politely and professionally." },
+    didYouKnow: "'Scope creep' is often caused by not having a clear definition of 'done'. In Agile, a 'Definition of Done' is a formal checklist that a feature must satisfy before it can be considered complete. This makes it harder for stakeholders to ask for 'just one more small thing'. Functional Chunks: Diplomatic Negotiation I understand the importance of [feature], but given our current resources, it would be challenging to meet the [date] deadline.",
             { chunk: "What if we deliver a simpler version first and iterate on it in the next quarter?", usage: "To propose an alternative solution (e.g., an MVP)." },
             { chunk: "If we re-prioritize [task X], we could allocate more resources to this.", usage: "To offer a compromise by suggesting a trade-off." },
             { chunk: "I’m afraid that’s outside the current scope.", usage: "To politely reject a request that is too large." },

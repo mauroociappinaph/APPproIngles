@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson02: Lesson = {
     title: "Writing a Request For Comments (RFC)",
@@ -51,13 +51,5 @@ export const lesson02: Lesson = {
         { item: "design document", explanation: "A document that outlines the design of a system or feature. An RFC is a type of design document.", example: "Please write a design document before you start coding." },
         { item: "stakeholder feedback", explanation: "Input and opinions from people who have an interest in the project.", example: "The RFC process is a great way to gather stakeholder feedback early." }
     ],
-    didYouKnow: "The very first RFC was published in 1969 by Steve Crocker. It was titled 'Host Software' and outlined the basic communication protocols for the ARPANET, the precursor to the modern internet. The informal, collaborative spirit of that first document set the tone for decades of open internet development.",
-    readingActivity: {
-        title: "Reading: An RFC Excerpt",
-        text: "**RFC 075: Standardized Logging Format**\n\n**1. Abstract**\nThis document proposes a new, standardized JSON format for all service logs.\n\n**2. Motivation**\nThe primary motivation for this change is the current inconsistency in our logging, which makes debugging cross-service issues difficult and time-consuming. A standardized format will enable automated parsing and analysis, significantly improving our incident response capabilities.\n\n**3. Technical Specification**\nAll log entries **shall** be a single-line JSON object. The new format **shall** include a timestamp, a service name, and a severity level. **It is proposed that** we adopt this standard for all new services immediately.",
-        comprehensionQuestions: [
-            { question: "What is the main motivation for this proposed change?", answer: "The current logging inconsistency makes debugging difficult, and a standard format will improve incident response." },
-            { question: "What is one strict requirement ('shall') of the new technical specification?", answer: "All log entries shall be a single-line JSON object, OR the format shall include a timestamp, service name, and severity level." }
-        ]
-    }
+    didYouKnow: "The very first RFC was published in 1969 by Steve Crocker. It was titled 'Host Software' and outlined the basic communication protocols for the ARPANET, the precursor to the modern internet. The informal, collaborative spirit of that first document set the tone for decades of open internet development."
 };

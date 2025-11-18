@@ -49,13 +49,7 @@ export const lesson06: Lesson = {
     compoundWords: [
         { item: "learning curve", explanation: "(Recycled) La velocidad con la que alguien aprende algo nuevo.", example: "The framework has a steep learning curve, which could slow down new developers." }
     ],
-    didYouKnow: "The difference between a framework and a library is often described as 'The Hollywood Principle: Don't call us, we'll call you.' With a library, you call its functions. With a framework, it calls your code at the appropriate time. This concept is also known as 'Inversion of Control'.",
-    globalAccentLab: [
-      {
-        accent: "American English (California)",
-        speakerBio: "Brian, Frontend Developer from San Francisco",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b2_m10_l06_accent_us.mp3",
-        transcript: "React's ecosystem is just way more mature. The tooling is better and the community is larger. It's a safer bet for a big project."
+    didYouKnow: "The difference between a framework and a library is often described as 'The Hollywood Principle: Don't call us, we'll call you.' With a library, you call its functions. With a framework, it calls your code at the appropriate time. This concept is also known as 'Inversion of Control'. American English (California) Brian, Frontend Developer from San Francisco https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b2_m10_l06_accent_us.mp3 React's ecosystem is just way more mature. The tooling is better and the community is larger. It's a safer bet for a big project.",
       },
       {
         accent: "British English (London)",

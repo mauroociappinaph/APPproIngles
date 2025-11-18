@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson05: Lesson = {
     title: "Future Perfect Passive: Reporting Future Milestones",
@@ -43,11 +43,7 @@ export const lesson05: Lesson = {
     compoundWords: [
         { item: "status report", explanation: "(Recycled) A report summarizing the current state of a project.", example: "The status report states that the UAT will have been concluded by next week." },
     ],
-    didYouKnow: "The Future Perfect Passive is particularly useful in formal project management communication because it emphasizes the completion of a task and the result, which is what stakeholders are most interested in. It sounds more objective and certain than saying 'Our team will finish the task.'",
-    functionalChunks: {
-        title: "Functional Chunks: Reporting Future Completions",
-        chunks: [
-            { chunk: "By the end of [Q4/next month], [X] will have been completed.", usage: "To state a future deadline for a major task." },
+    didYouKnow: "The Future Perfect Passive is particularly useful in formal project management communication because it emphasizes the completion of a task and the result, which is what stakeholders are most interested in. It sounds more objective and certain than saying 'Our team will finish the task.' Functional Chunks: Reporting Future Completions By the end of [Q4/next month], [X] will have been completed.",
             { chunk: "Prior to the release, all tests will have been run.", usage: "To describe a prerequisite action that will be finished." },
             { chunk: "According to the plan, the system will have been fully integrated by then.", usage: "To refer to the project plan and report on a future milestone." },
         ]

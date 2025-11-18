@@ -43,33 +43,5 @@ export const lesson02: Lesson = {
         { item: "end up", explanation: "To reach a final state or place, often unexpectedly.", example: "We ended up using a different library because the first one had too many bugs." }
     ],
     compoundWords: [],
-    didYouKnow: "In software development, a 'demo' often happens in a 'staging' or 'test' environment. This is a copy of the production environment where new code can be tested safely before it is released to real users. This allows the team to 'show' their work without the 'tell' having to be 'oops, I broke the website'.",
-    readingActivity: {
-      title: "Reading: A 'Show and Tell' Script",
-      text: "Hi everyone, and welcome to our weekly show and tell. \n\nThis week, I have finished the new user profile page. As you can see in this demo, I have implemented the 'edit profile' functionality. The user can now update their name and profile picture. \n\nI have also connected the page to the new API. This has improved the loading speed by about 50%. The key takeaway from this work is that the new API is much more efficient. I haven't finished the 'change password' feature yet, but I will work on that next sprint. \n\nThat's my update. Any questions?",
-      comprehensionQuestions: [
-        { question: "What feature has the developer finished?", answer: "The 'edit profile' functionality on the new user profile page." },
-        { question: "What is the key takeaway the developer mentions?", answer: "That the new API is much more efficient." }
-      ]
-    },
-    globalAccentLab: [
-      {
-        accent: "American English (California)",
-        speakerBio: "Stacy, Product Manager from San Francisco",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m07_l02_accent_us.mp3",
-        transcript: "Okay everyone, for this week's demo, I'm gonna walk you through the new feature. I've finished the main part, and I've also improved the performance."
-      },
-      {
-        accent: "British English (London)",
-        speakerBio: "Paul, Developer from London",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m07_l02_accent_uk.mp3",
-        transcript: "Right, for my update. I've finished the task. Let me just show you what I've done. As you can see, I have deployed the changes to the test server."
-      },
-      {
-        accent: "German English (Berlin)",
-        speakerBio: "Wolfgang, Engineer from Berlin",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b1_m07_l02_accent_de.mp3",
-        transcript: "So, here is the demo. I have implemented the button and I have connected it to the API. The key takeaway is that it is now much faster."
-      }
-    ]
+    didYouKnow: "In software development, a 'demo' often happens in a 'staging' or 'test' environment. This is a copy of the production environment where new code can be tested safely before it is released to real users. This allows the team to 'show' their work without the 'tell' having to be 'oops, I broke the website'."
 };

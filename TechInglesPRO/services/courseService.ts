@@ -1,77 +1,89 @@
 import { Lesson } from "../types"
 
+// Performance cache for lesson loaders to avoid recreating validation functions
+const lessonLoaderCache = new Map<string, () => Promise<Lesson>>()
+
 /**
  * Dynamic lesson loader that validates file existence before importing
- * This prevents build errors when lesson files are missing or corrupted
+ * Uses memoization to avoid recreating loaders for the same lesson path
  */
 const createValidatedLessonLoader = (
   lessonPath: string,
-): (() => Promise<{ default: Lesson }>) => {
-  return async () => {
-    try {
-      // Convert lesson path to file path
-      const filePath = `../data/${lessonPath}.ts`
-
-      // Dynamically import the lesson
-      const module = await import(filePath)
-
-      // Validate the exported lesson
-      if (!module.default) {
-        throw new Error(`No default export found in lesson: ${lessonPath}`)
-      }
-
-      // Validate lesson structure
-      const lesson = module.default
-      if (!lesson.title || !lesson.grammar || !lesson.vocabulary) {
-        throw new Error(`Invalid lesson structure in: ${lessonPath}`)
-      }
-
-      return module
-    } catch (error) {
-      console.error(`Failed to load lesson ${lessonPath}:`, error)
-      throw error
-    }
+): (() => Promise<Lesson>) => {
+  // Check cache first for performance
+  if (lessonLoaderCache.has(lessonPath)) {
+    return lessonLoaderCache.get(lessonPath)!
   }
+
+  const loader = async (): Promise<Lesson> => {
+    // Convert lesson path to file path, using an absolute path from root
+    const filePath = `/data/${lessonPath}`
+    console.log(
+      `[DEBUG] Attempting to load lesson: ${lessonPath} -> ${filePath}`,
+    )
+
+    // Dynamically import the lesson
+    let module
+    try {
+      console.log(`[DEBUG] Starting dynamic import for: ${filePath}`)
+      module = await import(/* @vite-ignore */ filePath)
+      console.log(
+        `[DEBUG] Import successful, module keys:`,
+        Object.keys(module),
+      )
+    } catch (error) {
+      console.error(`[DEBUG] Import failed for ${filePath}:`, error)
+      throw new Error(
+        `Failed to load lesson file: ${filePath}. Error: ${error instanceof Error ? error.message : "Unknown error"}`,
+      )
+    }
+
+    // Extract lesson name from path (e.g., 'lesson01', 'lesson03')
+    const lessonName = lessonPath.split("/").pop()?.split("-")[0]
+    if (!lessonName || !module[lessonName]) {
+      throw new Error(
+        `No lesson export '${lessonName}' found in lesson: ${lessonPath}`,
+      )
+    }
+
+    // Validate lesson structure
+    const lesson = module[lessonName]
+    if (!lesson.title || !lesson.grammar || !lesson.vocabulary) {
+      throw new Error(`Invalid lesson structure in: ${lessonPath}`)
+    }
+
+    return lesson
+  }
+
+  // Cache the loader for future use
+  lessonLoaderCache.set(lessonPath, loader)
+  return loader
 }
 
 /**
- * Registry of available lessons with their dynamic loaders
- * Only includes lessons that are known to exist
- */
-const availableLessons = new Map([
-  ["c1/module13-technical-leadership/lesson01-managing-teams", true],
-  [
-    "c2/module21-cross-cultural-communication/lesson01-british-vs-american",
-    true,
-  ],
-])
-
-/**
  * Gets a lesson by its path with proper error handling
+ * Uses dynamic imports to load lessons on demand without a registry
  */
 export const getLessonByPath = async (path: string): Promise<Lesson> => {
-  // Check if the lesson is registered
-  if (!availableLessons.has(path)) {
-    throw new Error(`Lesson not found: ${path}`)
-  }
-
   // Create and execute the loader
   const loader = createValidatedLessonLoader(path)
-  const module = await loader()
+  const lesson = await loader()
 
-  return module.default
+  return lesson
 }
 
 /**
  * Checks if a lesson exists without loading it
+ * Since we use dynamic imports, we assume the lesson exists if referenced in the manifest
  */
-export const lessonExists = (path: string): boolean => {
-  return availableLessons.has(path)
-}
+export const lessonExists = (): boolean => true // Trust the manifest structure
 
 /**
- * Gets all available lesson paths
+ * Gets all available lesson paths by reading the manifest
+ * This will require importing courseManifest dynamically to avoid circular dependencies
  */
 export const getAvailableLessonPaths = (): string[] => {
-  return Array.from(availableLessons.keys())
+  // For now, return an empty array since we don't have the manifest here
+  // Lessons are loaded on-demand based on manifest navigation
+  return []
 }

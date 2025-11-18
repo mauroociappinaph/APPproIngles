@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson07: Lesson = {
     title: "The Next Frontier: Web3, DeFi, & the Metaverse",
@@ -51,13 +51,5 @@ export const lesson07: Lesson = {
         { item: "augmented reality (AR)", explanation: "An interactive experience of a real-world environment where the objects that reside in the real world are enhanced by computer-generated perceptual information.", example: "AR could overlay digital information onto the physical world." },
         { item: "digital asset", explanation: "Anything that exists in a digital format and comes with the right to use.", example: "NFTs are a way to prove ownership of a digital asset." }
     ],
-    didYouKnow: "The term 'Metaverse' was coined by Neal Stephenson in his 1992 science fiction novel 'Snow Crash'. It described a persistent, shared virtual space that people could access through goggles and connect to a worldwide fiber-optic network.",
-    readingActivity: {
-        title: "Reading: The Metaverse Vision",
-        text: "The vision for the metaverse is ambitious. It **is going to require** not just advances in VR and AR, but a whole new infrastructure for a persistent, shared digital world. Proponents believe the metaverse **will change** everything from work to socializing.\n\nHowever, it's still very early. This vision **might not pan out** as expected. If the user experience is not compelling, the concept **may not catch on** with a mainstream audience. The success of the metaverse **will depend** on whether companies can create truly engaging and interoperable virtual worlds.",
-        comprehensionQuestions: [
-            { question: "What is one thing the metaverse 'is going to require', according to the text?", answer: "A new infrastructure for a persistent, shared digital world." },
-            { question: "According to the text, what will the success of the metaverse depend on?", answer: "Whether companies can create truly engaging and interoperable virtual worlds." }
-        ]
-    }
+    didYouKnow: "The term 'Metaverse' was coined by Neal Stephenson in his 1992 science fiction novel 'Snow Crash'. It described a persistent, shared virtual space that people could access through goggles and connect to a worldwide fiber-optic network."
 };

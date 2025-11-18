@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson03: Lesson = {
     title: "Digital Cinema & Media Forensics",
@@ -39,11 +39,7 @@ export const lesson03: Lesson = {
         { item: "intellectual property (IP)", explanation: "Creations of the mind, such as inventions, literary and artistic works, designs, and symbols, for which one has rights.", example: "This film is the studio's most valuable intellectual property." },
         { item: "chain of custody", explanation: "(Recycled) The chronological documentation showing control and transfer of evidence, crucial for forensics.", example: "We maintained a strict chain of custody for the digital file from acquisition to analysis." }
     ],
-    didYouKnow: "Digital watermarking is a key technique in media forensics. An invisible, unique pattern can be embedded into a video file. If that file is leaked, the watermark can be extracted to prove exactly which copy was leaked and who was responsible.",
-    functionalChunks: {
-        title: "Functional Chunks: Presenting Forensic & Compliance Findings",
-        chunks: [
-            { chunk: "The evidence indicates that...", usage: "To present a finding from your analysis." },
+    didYouKnow: "Digital watermarking is a key technique in media forensics. An invisible, unique pattern can be embedded into a video file. If that file is leaked, the watermark can be extracted to prove exactly which copy was leaked and who was responsible. Functional Chunks: Presenting Forensic & Compliance Findings The evidence indicates that...",
             { chunk: "This is inconsistent with the expected [metadata/compression/etc.].", usage: "To point out a technical discrepancy that suggests manipulation." },
             { chunk: "Our analysis concludes with high confidence that...", usage: "To state your final, expert conclusion." },
             { chunk: "This constitutes a breach of section [X] of the agreement.", usage: "To formally state a compliance or copyright violation." },

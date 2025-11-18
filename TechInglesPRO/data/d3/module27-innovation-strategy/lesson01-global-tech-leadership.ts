@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson01: Lesson = {
     title: "Global Tech Leadership & Innovation Strategy",
@@ -42,8 +42,7 @@ export const lesson01: Lesson = {
     phrasalVerbs: [
         { item: "double down on", explanation: "To continue to do something in an even more determined way than before.", example: "Instead of pivoting, we are going to double down on our core strategy." }
     ],
-    compoundWords: [
-        { item: "paradigm shift", explanation: "(Recycled) A fundamental change in approach or underlying assumptions.", example: "Our strategy is based on a coming paradigm shift in the industry." },
+    didYouKnow: "Technical leadership evolved rapidly after World War II. The first computer 'bug' was actually a literal bug - an insect trapped in a relay that caused a malfunction. Technical leadership evolved rapidly after World War II. The first computer 'bug' was actually a literal bug - an insect trapped in a relay that caused a malfunction. Technical leadership evolved rapidly after World War II. The first computer 'bug' was actually a literal bug - an insect trapped in a relay that caused a malfunction. paradigm shift",
         { item: "first-mover advantage", explanation: "The advantage gained by the initial significant occupant of a market segment.", example: "This strategy will give us a crucial first-mover advantage." }
     ],
     readingActivity: {

@@ -30,45 +30,5 @@ export const lesson03: Lesson = {
     compoundWords: [
         { item: "quality assurance", explanation: "The full name for QA.", example: "Our quality assurance process is very strict." }
     ],
-    didYouKnow: "In automated testing, the 'expected result' and 'actual result' are formalized in an 'assertion'. For example, a test might have a line like `assert(actualResult === expectedResult)`. If the actual result does not equal the expected result, the assertion fails, and the test fails, preventing the bug from going to production.",
-    readingActivity: {
-        title: "Reading: A Sample Bug Report",
-        text: "**Title**: 'Cancel' button on profile page is not working.\n\n**Steps to Reproduce**:\n1. Log in to the application.\n2. Go to the 'Profile' page.\n3. Click the 'Edit Profile' button.\n4. Click the 'Cancel' button.\n\n**Expected Result**:\nThe application should return to the main profile view without saving any changes.\n\n**Actual Result**:\nNothing happens when the 'Cancel' button is clicked. The user is stuck on the edit page.",
-        comprehensionQuestions: [
-            { question: "What is the bug?", answer: "The 'Cancel' button on the profile page does not work." },
-            { question: "What is the expected result?", answer: "The application should return to the main profile view." }
-        ]
-    },
-    listeningActivity: {
-        title: "Listening: QA Daily Stand-up",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a2_m05_l03_qa_listening.mp3",
-        transcript: "Morning team. Today I'm testing the new checkout feature. I found a bug and created a report, ticket number QA-123. The steps to reproduce are in the ticket. Now, I'm going through the QA checklist for the rest of the feature.",
-        comprehensionQuestions: [
-            { question: "What is the speaker testing today?", answer: "The new checkout feature." },
-            { question: "What did the speaker do after finding a bug?", answer: "He created a report, ticket number QA-123." }
-        ]
-    },
-    functionalChunks: {
-        title: "Functional Chunks: Basic Sequencers",
-        chunks: [
-            { chunk: "First, ...", usage: "To start the first step in a process." },
-            { chunk: "Then, ... / Next, ...", usage: "To describe the following steps." },
-            { chunk: "After that, ...", usage: "To connect one step to the next." },
-            { chunk: "Finally, ...", usage: "To describe the last step in a process." }
-        ]
-    },
-    globalAccentLab: [
-      {
-        accent: "American English (US)",
-        speakerBio: "A QA tester explaining their work.",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a2_m05_l03_qa_us.mp3",
-        transcript: "So, the actual result is that the app crashes. The expected result is that it should just close the modal. I put all the steps to reproduce in the bug report."
-      },
-      {
-        accent: "British English (UK)",
-        speakerBio: "A QA tester explaining their work.",
-        audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a2_m05_l03_qa_uk.mp3",
-        transcript: "Right, I'm going through the quality assurance checklist now. I need to test every item on the list before I can approve the release."
-      }
-    ]
+    didYouKnow: "In automated testing, the 'expected result' and 'actual result' are formalized in an 'assertion'. For example, a test might have a line like `assert(actualResult === expectedResult)`. If the actual result does not equal the expected result, the assertion fails, and the test fails, preventing the bug from going to production."
 };

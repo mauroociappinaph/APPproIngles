@@ -57,22 +57,5 @@ export const lesson07: Lesson = {
         { item: "step-by-step", explanation: "(Adjective/Adverb) Describes a process that happens one stage at a time, in a specific order. Essential for clear instructions.", example: "This is a step-by-step guide to installing the software." },
         { item: "how-to guide", explanation: "A type of document that explains how to perform a specific task. Its goal is to teach the user.", example: "I found a useful how-to guide online for setting up my environment." }
     ],
-    didYouKnow: "In tech, documentation is often written in 'Markdown' (.md), a lightweight markup language. It allows you to format text using simple syntax, like using '#' for a heading or '*' for a bullet point. Websites like GitHub automatically render Markdown files, making them easy to read.",
-    readingActivity: {
-        title: "Reading: A How-To Guide",
-        text: "## How to Request Vacation Days\n\nThis guide explains the process for requesting time off.\n\n*   **Step 1**: Open the company's HR portal.\n*   **Step 2**: Navigate to the 'Time Off' section.\n*   **Step 3**: Click the 'New Request' button.\n*   **Step 4**: Enter the start and end dates for your vacation.\n*   **Step 5**: Submit the request for approval.\n\nThis process is simple. This document is to aid new employees.",
-        comprehensionQuestions: [
-            { question: "What is the first step of the process?", answer: "Open the company's HR portal." },
-            { question: "What information do you need to enter in Step 4?", answer: "The start and end dates for your vacation." }
-        ]
-    },
-    functionalChunks: {
-        title: "Functional Chunks: Creating a Checklist",
-        chunks: [
-            { chunk: "First, you need to...", usage: "To start the first step." },
-            { chunk: "The next step is to...", usage: "To introduce the following step." },
-            { chunk: "After that, make sure you...", usage: "To give an instruction that follows another." },
-            { chunk: "Finally, you should...", usage: "To describe the last step." },
-        ]
-    }
+    didYouKnow: "In tech, documentation is often written in 'Markdown' (.md), a lightweight markup language. It allows you to format text using simple syntax, like using '#' for a heading or '*' for a bullet point. Websites like GitHub automatically render Markdown files, making them easy to read."
 };

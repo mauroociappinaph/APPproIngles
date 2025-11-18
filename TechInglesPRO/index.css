@@ -1,0 +1,196 @@
+@import "tailwindcss";
+
+/* Custom font loading for local Inter fonts */
+@supports (font-variation-settings: normal) {
+  @font-face {
+    font-family: "Inter var";
+    src: url("/fonts/Inter-Variable.woff2") format("woff2-variations");
+    font-weight: 100 900;
+    font-style: oblique 0deg 10deg;
+  }
+  @font-face {
+    font-family: "Inter var alt";
+    src: url("/fonts/Inter.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+  }
+}
+
+/* Base dark theme styles */
+body {
+  font-family:
+    "Inter var",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  /* Tailwind dark mode will handle this */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: theme("colors.gray.900");
+}
+
+::-webkit-scrollbar-thumb {
+  background: theme("colors.gray.700");
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: theme("colors.gray.600");
+}
+
+/* Focus and interaction styles */
+* {
+  @apply focus:outline-none;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  @apply ring-2 ring-blue-500 ring-offset-2 ring-offset-gray-900;
+}
+
+/* Modal animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.modal-backdrop {
+  animation: fadeIn 0.2s ease-out;
+}
+
+.modal-content {
+  animation: slideUp 0.3s ease-out;
+}
+
+/* Custom selection colors */
+::selection {
+  background-color: theme("colors.blue.600");
+  color: white;
+}
+
+::-moz-selection {
+  background-color: theme("colors.blue.600");
+  color: white;
+}
+
+/* Mobile tap highlights */
+@media (pointer: coarse) {
+  * {
+    -webkit-tap-highlight-color: theme("colors.blue.500 / 20%");
+  }
+}
+
+/* Utility classes for prose content */
+.prose {
+  color: theme("colors.gray.200");
+}
+
+.prose h1,
+.prose h2,
+.prose h3,
+.prose h4 {
+  color: theme("colors.white");
+  font-weight: 600;
+}
+
+.prose strong {
+  color: theme("colors.blue.200");
+}
+
+.prose code {
+  background: theme("colors.gray.800");
+  color: theme("colors.pink.300");
+  padding: 2px 4px;
+  border-radius: 4px;
+  font-family:
+    ui-monospace, SFMono-Regular, "SF Mono", Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+}
+
+.prose blockquote {
+  border-left: 4px solid theme("colors.blue.600");
+  padding-left: 16px;
+  color: theme("colors.gray.400");
+}
+
+/* Audio player styles */
+.audio-progress:hover .progress-bar {
+  height: 8px;
+}
+
+/* Chat bubble styles */
+.chat-message {
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.chat-message pre {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+/* Dropdown animations */
+.dropdown-enter {
+  opacity: 0;
+  transform: scale(0.95);
+}
+
+.dropdown-enter-active {
+  opacity: 1;
+  transform: scale(1);
+  transition: all 150ms ease-out;
+}
+
+.dropdown-exit {
+  opacity: 1;
+}
+
+.dropdown-exit-active {
+  opacity: 0;
+  transition: opacity 100ms ease-out;
+}
+
+/* Print styles (hide interface in print) */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: white !important;
+    color: black !important;
+  }
+
+  .prose {
+    color: black;
+  }
+}

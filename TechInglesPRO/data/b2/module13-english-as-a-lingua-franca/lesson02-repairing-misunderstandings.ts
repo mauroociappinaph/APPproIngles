@@ -38,13 +38,7 @@ export const lesson02: Lesson = {
         { item: "go over", explanation: "To review or check something.", example: "Can we go over the plan one more time?" },
         { item: "clear up", explanation: "To resolve a confusion or misunderstanding.", example: "Thanks for clearing that up; I understand now." }
     ],
-    compoundWords: [
-        { item: "communication breakdown", explanation: "A failure to exchange information, resulting in a lack of understanding.", example: "We had a communication breakdown, and the wrong feature was built." }
-    ],
-    functionalChunks: {
-        title: "Functional Chunks: Repairing Communication",
-        chunks: [
-            { chunk: "Sorry to jump in, but I'm a bit lost.", usage: "To politely interrupt when you are confused." },
+    didYouKnow: "The field of computer science progressed rapidly after World War II. The transistor (1947) and integrated circuit (1958) revolutionized computing and led to the modern tech industry. The field of computer science progressed rapidly after World War II. The transistor (1947) and integrated circuit (1958) revolutionized computing and led to the modern tech industry. The field of computer science progressed rapidly after World War II. The transistor (1947) and integrated circuit (1958) revolutionized computing and led to the modern tech industry. communication breakdown",
             { chunk: "Could you run that by me one more time?", usage: "A slightly more informal way to ask for repetition." },
             { chunk: "So, just to confirm my understanding...", usage: "To paraphrase what you heard and check if you are correct." },
             { chunk: "I think we might be talking about different things.", usage: "To point out a potential source of misunderstanding." }

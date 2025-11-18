@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson03: Lesson = {
     title: "Data Storytelling & Visual Analytics",
@@ -48,13 +48,5 @@ export const lesson03: Lesson = {
         { item: "data visualization", explanation: "The graphical representation of information and data.", example: "Effective data visualization is key to good data storytelling." },
         { item: "actionable insight", explanation: "An insight that can be used to make a concrete business decision.", example: "Our goal is not just data, but actionable insights." }
     ],
-    didYouKnow: "A powerful technique in data storytelling is to start with the 'So what?'. Before you show any charts or numbers, answer the question your audience is thinking: 'Why should I care about this data?'. This frames your findings in terms of impact and makes the audience more receptive to your message.",
-    readingActivity: {
-        title: "Reading: The Story of a Chart",
-        text: "**Data Points**:\n- User sign-ups increased by 50% in Q2.\n- Average time spent in the app decreased by 30% in Q2.\n- 75% of new users did not return after the first day.\n\n**The Story**:\n'Good morning. This chart tells a fascinating and worrying story. As you can see, our marketing campaign was a huge success; we **increased** sign-ups by 50% last quarter. However, this is only half the story. If we drill down, the data **reveals** a problem. Average time in the app **dropped** by 30%, and a staggering 75% of our new users never came back. This **pattern suggests that** while we are great at attracting users, our onboarding process is failing to show them the product's value. The clear insight is that we have a retention problem, not an acquisition problem. Therefore, my recommendation is that we **must shift** our focus from marketing to improving the first-time user experience.'",
-        comprehensionQuestions: [
-            { question: "What was the 'worrying' part of the story the data told?", answer: "That average time in the app decreased and a high percentage of new users did not return." },
-            { question: "What is the final, actionable recommendation?", answer: "To shift focus from marketing to improving the first-time user experience." }
-        ]
-    }
+    didYouKnow: "A powerful technique in data storytelling is to start with the 'So what?'. Before you show any charts or numbers, answer the question your audience is thinking: 'Why should I care about this data?'. This frames your findings in terms of impact and makes the audience more receptive to your message."
 };

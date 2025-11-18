@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson06: Lesson = {
     title: "Gaming, eSports & XR Narrative",

@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson16: Lesson = {
     title: "AI Multimedia Content Creation",
@@ -48,13 +48,5 @@ export const lesson16: Lesson = {
         { item: "voice-over", explanation: "A piece of narration in a movie or broadcast, not accompanied by an image of the speaker.", example: "The AI-generated voice-over sounds very natural." },
         { item: "screen recording", explanation: "A digital recording of computer screen output, also known as a screencast.", example: "I'll make a screen recording to show the bug." }
     ],
-    didYouKnow: "Many modern video editing tools now include AI features, such as automatically removing silences ('silent cutting'), generating subtitles, or even suggesting edits based on the content of the script.",
-    readingActivity: {
-        title: "Reading: Tutorial Video Script",
-        text: "**Title**: How to Use the New 'Auto-Save' Feature\n\n**[Scene 1: Introduction]**\n(Screen recording shows the application's main dashboard)\n\n**Voice-over**: 'Hello everyone! In this short video, we **are going to show** you our new auto-save feature. This feature **helps** you avoid losing your work.'\n\n**[Scene 2: Instructions]**\n(Screen recording shows the user navigating to the settings menu)\n\n**Voice-over**: '**First**, go to the 'Settings' menu. **Then**, click on the 'Preferences' tab. **Finally**, make sure the 'Enable Auto-Save' checkbox is checked. It's that simple!'\n\n**[Scene 3: Conclusion]**\n(Screen recording shows the feature in action)\n\n**Voice-over**: 'Now, your work **will be saved** automatically every minute. We hope you enjoy this new improvement!'",
-        comprehensionQuestions: [
-            { question: "What is the main benefit of the auto-save feature?", answer: "It helps you avoid losing your work." },
-            { question: "What is the final step to enable the feature?", answer: "Make sure the 'Enable Auto-Save' checkbox is checked." }
-        ]
-    }
+    didYouKnow: "Many modern video editing tools now include AI features, such as automatically removing silences ('silent cutting'), generating subtitles, or even suggesting edits based on the content of the script."
 };

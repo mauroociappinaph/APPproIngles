@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson04: Lesson = {
     title: "Presenting UX Research & Inclusive Design",
@@ -48,13 +48,5 @@ export const lesson04: Lesson = {
         { item: "user journey map", explanation: "A visual representation of the user's experience with a product or service.", example: "The user journey map is a powerful tool for building empathy." },
         { item: "inclusive design", explanation: "The methodology of designing products to be accessible and usable by all people.", example: "Microsoft is a major advocate for inclusive design." }
     ],
-    didYouKnow: "Presenting qualitative data (like a powerful user quote or a video clip from a user test) alongside quantitative data (like a chart showing drop-off rates) is a highly persuasive technique. The data shows 'what' is happening, and the story shows 'why' it matters.",
-    readingActivity: {
-        title: "Reading: UX Research Findings",
-        text: "**Subject: Summary of UX Research for Project 'Connect'**\n\n**1. Quantitative Data**: Our survey of 200 users indicates that 65% find the new dashboard 'confusing'. The analytics data supports this, showing an average task completion time that is 40% higher than our benchmark.\n\n**2. Qualitative Data**: A key insight from our user interviews was the feeling of being overwhelmed. One user commented, 'There are too many options; I don't know where to click.'\n\n**3. Persona**: Based on this, we developed 'Maria the Multitasker', a persona representing our core user who is busy and needs to complete tasks quickly and efficiently.\n\n**4. Recommendation**: Our analysis supports the conclusion that we should simplify the main navigation. We recommend a card-based design that prioritizes the top three user tasks.",
-        comprehensionQuestions: [
-            { question: "What does the quantitative data indicate?", answer: "That 65% of users find the dashboard confusing and task completion time is 40% higher than the benchmark." },
-            { question: "What is the final recommendation based on the research?", answer: "To simplify the main navigation with a card-based design." }
-        ]
-    }
+    didYouKnow: "Presenting qualitative data (like a powerful user quote or a video clip from a user test) alongside quantitative data (like a chart showing drop-off rates) is a highly persuasive technique. The data shows 'what' is happening, and the story shows 'why' it matters."
 };

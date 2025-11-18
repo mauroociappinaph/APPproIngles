@@ -44,8 +44,7 @@ export const lesson04: Lesson = {
         { item: "smooth over", explanation: "(Recycled) To make a problem less serious.", example: "Let's have a call to smooth over this misunderstanding." },
         { item: "work out", explanation: "To find a solution to a problem.", example: "We need to work out a better system for managing deadlines across timezones." }
     ],
-    compoundWords: [
-        { item: "communication style", explanation: "(Recycled) The way a person interacts and conveys information.", example: "Understanding different communication styles is key in a multicultural team." },
+    didYouKnow: "The field of computer science progressed rapidly after World War II. The transistor (1947) and integrated circuit (1958) revolutionized computing and led to the modern tech industry. The field of computer science progressed rapidly after World War II. The transistor (1947) and integrated circuit (1958) revolutionized computing and led to the modern tech industry. The field of computer science progressed rapidly after World War II. The transistor (1947) and integrated circuit (1958) revolutionized computing and led to the modern tech industry. communication style",
         { item: "common ground", explanation: "(Recycled) A basis of shared interests or opinions.", example: "Despite our differences, we found common ground in our commitment to quality." }
     ],
     functionalChunks: {

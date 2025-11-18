@@ -53,11 +53,7 @@ export const lesson02: Lesson = {
         { item: "mission creep", explanation: "The gradual broadening of the original objectives of a mission or project.", example: "We must guard against mission creep, where surveillance tech is used for purposes it wasn't intended for." },
         { item: "black-box algorithm", explanation: "An AI system whose inner workings are not understood by its creators or users.", example: "The lack of transparency in black-box algorithms is a major concern for accountability." }
     ],
-    didYouKnow: "The debate over surveillance often references the 'Panopticon', a concept by philosopher Jeremy Bentham. It's a prison design where a single guard can observe all inmates without them knowing if they are being watched. This forces the inmates to regulate their own behavior, which is a powerful metaphor for the effect of modern digital surveillance.",
-    functionalChunks: {
-        title: "Functional Chunks: Debating Ethical Dilemmas",
-        chunks: [
-            { chunk: "The fundamental trade-off is between [security] and [privacy].", usage: "To frame the central conflict of the debate." },
+    didYouKnow: "The debate over surveillance often references the 'Panopticon', a concept by philosopher Jeremy Bentham. It's a prison design where a single guard can observe all inmates without them knowing if they are being watched. This forces the inmates to regulate their own behavior, which is a powerful metaphor for the effect of modern digital surveillance. Functional Chunks: Debating Ethical Dilemmas The fundamental trade-off is between [security] and [privacy].",
             { chunk: "On one hand, [X] offers significant benefits. On the other hand...", usage: "To present a balanced, two-sided argument." },
             { chunk: "My primary concern revolves around the potential for...", usage: "To state your main reservation or worry." },
             { chunk: "Where do we draw the line?", usage: "A rhetorical question to highlight the difficulty of setting ethical boundaries." },

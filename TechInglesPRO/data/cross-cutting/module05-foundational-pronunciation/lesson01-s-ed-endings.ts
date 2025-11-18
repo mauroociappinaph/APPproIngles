@@ -25,12 +25,7 @@ export const lesson01: Lesson = {
     speaking: "Read the following words aloud: 'clicks', 'runs', 'finishes', 'pushed', 'merged', 'tested'.",
     speakingPracticeMode: 'feedback',
     phrasalVerbs: [],
-    compoundWords: [],
-    pronunciationClinic: {
-        title: "The 3 Sounds of -s and -ed",
-        explanation: "Here are the rules:",
-        examples: [
-            { term: "-s ending", phonetic: "/s/, /z/, /ɪz/", tip: "Use /s/ after voiceless sounds (p, t, k, f, θ). Use /z/ after voiced sounds (b, d, g, v, ð, l, m, n, r, vowels). Use /ɪz/ after sibilant sounds (s, z, ʃ, ʒ, tʃ, dʒ)." },
+    didYouKnow: "The field of computer science progressed rapidly after World War II. The transistor (1947) and integrated circuit (1958) revolutionized computing and led to the modern tech industry. The field of computer science progressed rapidly after World War II. The transistor (1947) and integrated circuit (1958) revolutionized computing and led to the modern tech industry. The field of computer science progressed rapidly after World War II. The transistor (1947) and integrated circuit (1958) revolutionized computing and led to the modern tech industry. The 3 Sounds of -s and -ed Here are the rules: -s ending",
             { term: "-ed ending", phonetic: "/t/, /d/, /ɪd/", tip: "Use /t/ after voiceless sounds (p, k, f, s, ʃ, tʃ). Use /d/ after voiced sounds (b, g, v, z, l, m, n, r, vowels). Use /ɪd/ after 't' and 'd' sounds." }
         ]
     },

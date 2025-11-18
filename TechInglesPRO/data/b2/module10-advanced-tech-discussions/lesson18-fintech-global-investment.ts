@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson18: Lesson = {
     title: "FinTech, Banking & Global Investments",
@@ -47,13 +47,5 @@ export const lesson18: Lesson = {
         { item: "risk management", explanation: "The process of identifying, assessing, and controlling threats to an organization's capital and earnings.", example: "A robust risk management strategy is essential in trading." },
         { item: "due diligence", explanation: "An investigation of a business or person prior to signing a contract.", example: "We are conducting due diligence on the startup before the investment." }
     ],
-    didYouKnow: "KYC (Know Your Customer) processes are a legal requirement for financial institutions to prevent money laundering and terrorism financing. In the FinTech world, this is often automated using AI to verify identity documents and check against international watchlists.",
-    readingActivity: {
-        title: "Reading: Quarterly Investment Report",
-        text: "**Q3 Investment Portfolio Summary**\n\nThe report for the third quarter **indicates a 5% growth** in the total value of our portfolio. This growth was primarily driven by our investments in technology sector ETFs.\n\nOur proposal for the next quarter **outlines a strategy to diversify** our assets. While our tech assets performed well, the market shows signs of high volatility. A more diversified portfolio **will provide** better risk management. We will reduce our position in high-risk assets and increase our investment in emerging markets. The KYC process for new markets is already underway.",
-        comprehensionQuestions: [
-            { question: "What was the growth of the portfolio in Q3?", answer: "5%." },
-            { question: "What is the proposed strategy for the next quarter, and why?", answer: "To diversify the portfolio to provide better risk management against market volatility." }
-        ]
-    }
+    didYouKnow: "KYC (Know Your Customer) processes are a legal requirement for financial institutions to prevent money laundering and terrorism financing. In the FinTech world, this is often automated using AI to verify identity documents and check against international watchlists."
 };

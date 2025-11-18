@@ -1,4 +1,4 @@
-import { Lesson } from '../../../../types';
+import { Lesson } from '@/types';
 
 export const lesson04: Lesson = {
     title: "Data Governance & Big Data",
@@ -51,13 +51,5 @@ export const lesson04: Lesson = {
         { item: "data integrity", explanation: "The maintenance of, and the assurance of the accuracy and consistency of, data over its entire life-cycle.", example: "Our governance policy is designed to ensure data integrity." },
         { item: "policy framework", explanation: "A set of documents that describe a 'big picture' of what a government or organization is trying to achieve.", example: "We need to update our data policy framework." }
     ],
-    didYouKnow: "Data governance is crucial for 'data integrity'. A famous example of its failure was the NASA Mars Climate Orbiter in 1999. The spacecraft was lost because one engineering team used metric units while another used imperial units, causing a catastrophic navigation error. A good governance framework would have prevented this.",
-    readingActivity: {
-      title: "Reading: An Audit Report Summary",
-      text: "The Q3 data governance audit was conducted last week. The analysis focused on compliance with GDPR and our internal data retention policies. One area of concern was identified: the marketing database contains records older than the two-year limit. This is a non-compliance issue that must be rectified immediately. A full report will be presented to the board.",
-      comprehensionQuestions: [
-        { question: "What was the main focus of the audit?", answer: "Compliance with GDPR and internal data retention policies." },
-        { question: "What was the non-compliance issue that was identified?", answer: "The marketing database contained records older than the two-year limit." }
-      ]
-    }
+    didYouKnow: "Data governance is crucial for 'data integrity'. A famous example of its failure was the NASA Mars Climate Orbiter in 1999. The spacecraft was lost because one engineering team used metric units while another used imperial units, causing a catastrophic navigation error. A good governance framework would have prevented this."
 };
