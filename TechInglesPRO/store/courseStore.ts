@@ -31,9 +31,13 @@ interface CourseState {
   lesson: LessonState
 
   // Actions
+  // Parameters are used in implementation, only unused in type definition
   selectLesson: (
+    // eslint-disable-next-line no-unused-vars
     levelIndex: number,
+    // eslint-disable-next-line no-unused-vars
     moduleIndex: number,
+    // eslint-disable-next-line no-unused-vars
     lessonIndex: number,
   ) => Promise<void>
   nextLesson: () => Promise<void>
