@@ -97,7 +97,6 @@ export const lesson03: Lesson = {
       explanation: "The process of assigning tasks to team members.",
       example: "The project manager is responsible for task assignment.",
     },
-};
   ],
   didYouKnow:
     "A popular collaboration technique in software development is 'pair programming', where two developers work together at one workstation. One, the 'driver', writes code while the other, the 'navigator', reviews each line as it's typed. This helps catch errors early and improves knowledge sharing.",

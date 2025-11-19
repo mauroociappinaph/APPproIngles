@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 
-/* eslint-disable no-console */
-/* eslint-disable no-undef */
+ 
+ 
 
 /**
  * Script to fix import path issues in lesson files

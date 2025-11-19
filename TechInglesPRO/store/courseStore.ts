@@ -1,8 +1,12 @@
 import { create } from "zustand"
 import { courseManifest } from "../data/manifest"
 import { getLessonByPath } from "../services/courseService"
-import { getNextPosition, getPrevPosition } from "../utils/navigationHelpers"
-import { Level, LoadingState, NavigationPosition } from "../types"
+import {
+  getNextPosition,
+  getPrevPosition,
+  NavigationPosition,
+} from "../utils/navigationHelpers"
+import { Level, LoadingState } from "../types"
 
 // =====================================================
 // COURSE STORE - Zustand Implementation
@@ -15,7 +19,7 @@ interface CourseState {
   // Navigation state
   navigation: NavigationPosition
 
-  // Lesson content (volatile)
+  // Lesson content (volatile)Global IT Accent Lab
   lesson: LoadingState
 
   // Actions
@@ -91,12 +95,13 @@ export const useCourseStore = create<CourseState>((set, get) => ({
     set({ lesson: { status: "loading", startTime: Date.now() } })
 
     try {
-      const lessonPath =
+      // Use lesson path from manifest directly
+      const lesson =
         state.levels[levelIndex]?.modules[moduleIndex]?.lessons[lessonIndex]
-          ?.path
+      const lessonPath = lesson?.path
 
       if (!lessonPath) {
-        throw new Error("Lesson path not found")
+        throw new Error("Lesson path not found in manifest")
       }
 
       const lessonData = await getLessonByPath(lessonPath)

@@ -109,24 +109,26 @@ export type AppView = ViewType
 
 export interface Lesson {
   title: string
-  path?: string // Added for dynamic imports
+  path?: string
   difficulty?: LessonDifficulty
+  objective?: string
   grammar: GrammarFocus
   vocabulary: DetailItem[]
   scenario: string
   speaking: string
   speakingPracticeMode?: "feedback" | "conversation"
-  // Made optional since many lessons don't use these specific arrays
+  // Optional content sections
   phrasalVerbs?: DetailItem[]
   compoundWords?: DetailItem[]
+  collocations?: Collocation[]
+  lexicalFamilies?: LexicalFamilyMember[]
   didYouKnow?: string
+  functionalChunks?: FunctionalChunks
+  // Learning activities
   readingActivity?: ReadingActivity
   listeningActivity?: ListeningActivity
   pronunciationClinic?: PronunciationClinic
   globalAccentLab?: AccentLabItem[]
-  functionalChunks?: FunctionalChunks
-  collocations?: Collocation[]
-  lexicalFamilies?: LexicalFamilyMember[]
 }
 
 export interface Module {

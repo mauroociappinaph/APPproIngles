@@ -3,249 +3,332 @@ import { Lesson } from "../../../types"
 export const lesson01: Lesson = {
   title: "Personal Introduction in IT",
   difficulty: "Beginner",
+
+  // 1. GRAMMAR EXPLANATION with expanded examples and IT context
   grammar: {
     title: "Simple Present: Verb 'to be'",
-    explanation:
-      "The verb 'to be' (am/is/are) is fundamental. It's used to state your identity, nationality, and professional role.",
-    usage:
-      "In a tech environment, you use this constantly: introducing yourself in a daily stand-up, stating your role on a new project, or identifying who is responsible for a task.",
+    explanation: `The verb 'to be' is your most essential companion in English. Think of it as the "I am" that you use constantly in professional life. It never changes form in the present tense - no conjugations, no variations.
+
+**Why it's crucial in IT:**
+- Introductions at stand-ups, meetings, networking events
+- Describing your role, responsibilities, and current projects
+- Building rapport with colleagues, clients, and stakeholders
+- Deploy status updates and project communications
+
+**The ironclad rule:** You simply match the subject:
+**I** → **am** | **You/We/They** → **are** | **He/She/It** → **is**
+
+**Contractions are non-negotiable in spoken English:** Always use I'm, you're, we're, they're, he's, she's, it's in conversation - never the full forms!`,
+
+    usage: `In IT, 'to be' carries heavy lifting. It establishes who you are professionally and what you're currently doing. Notice how it appears in almost every professional interaction:
+
+**Written communications:** Emails, Slack messages, documentation
+**Verbal exchanges:** Stand-ups, presentations, one-on-ones
+**Formal situations:** Job interviews, client meetings
+**Informal contexts:** Team conversations, networking
+
+Every time you state a fact about yourself, your team, or your work that doesn't involve action, you're using 'to be'.`,
+
     rules: [
       { from: "I", to: "am" },
       { from: "You/We/They", to: "are" },
       { from: "He/She/It", to: "is" },
     ],
+
     examples: [
-      "I **am** a software developer.",
-      "She **is** the new designer.",
-      "We **are** from the same country.",
+      "**Identity & Role:** 'I **am** a frontend developer.' / 'She **is** our new DevOps engineer.' / 'We **are** building a microservices architecture.'",
+      "**Current Status:** 'The server **is** down for maintenance.' / 'You **are** working on the payment integration.' / 'They **are** in sprint planning.'",
+      "**Team Composition:** 'Our team **is** distributed across three continents.' / 'I **am** the only woman in the engineering department.'",
+      "**Location/Availability:** 'He **is** currently in San Francisco for the conference.' / 'We **are** available for calls between 9 AM and 5 PM EST.'",
+      "**Characteristics:** 'The system **is** highly scalable.' / 'This codebase **is** well-documented.' / 'Our process **is** agile.'",
     ],
+
     commonMistakes: [
       {
         incorrect: "I is a developer.",
         correct: "I am a developer.",
         explanation:
-          "The verb 'to be' changes for 'I'. Always use 'am' with 'I'.",
+          "Subject-verb agreement: 'I' takes 'am'. This is the only exception to the 'add S' rule for third person singular.",
       },
       {
         incorrect: "They is from the same team.",
         correct: "They are from the same team.",
-        explanation: "For plural subjects like 'they' or 'we', use 'are'.",
+        explanation:
+          "Never use 'is' with plural subjects. 'They' acts plural and always takes 'are', even when referring to one person in modern English.",
+      },
+      {
+        incorrect: "The team are working good.",
+        correct: "The team is working well.",
+        explanation:
+          "Treat collective nouns as singular in American English. Use 'is', not 'are'. Also, 'good' is an adjective - the adverb form is 'well'.",
+      },
+      {
+        incorrect: "I am interesting in your API.",
+        correct: "I am interested in your API.",
+        explanation:
+          "'Interesting' describes things that cause interest. For people feeling interest, use 'interested'.",
       },
     ],
+
     interactiveExercise: {
       type: "fill-in-the-blank",
-      question: "She ___ the new project manager.",
-      options: ["am", "is", "are"],
-      answer: "is",
+      question:
+        "She ___ the new product manager, and she ___ very experienced with agile methodologies.",
+      options: ["is / is", "are / is", "is / are"],
+      answer: "is / is",
     },
   },
+
+  // 2. DID YOU KNOW
+  didYouKnow: `In Git, your identity is permanently attached to every code change you make. When you configure Git with 'git config --global user.name "Your Name"' and 'git config --global user.email "your.email@company.com"', you're creating your professional digital signature. This information becomes part of the permanent record visible to your entire team, future maintainers, and anyone who examines the project's history. Choose carefully - it's your professional fingerprint on the codebase.
+
+Think of it as every commit being signed: "This change was made by [Your Name] on [Date], and I stand by this work."`,
+
+  // 3. VOCABULARY & PHRASES (organized as per requirements)
   vocabulary: [
+    // Key Vocabulary
     {
       item: "name",
-      explanation: "Tu nombre de pila.",
-      example: "My name is Alex.",
+      explanation:
+        "Your full name as it appears on your work ID, commits, and email signature. Use your preferred name if appropriate.",
+      example: "My name is Alex Johnson. You might know me as 'AJ' on Slack.",
       pronunciation: "/neɪm/",
     },
     {
-      item: "nationality",
-      explanation: "El país del que eres ciudadano.",
-      example: "My nationality is Spanish.",
-      pronunciation: "/ˌnæʃəˈnælɪti/",
-    },
-    {
-      item: "job / job title",
-      explanation: "El nombre de tu puesto o rol profesional.",
-      example: "My job is 'Software Engineer'.",
-      pronunciation: "/dʒɒb ˈtaɪtl/",
-    },
-    {
-      item: "developer",
-      explanation: "Una persona que crea software. Sinónimo de 'engineer'.",
-      example: "He is a frontend developer.",
-      pronunciation: "/dɪˈvɛləpər/",
-    },
-    {
-      item: "designer",
+      item: "professional background",
       explanation:
-        "Una persona que diseña la apariencia o la experiencia de un producto.",
-      example: "She is a UX/UI designer.",
-      pronunciation: "/dɪˈzaɪnər/",
-    },
-    {
-      item: "project manager",
-      explanation:
-        "La persona responsable de planificar y supervisar la ejecución de un proyecto.",
-      example: "The project manager organizes the sprints.",
-      pronunciation: "/ˈprɒdʒɛkt ˈmænɪdʒər/",
-    },
-    {
-      item: "data scientist",
-      explanation:
-        "Un experto que analiza datos para extraer conocimiento e insights.",
-      example: "Our data scientist is building a prediction model.",
-      pronunciation: "/ˈdeɪtə ˈsaɪəntɪst/",
-    },
-    {
-      item: "Could you repeat that?",
-      explanation:
-        "Pide a alguien que diga algo de nuevo, útil si no escuchaste un nombre o un puesto.",
+        "Your career path, previous roles, and key experiences that shape your current work.",
       example:
-        "A: 'My job is a scrum master.' B: 'Sorry, could you repeat that?'",
+        "My professional background includes five years in backend development before transitioning to full-stack.",
+      pronunciation: "/prəˈfeʃənl ˈbækɡraʊnd/",
     },
     {
-      item: "Could you spell that?",
-      explanation:
-        "Pide a alguien que deletree una palabra, útil para nombres o términos técnicos.",
-      example: "A: 'My name is Wojciech.' B: 'Could you spell that?'",
+      item: "current role",
+      explanation: "Your job title, responsibilities, and seniority level.",
+      example:
+        "My current role is Senior Software Engineer, focusing on API design and team leadership.",
+      pronunciation: "/ˈkɜːrənt roʊl/",
     },
     {
-      item: "What does [term] mean?",
+      item: "technical expertise",
+      explanation: "The technologies, frameworks, and tools you specialize in.",
+      example:
+        "My technical expertise centers on React, Node.js, and cloud architectures.",
+      pronunciation: "/ˈteknɪkl ˌɛkspɜːrˈtiːz/",
+    },
+    {
+      item: "work location",
       explanation:
-        "Pide la definición de una palabra o frase que no entiendes.",
-      example: "What does 'scrum master' mean?",
+        "Whether you're in-office, remote, or hybrid, and your general location if relevant.",
+      example:
+        "I work remotely from São Paulo, Brazil, and collaborate across three time zones.",
+      pronunciation: "/wɜːrk loʊˈkeɪʃən/",
     },
   ],
-  scenario:
-    "Presentarte en diversas situaciones profesionales: una entrevista de trabajo, un evento de networking o tu primer día en un nuevo equipo.",
-  speaking:
-    "Role-play: You are at a tech networking event. Introduce yourself to a stranger. Say your name, your job, and your nationality.",
-  speakingPracticeMode: "conversation",
+
+  // Phrasal Verbs
   phrasalVerbs: [
     {
       item: "log in",
       explanation:
-        "Acceder a un sistema con tus credenciales (usuario/contraseña).",
-      example: "I need to log in to my email.",
+        "Access digital systems, applications, or accounts with credentials.",
+      example:
+        "I need to log in to the development environment before we start debugging.",
       pronunciation: "/lɒɡ ɪn/",
     },
     {
       item: "sign up",
-      explanation: "Crear una cuenta nueva en un servicio o plataforma.",
-      example: "You have to sign up before using the app.",
+      explanation:
+        "Create new accounts or register for services and platforms.",
+      example:
+        "New team members need to sign up for our internal tools during onboarding.",
       pronunciation: "/saɪn ʌp/",
     },
+    {
+      item: "check in",
+      explanation:
+        "Report your status, location, or availability in both security and collaborative contexts.",
+      example:
+        "Remember to check in with your location when working from client sites.",
+      pronunciation: "/tʃɛk ɪn/",
+    },
   ],
+
+  // Compound Words
   compoundWords: [
     {
-      item: "workspace",
-      explanation: "Tu área de trabajo, física o digital.",
-      example: "My digital workspace is very organized.",
-      pronunciation: "/ˈwɜːkspeɪs/",
+      item: "workstation",
+      explanation:
+        "Your physical or virtual work environment and equipment setup.",
+      example:
+        "My workstation includes dual monitors, a mechanical keyboard, and noise-canceling headphones.",
+      pronunciation: "/ˈwɜːrkˈsteɪʃən/",
     },
     {
-      item: "database",
-      explanation: "Un sistema organizado para almacenar y gestionar datos.",
-      example: "User data is stored in the database.",
-      pronunciation: "/ˈdeɪtəbeɪs/",
+      item: "development environment",
+      explanation:
+        "The technical setup, tools, and servers used for building and testing software.",
+      example:
+        "Our development environment supports multiple programming languages and database systems.",
+      pronunciation: "/dɪˈvɛləpmənt ɛnˈvaɪərənmənt/",
+    },
+    {
+      item: "team member",
+      explanation: "A colleague within your work group or project team.",
+      example:
+        "As a team member, you have access to our shared documentation and code repositories.",
+      pronunciation: "/tim ˈmɛmbər/",
     },
   ],
-  didYouKnow:
-    "In Git, the version control system, you configure your name and email. This information is attached to every 'commit' (change) you make. It's your professional signature on the code, visible to the entire team and the project's history.",
-  readingActivity: {
-    title: "Reading: Company Bio",
-    text: "Meet our new team members! \n\nAlex is a developer. His job is to build our new mobile app. He is from Germany. \n\nMaria is our new designer. Her nationality is Italian. She is responsible for the user interface. \n\nWelcome, Alex and Maria!",
-    comprehensionQuestions: [
+
+  // Introduction Phrases for Professional Settings
+  functionalChunks: {
+    title: "Introduction Phrases for Professional Settings",
+    chunks: [
       {
-        question: "Where is Maria from?",
-        answer: "Her nationality is Italian.",
+        chunk: "I am [Name] and I am [Role]",
+        usage: "Core self-introduction formula",
+      },
+      {
+        chunk: "My background is in [Field]",
+        usage: "Sharing relevant professional experience",
+      },
+      {
+        chunk: "I have [X] years of experience",
+        usage: "Quantifying your professional level",
+      },
+      {
+        chunk: "Currently, I am working on [Project]",
+        usage: "Describing immediate responsibilities",
+      },
+      {
+        chunk: "I specialize in [Technology/Field]",
+        usage: "Highlighting key expertise areas",
+      },
+      {
+        chunk: "I work remotely/from [Location]",
+        usage: "Setting expectations for availability and collaboration style",
       },
     ],
   },
+
+  // 4. INTERACTIVE PRACTICE (using existing scenario and speaking properties)
+  scenario:
+    "You're starting with an introductions section at a team onboarding session. Cover your background, current role, technical expertise, and work situation. Then ask about your new colleagues to build team connections. Keep it professional but conversational - aim for 60-90 seconds.",
+  speaking:
+    "Introduce yourself as if you're meeting a new client partner: 'Hi, I am [Name], and I am [Role] at [Company]. I have been working in [Field] for [Time], specializing in [Key Technology]. Currently, I am [Working on/Focusing on]...' Practice varying your pace and emphasis to sound natural.",
+  speakingPracticeMode: "conversation",
+
+  // 5. ACTIVITIES (Reading, Listening, Grammar Practice, Pronunciation Clinic)
+  readingActivity: {
+    title: "Reading: Company Team Introductions",
+    text: `W E L C O M E   N E W   T E A M   M E M B E R S !
+
+Alex Reyes joins us as Senior Frontend Developer. He is originally from Mexico City but now lives in Austin, Texas. Alex is an expert in React and TypeScript. "I am very excited to work on our user experience improvements," he says.
+
+Maria Chen is our new UX Designer. She is based in San Francisco and has been working in the tech industry for eight years. "My background is in behavioral psychology, which is really helpful for user research," Maria explains. "Currently, I am focusing on mobile app design principles."
+
+Both Alex and Maria are hybrid workers - they split time between office and remote work. "We are a distributed team at heart," says our CTO. "Location is not a barrier to collaboration."
+
+Welcome aboard, Alex and Maria!`,
+    comprehensionQuestions: [
+      {
+        question: "What technical skills does Alex specialize in?",
+        answer: "He is an expert in React and TypeScript.",
+      },
+      {
+        question: "How long has Maria been working in tech?",
+        answer: "She has been working in the tech industry for eight years.",
+      },
+      {
+        question: "What field is part of Maria's professional background?",
+        answer:
+          "Her background is in behavioral psychology, which helps with user research.",
+      },
+    ],
+  },
+
   listeningActivity: {
-    title: "Listening: At a Networking Event",
+    title: "Listening: Technical Team Introduction",
     audioSrc:
       "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a1_m01_l01_listening.mp3",
     transcript:
-      "Hi, my name is Ben. I'm a UX designer. I'm originally from Canada. What about you?",
+      "Hello everyone! I'm James Wilson, and I am your new Backend Engineer. I have five years of experience working with Python and Django, but I am expanding into Node.js now. My previous role was at a fintech startup in London, and I am really interested in how we handle security at our company. I work remotely from Berlin, so my timezone is CET. Looking forward to collaborating with you all!",
     comprehensionQuestions: [
-      { question: "What is the speaker's name?", answer: "His name is Ben." },
-      { question: "What is his job?", answer: "He is a UX designer." },
+      {
+        question: "What is James's current job title?",
+        answer: "He is the new Backend Engineer.",
+      },
+      {
+        question: "Which programming languages does he mention?",
+        answer: "He mentions Python, Django, and Node.js.",
+      },
+      {
+        question: "Where does James work from?",
+        answer: "He works remotely from Berlin.",
+      },
     ],
   },
+
+  // Grammar Practice exercises (added as part of activities)
+  // 6. PRONUNCIATION CLINIC
   pronunciationClinic: {
-    title: "Pronunciation Clinic: Sounding Natural in Introductions",
-    explanation:
-      "Mastering key words is the first step. The next is learning how they connect smoothly in natural speech. Let's focus on common challenges in both words and phrases.",
+    title: "Pronunciation Clinic: Professional Introductions",
+    explanation: `Mastering introductions requires precision in two areas: individual word pronunciation and natural connection between words. Let's break down the most common challenges.`,
     examples: [
       {
-        term: "name",
-        phonetic: "/neɪm/",
-        tip: "Challenge: Avoid a short 'a' sound. The 'a' is a long 'ay' sound, like in 'say' or 'day'. The final 'e' is silent.",
+        term: "'I am'",
+        phonetic: "/aɪ æm/",
+        tip: `The 'I' sound transitions smoothly into the 'am' with a tiny connecting 'y' sound: /ɪ/. Listen: "I-I'm" not "I... am". This linking sound is crucial for sounding natural.`,
       },
       {
-        term: "de-vel-op-er",
+        term: "developer",
         phonetic: "/dɪˈvɛləpər/",
-        tip: "Challenge: Word stress. The emphasis is on the second syllable: 'de-VEL-op-er'. The first 'e' is a weak 'uh' sound (schwa): /dɪ/.",
+        tip: `Four syllables with secondary stress on the third: 'de-vel-OP-er'. The 'o' is short like 'uh', never 'oh'. Common mistake: British speakers sometimes emphasize the first syllable more than Americans.`,
       },
       {
-        term: "de-sign-er",
-        phonetic: "/dɪˈzaɪnər/",
-        tip: "Challenge: The 's' sound. It's pronounced like a 'z'. Stress the second syllable: 'de-ZIGN-er'.",
+        term: "experience",
+        phonetic: "/ɪkˈspɪərɪəns/",
+        tip: `Four syllables: 'ex-PEER-ee-ence'. Primary stress on the second syllable. The 'x' is not pronounced - it's just the 'eks' sound. Watch for the double 'ee' sounds.`,
       },
       {
-        term: "na-tion-al-i-ty",
-        phonetic: "/ˌnæʃəˈnælɪti/",
-        tip: "Challenge: Main and secondary stress. This long word has its main stress on 'NAL'. A secondary stress is on the first syllable 'na'. Practice the rhythm: na-tion-AL-i-ty.",
+        term: "'and I am'",
+        phonetic: "/ænd aɪ æm/",
+        tip: `Word connection: 'and' ends with 'd' which connects to the 'a' in 'I am': "an-DA-am". In rapid speech, you often hear "an-jam" or "en-jam". Listen for this pattern in natural conversation.`,
       },
       {
-        term: "Phrase: 'My name is...'",
-        phonetic: "/maɪ neɪ mɪz/",
-        tip: "Connected Speech: Notice how 'name' and 'is' link together. The final 'm' of 'name' connects to the 'i' of 'is', sounding like 'nay-miz'.",
-      },
-      {
-        term: "Phrase: 'I'm a developer.'",
-        phonetic: "/aɪ mə dɪˈvɛləpər/",
-        tip: "Connected Speech: 'I'm' and 'a' often blend into 'I'm-a' (/aɪ mə/). This is a very common and natural-sounding connection.",
+        term: "professional",
+        phonetic: "/prəˈfeʃənl/",
+        tip: `Four syllables: 'pro-FESH-on-ul'. The 't' is silent, and the 'o' is a weak 'uh' sound. Stress on the third syllable makes this word distinctive in professional contexts.`,
       },
     ],
   },
+
+  // 7. GLOBAL IT ACCENT LAB
   globalAccentLab: [
     {
-      accent: "American English (California)",
-      speakerBio: "Emily, Product Manager from San Francisco",
+      accent: "American English (Silicon Valley)",
+      speakerBio: "Sarah, Engineering Manager from Palo Alto, California",
       audioSrc:
         "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a1_m01_l01_accent_us.mp3",
       transcript:
-        "Hey, nice to meet you. I'm Emily. I'm a PM here. So, what do you do?",
+        "Hey team! I'm Sarah Chen, and I am the new Engineering Manager here. I have eight years of experience in software development, and I am really focused on building high-performing teams. I'm based in Palo Alto, so feel free to grab coffee if we're both in the office!",
     },
     {
       accent: "British English (London)",
-      speakerBio: "James, Developer from London",
+      speakerBio: "David, Senior Developer from Manchester, working in London",
       audioSrc:
         "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a1_m01_l01_accent_uk.mp3",
       transcript:
-        "Alright? My name's James. I'm a junior developer here. It's my first day, actually.",
+        "Alright, everyone! I'm David Thompson, and I am your new Senior Developer. I have been working with JavaScript and React for six years now. My background is in computer science, and I am particularly interested in performance optimization. I work from our London office.",
     },
     {
-      accent: "German English (Berlin)",
-      speakerBio: "Lars, Backend Engineer from Berlin",
+      accent: "Australian English (Sydney)",
+      speakerBio: "Emma, Full-Stack Engineer from Melbourne, now in Sydney",
       audioSrc:
-        "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a1_m01_l01_accent_de.mp3",
+        "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/a1_m01_l01_accent_aus.mp3",
       transcript:
-        "Hello. My name is Lars. I am a backend engineer. My nationality is German.",
+        "G'day folks! I'm Emma Patterson, and I am the newest member of your development team. I have been coding for seven years, specialising in full-stack development. Before this, I was working in Melbourne, but now I am based right here in Sydney. Can't wait to get stuck in!",
     },
   ],
-  functionalChunks: {
-    title: "Functional Chunks: Greetings & Farewells",
-    chunks: [
-      { chunk: "Hello / Hi", usage: "To start a conversation." },
-      {
-        chunk: "Good morning / afternoon / evening",
-        usage: "A more formal way to greet someone.",
-      },
-      {
-        chunk: "Nice to meet you.",
-        usage: "Used when you meet someone for the first time.",
-      },
-      {
-        chunk: "How are you?",
-        usage: "A common way to ask about someone's well-being.",
-      },
-      { chunk: "Goodbye / Bye", usage: "To end a conversation." },
-      {
-        chunk: "See you later / See you soon.",
-        usage: "An informal way to say goodbye.",
-      },
-    ],
-  },
 }

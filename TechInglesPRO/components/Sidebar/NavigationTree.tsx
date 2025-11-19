@@ -16,6 +16,7 @@ interface NavigationTreeProps {
     moduleIdx: number,
     lessonIdx: number,
   ) => void
+  isCollapsed?: boolean
 }
 
 const NavigationTree: React.FC<NavigationTreeProps> = ({
@@ -24,7 +25,60 @@ const NavigationTree: React.FC<NavigationTreeProps> = ({
   expandedItems,
   onToggleExpanded,
   onSelectLesson,
+  isCollapsed = false,
 }) => {
+  if (isCollapsed) {
+    // Modo collapsed: mostrar solo niveles y módulos activos
+    return (
+      <nav className="p-3 space-y-2">
+        {levels.map((level, levelIdx) => (
+          <div key={level.level} className="space-y-1">
+            <button
+              className={`w-full py-2 px-3 rounded text-left text-sm font-medium
+                         hover:bg-gray-700/50 transition-colors
+                         ${
+                           currentNavigation.levelIndex === levelIdx
+                             ? "bg-blue-500 text-white"
+                             : "text-gray-400"
+                         }`}
+              title={level.name}
+              onClick={() => onToggleExpanded(`level-${levelIdx}`)}
+            >
+              {level.level.toUpperCase()}
+            </button>
+
+            {expandedItems[`level-${levelIdx}`] && (
+              <div className="ml-2 space-y-1">
+                {level.modules.map((module, moduleIdx) => (
+                  <button
+                    key={module.title}
+                    className={`w-full py-1 px-3 ml-2 rounded text-left text-xs
+                               hover:bg-gray-700/50 transition-colors
+                               ${
+                                 currentNavigation.moduleIndex === moduleIdx &&
+                                 currentNavigation.levelIndex === levelIdx
+                                   ? "bg-blue-500/50 text-blue-200"
+                                   : "text-gray-500"
+                               }`}
+                    title={module.title}
+                    onClick={() => {
+                      onToggleExpanded(`module-${levelIdx}-${moduleIdx}`)
+                      // También navegar al módulo cuando se hace click
+                      onSelectLesson(levelIdx, moduleIdx, 0)
+                    }}
+                  >
+                    ●
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+        ))}
+      </nav>
+    )
+  }
+
+  // Modo normal expandido
   return (
     <nav className="p-2">
       {levels.map((level, levelIdx) => (

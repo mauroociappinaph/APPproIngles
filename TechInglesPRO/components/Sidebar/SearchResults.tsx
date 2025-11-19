@@ -14,12 +14,14 @@ interface SearchResultsProps {
     lessonIdx: number,
   ) => void
   levels: any[]
+  isCollapsed?: boolean
 }
 
 const SearchResults: React.FC<SearchResultsProps> = ({
   results,
   onSelectLesson,
   levels,
+  isCollapsed = false,
 }) => {
   if (results.length === 0) {
     return <p className="text-sm text-gray-500 px-3 py-4">No lessons found.</p>
