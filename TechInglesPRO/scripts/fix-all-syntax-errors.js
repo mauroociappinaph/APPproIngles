@@ -57,10 +57,11 @@ function fixSyntaxErrors(content) {
         )
         // Remove trailing comma if present
         fixedChunks = fixedChunks.replace(/,(\s*]\s*})/, "$1")
-        content = content.replace(
-          chunksPattern,
-          `functionalChunks: {\n    title: \${chunksMatch[0].match(/title:\s*"([^"]*)"/)[1] ? JSON.stringify(chunksMatch[0].match(/title:\s*"([^"]*)"/)[1]) : '"Functional Chunks"'},\n    chunks: [${fixedChunks}]\n  }`,
-        )
+        content = content.replace(chunksPattern, (match) => {
+          const titleMatch = match.match(/title:\s*"([^"]*)"/);
+          const title = titleMatch && titleMatch[1] ? JSON.stringify(titleMatch[1]) : '"Functional Chunks"';
+          return `functionalChunks: {\n    title: ${title},\n    chunks: [\n${fixedChunks}\n    ]\n  }`;
+        });
         modified = true
       }
     }
