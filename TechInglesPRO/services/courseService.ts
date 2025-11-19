@@ -17,7 +17,7 @@ const createValidatedLessonLoader = (
 
   const loader = async (): Promise<Lesson> => {
     // Convert lesson path to file path, using an absolute path from root
-    const filePath = `/data/${lessonPath}`
+    const filePath = `/data/${lessonPath}.ts`
     console.log(
       `[DEBUG] Attempting to load lesson: ${lessonPath} -> ${filePath}`,
     )

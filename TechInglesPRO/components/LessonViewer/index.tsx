@@ -31,7 +31,11 @@ const LessonViewer: React.FC = () => {
   const { setContext } = useChatStore()
 
   const { levelIndex, moduleIndex, lessonIndex } = navigation
-  const { data: currentLessonData, isLoading: isLoadingLesson } = lesson
+
+  const isLoadingLesson = lesson.status === "loading"
+  const currentLessonData = lesson.status === "success" ? lesson.data : null
+  const hasError = lesson.status === "error"
+  const errorMessage = hasError ? lesson.error.message : ""
 
   console.log(`[DEBUG] LessonViewer state:`, {
     currentLevelIndex: levelIndex,
@@ -134,32 +138,19 @@ const LessonViewer: React.FC = () => {
         </p>
       </div>
 
-      {isLoadingLesson || !currentLessonData ? (
-        <>
-          <LessonSkeleton />
-          <div
-            style={{
-              position: "fixed",
-              bottom: "20px",
-              right: "20px",
-              background: "red",
-              color: "white",
-              padding: "10px",
-              borderRadius: "5px",
-              fontSize: "12px",
-              zIndex: 9999,
-            }}
-          >
-            <div>LOADING: {isLoadingLesson ? "YES" : "NO"}</div>
-            <div>HAS DATA: {currentLessonData ? "YES" : "NO"}</div>
-            <div>TITLE: {currentLessonData?.title || "NONE"}</div>
-          </div>
-        </>
+      {hasError ? (
+        <div className="text-red-400 p-4 text-center">
+          <p>Failed to load lesson content.</p>
+          <p className="text-sm text-gray-500 mt-2">{errorMessage}</p>
+        </div>
+      ) : isLoadingLesson || !currentLessonData ? (
+        <LessonSkeleton />
       ) : (
         <ErrorBoundary
           fallback={
             <div className="text-red-400 p-4">
-              Failed to load lesson content. Please try again.
+              An unexpected error occurred while rendering the lesson. Please try
+              again.
             </div>
           }
         >
