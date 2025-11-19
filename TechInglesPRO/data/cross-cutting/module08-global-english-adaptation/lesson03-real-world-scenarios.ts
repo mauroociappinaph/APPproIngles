@@ -91,7 +91,7 @@ export const lesson03: Lesson = {
   speakingPracticeMode: "feedback",
 
   functionalChunks: {
-    title: "Industry-Specific Expression Adapters",
+    title: ${chunksMatch[0].match(/title:s*"([^"]*)"/)[1] ? JSON.stringify(chunksMatch[0].match(/title:s*"([^"]*)"/)[1]) : '"Functional Chunks"'},
     chunks: [
       {
         chunk: "Our MVP is ready to scale / Our prototype is market-ready",
@@ -115,7 +115,7 @@ export const lesson03: Lesson = {
         usage: "American startup metric vs British business term"
 },
     ]
-},
+  },
 
   phrasalVerbs: [
     {

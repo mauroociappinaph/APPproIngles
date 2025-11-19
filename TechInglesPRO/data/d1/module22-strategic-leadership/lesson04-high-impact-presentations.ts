@@ -82,7 +82,7 @@ export const lesson04: Lesson = {
   readingActivity: {
     title: "Reading: Excerpt from a Persuasive Speech",
     text: "Good morning. We are at a critical juncture. Some say our biggest challenge is the competition. I disagree. Our biggest challenge is our own technical debt.\n\n**It is this technical debt that** is slowing down our innovation. **It's our own complex systems that** are preventing us from serving our customers effectively.\n\n**Never before have we** had such a talented team of engineers. But we are asking them to build a skyscraper on a shaky foundation. **What we must invest in is** a new architectural foundation. **Not only will this** accelerate our development, **but it will also** allow us to build a real, sustainable moat around our business.",
-    comprehensionQuestions: [
+        comprehensionQuestions: [
       {
         question:
           "What does the speaker use a cleft sentence to identify as the main challenge?",
@@ -92,6 +92,6 @@ export const lesson04: Lesson = {
         question: "What inversion does the speaker use to praise the team?",
         answer: "'Never before have we had such a talented team...'",
       },
-    ],
-  },
+  ],
+},
 }

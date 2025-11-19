@@ -8,13 +8,10 @@ export function useLocalStorage<T>(
   key: string,
   initialValue: T,
   options: {
-    // eslint-disable-next-line no-unused-vars
     serialize?: (value: T) => string
-    // eslint-disable-next-line no-unused-vars
     deserialize?: (_str: string) => T
     enableLogging?: boolean
   } = {},
-  // eslint-disable-next-line no-unused-vars
 ): [T, (_value: T) => void, () => void] {
   // State to store our value
   const [storedValue, setStoredValue] = useState<T>(() => {

@@ -36,12 +36,20 @@ export const lesson01: Lesson = {
     ],
     didYouKnow: "In communication theory, 'noise' refers to anything that interferes with the message. This can be literal noise (like a bad connection) or figurative noise (like cultural differences or using unclear jargon). A good communicator's job is to reduce noise.",
     functionalChunks: {
-        title: "Functional Chunks: Repairing Communication",
-        chunks: [
-            { chunk: "I think we might be talking past each other.", usage: "A polite way to point out a communication issue." },
-            { chunk: "Let me try to rephrase that.", usage: "To offer a different explanation from your side." },
-            { chunk: "So, if I'm understanding you correctly...", usage: "To check your understanding by paraphrasing." },
-            { chunk: "What I'm hearing is... Is that right?", usage: "Another way to confirm your understanding." }
-        ]
-    }
+    title: ${chunksMatch[0].match(/title:s*"([^"]*)"/)[1] ? JSON.stringify(chunksMatch[0].match(/title:s*"([^"]*)"/)[1]) : '"Functional Chunks"'},
+    chunks: [
+                    {
+          chunk: "I think we might be talking past each other.",
+          usage: "A polite way to point out a communication issue."
+        },        {
+          chunk: "Let me try to rephrase that.",
+          usage: "To offer a different explanation from your side."
+        },        {
+          chunk: "So, if I'm understanding you correctly...",
+          usage: "To check your understanding by paraphrasing."
+        },        {
+          chunk: "What I'm hearing is... Is that right?",
+          usage: "Another way to confirm your understanding."
+        },]
+  }
 };

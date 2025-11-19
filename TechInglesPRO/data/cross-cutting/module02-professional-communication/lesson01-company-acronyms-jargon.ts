@@ -103,11 +103,11 @@ export const lesson01: Lesson = {
   readingActivity: {
     title: "Reading: Email Update",
     text: "Hi team,\n\nFYI, the OKR for this quarter looks good so far. The PoC we did last week was successful, and we should have an ETA for the full rollout by EOM. I need to finish the stakeholder presentation first.\n\nBest,\nAlex",
-    comprehensionQuestions: [
+        comprehensionQuestions: [
       {
         question: "What does the author need to do by EOD?",
         answer: "Provide an ETA for the beta launch.",
       },
-    ],
-  },
+  ],
+},
 }

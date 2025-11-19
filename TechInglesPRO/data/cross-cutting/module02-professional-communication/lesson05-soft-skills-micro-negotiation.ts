@@ -31,13 +31,23 @@ export const lesson05: Lesson = {
     compoundWords: [],
     didYouKnow: "In negotiations, asking 'How?' and 'What?' questions ('What are the main challenges here?') instead of 'Why?' questions ('Why did you do it that way?') can be more constructive. 'Why' can sound accusatory, while 'What' and 'How' are more collaborative and future-focused.",
     functionalChunks: {
-        title: "Phrases for Micro-Negotiation",
-        chunks: [
-            { chunk: "Would you mind [verb]-ing...?", usage: "A very polite way to ask someone to do something." },
-            { chunk: "Do you think we could try...?", usage: "To suggest an alternative collaboratively." },
-            { chunk: "How about we [verb]...?", usage: "A common and soft way to make a suggestion." },
-            { chunk: "I see your point, but have we considered...?", usage: "To validate someone's opinion before offering a different one." },
-            { chunk: "I'd appreciate it if you could...", usage: "A slightly more formal way to make a polite request." }
-        ]
-    }
+    title: ${chunksMatch[0].match(/title:s*"([^"]*)"/)[1] ? JSON.stringify(chunksMatch[0].match(/title:s*"([^"]*)"/)[1]) : '"Functional Chunks"'},
+    chunks: [
+                    {
+          chunk: "Would you mind [verb]-ing...?",
+          usage: "A very polite way to ask someone to do something."
+        },        {
+          chunk: "Do you think we could try...?",
+          usage: "To suggest an alternative collaboratively."
+        },        {
+          chunk: "How about we [verb]...?",
+          usage: "A common and soft way to make a suggestion."
+        },        {
+          chunk: "I see your point, but have we considered...?",
+          usage: "To validate someone's opinion before offering a different one."
+        },        {
+          chunk: "I'd appreciate it if you could...",
+          usage: "A slightly more formal way to make a polite request."
+        },]
+  }
 };

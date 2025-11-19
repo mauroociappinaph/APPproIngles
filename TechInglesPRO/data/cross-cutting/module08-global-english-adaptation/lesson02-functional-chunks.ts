@@ -80,7 +80,7 @@ export const lesson02: Lesson = {
   speakingPracticeMode: "conversation",
 
   functionalChunks: {
-    title: "Cross-Variety Functional Expressions",
+    title: ${chunksMatch[0].match(/title:s*"([^"]*)"/)[1] ? JSON.stringify(chunksMatch[0].match(/title:s*"([^"]*)"/)[1]) : '"Functional Chunks"'},
     chunks: [
       {
         chunk: "I'm all set / I'm all sorted",
@@ -107,7 +107,7 @@ export const lesson02: Lesson = {
           "American and British respectively - promising future communication"
 },
     ]
-},
+  },
 
   phrasalVerbs: [
     {

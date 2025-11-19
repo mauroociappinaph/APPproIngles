@@ -138,13 +138,13 @@ export const lesson01: Lesson = {
   readingActivity: {
     title: "Reading: A DevOps Workflow",
     text: "Our CI/CD pipeline is the backbone of our development process. When a developer pushes code, a new process is automatically started. First, the code is built into a **container**. Then, this container is tested in an isolated environment. If the tests pass, the new container is pushed to our **orchestration** platform and the **deployment** begins. We use a 'blue-green' deployment strategy to avoid downtime. If any part of this process fails, the system will automatically **roll back** to the previous version.",
-    comprehensionQuestions: [
+        comprehensionQuestions: [
       { question: "What is the code built into?", answer: "A container." },
       {
         question: "What happens if any part of the process fails?",
         answer:
           "The system will automatically roll back to the previous version.",
       },
-    ],
-  },
+  ],
+},
 }

@@ -240,7 +240,7 @@ export const lesson01: Lesson = {
   readingActivity: {
     title: "Reading: A Tale of Two Requests",
     text: "**Request 1: Formal Email**\nSubject: Request for Code Review: Feature #5821\n\nHi Sarah,\n\nI hope you're well.\n\nI have just completed the implementation for feature #5821. Would you be available to conduct a code review at your earliest convenience? The pull request is linked below.\n\nThank you for your time.\n\nBest regards,\nAlex\n\n**Request 2: Informal Slack Message**\n\nHey @Sarah, got a sec? Just pushed the PR for #5821. Can you take a look when you're free? No rush. LGTM when you can. Cheers!",
-    comprehensionQuestions: [
+        comprehensionQuestions: [
       {
         question:
           "What does 'at your earliest convenience' mean in the formal email?",
@@ -252,6 +252,6 @@ export const lesson01: Lesson = {
           "What two pieces of slang/jargon are used in the informal message?",
         answer: "'PR' (for Pull Request) and 'LGTM' (Looks Good To Me).",
       },
-    ],
-  },
+  ],
+},
 }

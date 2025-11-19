@@ -75,13 +75,23 @@ export const lesson02: Lesson = {
         }
     ],
     functionalChunks: {
-        title: "Functional Chunks: Presenting Comparative Data",
-        chunks: [
-            { chunk: "The data shows a X% increase/decrease compared to...", usage: "To present a direct, quantified comparison." },
-            { chunk: "This translates to a significant reduction in...", usage: "To explain the real-world impact of a data point." },
-            { chunk: "Not only is it [adjective], but it's also...", usage: "To add a secondary benefit." },
-            { chunk: "From a cost-benefit perspective...", usage: "To frame the argument in financial or efficiency terms." },
-            { chunk: "This makes it a far more scalable/effective/sustainable solution.", usage: "To make a concluding, summary statement of superiority." }
-        ]
-    }
+    title: ${chunksMatch[0].match(/title:s*"([^"]*)"/)[1] ? JSON.stringify(chunksMatch[0].match(/title:s*"([^"]*)"/)[1]) : '"Functional Chunks"'},
+    chunks: [
+                    {
+          chunk: "The data shows a X% increase/decrease compared to...",
+          usage: "To present a direct, quantified comparison."
+        },        {
+          chunk: "This translates to a significant reduction in...",
+          usage: "To explain the real-world impact of a data point."
+        },        {
+          chunk: "Not only is it [adjective], but it's also...",
+          usage: "To add a secondary benefit."
+        },        {
+          chunk: "From a cost-benefit perspective...",
+          usage: "To frame the argument in financial or efficiency terms."
+        },        {
+          chunk: "This makes it a far more scalable/effective/sustainable solution.",
+          usage: "To make a concluding, summary statement of superiority."
+        },]
+  }
 };

@@ -48,14 +48,22 @@ export const lesson04: Lesson = {
         { item: "common ground", explanation: "(Recycled) A basis of shared interests or opinions.", example: "Despite our differences, we found common ground in our commitment to quality." }
     ],
     functionalChunks: {
-        title: "Functional Chunks: Navigating Misunderstandings",
-        chunks: [
-            { chunk: "I think there might have been a miscommunication.", usage: "A polite, no-blame way to identify a problem." },
-            { chunk: "My apologies for the confusion.", usage: "A professional way to apologize for a misunderstanding." },
-            { chunk: "Just to make sure we're on the same page...", usage: "A phrase to introduce a clarification check." },
-            { chunk: "Moving forward, how about we...?", usage: "To propose a solution for the future." }
-        ]
-    },
+    title: ${chunksMatch[0].match(/title:s*"([^"]*)"/)[1] ? JSON.stringify(chunksMatch[0].match(/title:s*"([^"]*)"/)[1]) : '"Functional Chunks"'},
+    chunks: [
+                    {
+          chunk: "I think there might have been a miscommunication.",
+          usage: "A polite, no-blame way to identify a problem."
+        },        {
+          chunk: "My apologies for the confusion.",
+          usage: "A professional way to apologize for a misunderstanding."
+        },        {
+          chunk: "Just to make sure we're on the same page...",
+          usage: "A phrase to introduce a clarification check."
+        },        {
+          chunk: "Moving forward, how about we...?",
+          usage: "To propose a solution for the future."
+        },]
+  },
     listeningActivity: {
         title: "Listening: A Multicultural Team Meeting",
         audioSrc: "https://storage.googleapis.com/aistudio-public/prompts/media/tech-english-pro/b2_m13_l04_listening.mp3",

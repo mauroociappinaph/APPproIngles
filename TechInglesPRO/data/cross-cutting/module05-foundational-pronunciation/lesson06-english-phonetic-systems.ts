@@ -234,6 +234,7 @@ export const lesson06: Lesson = {
         "Different regions have unique speech patterns in English pronunciation.",
       pronunciation: "/spiːtʃ ˈpætərn/",
     },
+};
   ],
 
   didYouKnow:

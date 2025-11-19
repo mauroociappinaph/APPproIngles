@@ -81,7 +81,7 @@ export const lesson01: Lesson = {
   readingActivity: {
     title: "Reading: Scheduling a Global Meeting",
     text: "Subject: Scheduling: Project Phoenix Kick-off\n\nHi Team,\n\nI would like to schedule our project kick-off meeting for next week. To avoid any confusion with time zones, I will propose a few options.\n\nPlease let me know if you are available on **2024-10-29 at 15:00 UTC**.\n\nThis would be 8:00 in Los Angeles (PST) and 16:00 in London (BST). For our team in Tokyo, I understand this is very late, so we can find another time if this does not work.\n\nOur system logs use a Unix timestamp, but for all documentation, please use the **ISO 8601** format (YYYY-MM-DD).",
-    comprehensionQuestions: [
+        comprehensionQuestions: [
       {
         question: "What is the proposed date and time for the meeting in UTC?",
         answer: "2024-10-29 at 15:00 UTC.",
@@ -90,6 +90,6 @@ export const lesson01: Lesson = {
         question: "What date format should be used for all documentation?",
         answer: "The ISO 8601 format (YYYY-MM-DD).",
       },
-    ],
-  },
+  ],
+},
 }

@@ -2,43 +2,27 @@ import { create } from "zustand"
 import { courseManifest } from "../data/manifest"
 import { getLessonByPath } from "../services/courseService"
 import { getNextPosition, getPrevPosition } from "../utils/navigationHelpers"
-import { Level, Lesson } from "../types"
+import { Level, LoadingState, NavigationPosition } from "../types"
 
 // =====================================================
 // COURSE STORE - Zustand Implementation
 // =====================================================
-
-interface LessonState {
-  data: Lesson | null
-  isLoading: boolean
-  loadingStartTime: number | null
-}
-
-interface NavigationState {
-  levelIndex: number
-  moduleIndex: number
-  lessonIndex: number
-}
 
 interface CourseState {
   // Core data (read-only)
   levels: Level[]
 
   // Navigation state
-  navigation: NavigationState
+  navigation: NavigationPosition
 
   // Lesson content (volatile)
-  lesson: LessonState
+  lesson: LoadingState
 
   // Actions
-  // Parameters are used in implementation, only unused in type definition
   selectLesson: (
-    // eslint-disable-next-line no-unused-vars
-    levelIndex: number,
-    // eslint-disable-next-line no-unused-vars
-    moduleIndex: number,
-    // eslint-disable-next-line no-unused-vars
-    lessonIndex: number,
+    _levelIndex: number,
+    _moduleIndex: number,
+    _lessonIndex: number,
   ) => Promise<void>
   nextLesson: () => Promise<void>
   prevLesson: () => Promise<void>
@@ -62,54 +46,27 @@ export const useCourseStore = create<CourseState>((set, get) => ({
   })(),
 
   // Lesson state
-  lesson: {
-    data: null,
-    isLoading: false,
-    loadingStartTime: null,
-  },
+  lesson: { status: "idle" },
 
   // =====================================================
   // ACTIONS
   // =====================================================
   resetLoadingState: () => {
-    console.log("[DEBUG] Manually resetting loading state")
-    set((state) => ({
-      lesson: {
-        ...state.lesson,
-        isLoading: false,
-        loadingStartTime: null,
-      },
-    }))
+    set({ lesson: { status: "idle" } })
   },
 
   selectLesson: async (levelIndex, moduleIndex, lessonIndex) => {
     const state = get()
 
-    // Check timeout if loading
-    if (state.lesson.isLoading) {
+    if (state.lesson.status === "loading") {
       const now = Date.now()
-      const loadingTime = now - (state.lesson.loadingStartTime || now)
-
+      const loadingTime = now - state.lesson.startTime
       if (loadingTime > 5000) {
-        console.log("[DEBUG] Loading timeout detected (>5s), forcing reset...")
-        set((state) => ({
-          lesson: {
-            ...state.lesson,
-            isLoading: false,
-            loadingStartTime: null,
-          },
-        }))
+        set({ lesson: { status: "idle" } })
       } else {
-        console.log(
-          `[DEBUG] selectLesson call ignored: another lesson is already loading (${Math.round(loadingTime / 1000)}s elapsed)`,
-        )
         return
       }
     }
-
-    console.log(
-      `[DEBUG] selectLesson called: level=${levelIndex}, module=${moduleIndex}, lesson=${lessonIndex}`,
-    )
 
     // Update navigation state
     if (
@@ -117,82 +74,40 @@ export const useCourseStore = create<CourseState>((set, get) => ({
       moduleIndex !== state.navigation.moduleIndex ||
       lessonIndex !== state.navigation.lessonIndex
     ) {
-      console.log(
-        `[DEBUG] Updating navigation state: ${state.navigation.levelIndex},${state.navigation.moduleIndex},${state.navigation.lessonIndex} -> ${levelIndex},${moduleIndex},${lessonIndex}`,
-      )
-
       const newNavigation = {
         levelIndex,
         moduleIndex,
         lessonIndex,
       }
-
       // Persist navigation to localStorage
       localStorage.setItem(
         "techenglish-course-navigation",
         JSON.stringify(newNavigation),
       )
-
       set({ navigation: newNavigation })
     }
 
-    // Load lesson content
-    console.log(
-      `[DEBUG] Loading lesson content (current data exists: ${!!state.lesson.data})`,
-    )
-
     // Set loading state
-    set({
-      lesson: {
-        data: null,
-        isLoading: true,
-        loadingStartTime: Date.now(),
-      },
-    })
+    set({ lesson: { status: "loading", startTime: Date.now() } })
 
     try {
       const lessonPath =
         state.levels[levelIndex]?.modules[moduleIndex]?.lessons[lessonIndex]
           ?.path
 
-      console.log(`[DEBUG] Resolved lesson path: ${lessonPath}`)
-
       if (!lessonPath) {
         throw new Error("Lesson path not found")
       }
 
-      console.log(`[DEBUG] Calling getLessonByPath for: ${lessonPath}`)
       const lessonData = await getLessonByPath(lessonPath)
 
-      console.log(
-        `[DEBUG] Lesson loaded successfully:`,
-        lessonData?.title
-          ? {
-              title: lessonData.title,
-              hasGrammar: !!lessonData.grammar,
-              hasVocab: !!lessonData.vocabulary,
-            }
-          : "null/undefined",
-      )
-
       // Update lesson data
-      set({
-        lesson: {
-          data: lessonData,
-          isLoading: false,
-          loadingStartTime: null,
-        },
-      })
+      set({ lesson: { status: "success", data: lessonData } })
     } catch (error) {
-      console.error("[ERROR] Failed to load lesson:", error)
-
+      console.error("Failed to load lesson:", error)
       // Reset on error
       set({
-        lesson: {
-          data: null,
-          isLoading: false,
-          loadingStartTime: null,
-        },
+        lesson: { status: "error", error: error as Error, canRetry: true },
       })
     }
   },
@@ -227,9 +142,12 @@ export const useCourseStore = create<CourseState>((set, get) => ({
 // =====================================================
 // SELECTORS - For optimized component subscriptions
 // =====================================================
-export const useLessonData = () => useCourseStore((state) => state.lesson.data)
+export const useLessonData = () =>
+  useCourseStore((state) =>
+    state.lesson.status === "success" ? state.lesson.data : null,
+  )
 
 export const useIsLoadingLesson = () =>
-  useCourseStore((state) => state.lesson.isLoading)
+  useCourseStore((state) => state.lesson.status === "loading")
 
 export const useNavigation = () => useCourseStore((state) => state.navigation)

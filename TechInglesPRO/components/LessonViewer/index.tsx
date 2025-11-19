@@ -2,6 +2,7 @@ import React, { useMemo, useCallback } from "react"
 import { useCourseStore } from "../../store/courseStore"
 import { useChatStore } from "../../store/chatStore"
 import LessonCard from "../LessonCard"
+import ErrorBoundary from "../ErrorBoundary"
 import { ChevronLeftIcon, ChevronRightIcon } from "../icons"
 
 const LessonSkeleton: React.FC = () => (
@@ -88,8 +89,15 @@ const LessonViewer: React.FC = () => {
   // Memoize expensive context string generation to prevent chat re-computations
   const chatContext = useMemo(() => {
     if (!currentLessonData) return null
-    return `The user is viewing lesson '${currentLessonData.title}' about '${currentLessonData.grammar.title}'. Key vocabulary includes: ${currentLessonData.vocabulary.map((v) => v.item).join(", ")}.`
-  }, [currentLessonData])
+    const vocabItems = currentLessonData.vocabulary
+      .map((v) => v.item)
+      .join(", ")
+    return `The user is viewing lesson '${currentLessonData.title}' about '${currentLessonData.grammar.title}'. Key vocabulary includes: ${vocabItems}.`
+  }, [
+    currentLessonData?.title,
+    currentLessonData?.grammar.title,
+    currentLessonData?.vocabulary,
+  ])
 
   // Stable callback to prevent useEffect re-runs
   const updateChatContext = useCallback(() => {
@@ -148,7 +156,15 @@ const LessonViewer: React.FC = () => {
           </div>
         </>
       ) : (
-        <LessonCard lesson={currentLessonData} />
+        <ErrorBoundary
+          fallback={
+            <div className="text-red-400 p-4">
+              Failed to load lesson content. Please try again.
+            </div>
+          }
+        >
+          <LessonCard lesson={currentLessonData} />
+        </ErrorBoundary>
       )}
 
       <div className="flex justify-between items-center mt-8">

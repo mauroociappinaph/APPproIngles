@@ -46,15 +46,25 @@ export const lesson02: Lesson = {
     didYouKnow: "Open source software began with the GNU Project (1983) and the Free Software Foundation. The term 'open source' was coined in 1998 during the Netscape browser release. Open source software began with the GNU Project (1983) and the Free Software Foundation. The term 'open source' was coined in 1998 during the Netscape browser release. Open source software began with the GNU Project (1983) and the Free Software Foundation. The term 'open source' was coined in 1998 during the Netscape browser release. community management",
     ],
     functionalChunks: {
-        title: "Functional Chunks for Sector Influence",
-        chunks: [
-          { chunk: "set the agenda", usage: "To define the important topics for discussion." },
-          { chunk: "shape the narrative", usage: "To influence how a story or topic is perceived." },
-          { chunk: "champion collaboration", usage: "To publicly and strongly advocate for teamwork." },
-          { chunk: "build momentum", usage: "To create a growing sense of energy and progress around an initiative." },
-          { chunk: "align interests", usage: "To find common ground between different stakeholders." }
-        ]
-    },
+    title: ${chunksMatch[0].match(/title:s*"([^"]*)"/)[1] ? JSON.stringify(chunksMatch[0].match(/title:s*"([^"]*)"/)[1]) : '"Functional Chunks"'},
+    chunks: [
+                  {
+          chunk: "set the agenda",
+          usage: "To define the important topics for discussion."
+        },        {
+          chunk: "shape the narrative",
+          usage: "To influence how a story or topic is perceived."
+        },        {
+          chunk: "champion collaboration",
+          usage: "To publicly and strongly advocate for teamwork."
+        },        {
+          chunk: "build momentum",
+          usage: "To create a growing sense of energy and progress around an initiative."
+        },        {
+          chunk: "align interests",
+          usage: "To find common ground between different stakeholders."
+        },]
+  },
     readingActivity: {
         title: "Reading: An Open Source Project's Vision",
         text: "**Our Vision**\n\nWe are not just building a library; we are building a community. Our vision is to create the most performant and developer-friendly data visualization tool on the web, and to do it in a way that is open, collaborative, and inclusive.\n\nThis project belongs to all of us. Whether you're fixing a bug, writing documentation, or helping a new user in our Discord channel, every contribution matters.\n\nJoin us in building the next generation of data visualization. There is a place for you here. Let's create something amazing, together.",

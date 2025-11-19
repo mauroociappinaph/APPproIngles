@@ -138,5 +138,42 @@ export const crossCuttingSkillsManifest: Level = {
         },
       ] as any,
     },
+    {
+      title: "Advanced Grammar Construction for Technical English",
+      objective:
+        "Master the core grammatical structures that power fluent technical communication and documentation.",
+      lessons: [
+        {
+          title: "Future Time Expressions in Technical Contexts",
+          path: "cross-cutting/module09-advanced-grammar-construction/lesson01-future-time-expressions",
+          difficulty: "Intermediate",
+        },
+        {
+          title: "Passive Voice Structures in Technical Writing",
+          path: "cross-cutting/module09-advanced-grammar-construction/lesson02-passive-voice-mastery",
+          difficulty: "Intermediate",
+        },
+        {
+          title: "Conditional Forms in Technical Problem-Solving",
+          path: "cross-cutting/module09-advanced-grammar-construction/lesson03-conditional-forms-technical-discussions",
+          difficulty: "Intermediate",
+        },
+        {
+          title: "Building Complex Sentences for Technical Clarity",
+          path: "cross-cutting/module09-advanced-grammar-construction/lesson04-complex-sentence-construction",
+          difficulty: "Advanced",
+        },
+        {
+          title: "Advanced Discourse Markers for Technical Presentations",
+          path: "cross-cutting/module09-advanced-grammar-construction/lesson05-advanced-discourse-markers",
+          difficulty: "Advanced",
+        },
+        {
+          title: "Modal Verbs in Technical Contexts",
+          path: "cross-cutting/module09-advanced-grammar-construction/lesson06-modal-verbs-technical-contexts",
+          difficulty: "Advanced",
+        },
+      ] as any,
+    },
   ],
 }

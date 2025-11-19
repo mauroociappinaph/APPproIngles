@@ -48,11 +48,17 @@ export const lesson04: Lesson = {
       ]
     },
     functionalChunks: {
-        title: "Functional Chunks: Reporting Future Completions",
-        chunks: [
-            { chunk: "By the end of [Q4/next month], [X] will have been completed.", usage: "To state a future deadline for a major task." },
-            { chunk: "Prior to the release, all tests will have been run.", usage: "To describe a prerequisite action that will be finished." },
-            { chunk: "According to the plan, the system will have been fully integrated by then.", usage: "To refer to the project plan and report on a future milestone." },
-        ]
-    }
+    title: ${chunksMatch[0].match(/title:s*"([^"]*)"/)[1] ? JSON.stringify(chunksMatch[0].match(/title:s*"([^"]*)"/)[1]) : '"Functional Chunks"'},
+    chunks: [
+                    {
+          chunk: "By the end of [Q4/next month], [X] will have been completed.",
+          usage: "To state a future deadline for a major task."
+        },        {
+          chunk: "Prior to the release, all tests will have been run.",
+          usage: "To describe a prerequisite action that will be finished."
+        },        {
+          chunk: "According to the plan, the system will have been fully integrated by then.",
+          usage: "To refer to the project plan and report on a future milestone."
+        },]
+  }
 };

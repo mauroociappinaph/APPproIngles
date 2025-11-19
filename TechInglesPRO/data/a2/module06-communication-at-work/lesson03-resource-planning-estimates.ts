@@ -122,6 +122,7 @@ export const lesson03: Lesson = {
       explanation: "Taking a lot of time to do.",
       example: "The data migration will be a time-consuming task.",
     },
+};
   ],
   didYouKnow:
     "'Story points' are intentionally abstract. Instead of estimating in hours (e.g., 'This will take 8 hours'), teams estimate in points (e.g., 'This is a 3-point story'). This separates the estimate of effort from the time it takes, which can vary between developers. A 2-point story should be roughly twice the effort of a 1-point story. American English Professional Expressions I'm all set Confirming readiness and availability for work tasks (casual/professional American English) - example: 'I'm all set to begin the deployment. Environment is ready.'",

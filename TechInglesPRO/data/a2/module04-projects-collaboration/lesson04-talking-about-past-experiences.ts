@@ -53,11 +53,17 @@ export const lesson04: Lesson = {
     ],
     didYouKnow: "When talking about experience in an interview, using the STAR method (Situation, Task, Action, Result) is very effective. You can use the Past Simple to describe the specific 'Situation' and 'Action' you took in a past project.",
     functionalChunks: {
-        title: "Functional Chunks: Describing Your Career",
-        chunks: [
-            { chunk: "I started my career as a...", usage: "To talk about your first professional role." },
-            { chunk: "In my previous role, I was responsible for...", usage: "To describe your responsibilities at your last job." },
-            { chunk: "I have X years of experience in...", usage: "To state the length of your experience in a specific area." }
-        ]
-    }
+    title: ${chunksMatch[0].match(/title:s*"([^"]*)"/)[1] ? JSON.stringify(chunksMatch[0].match(/title:s*"([^"]*)"/)[1]) : '"Functional Chunks"'},
+    chunks: [
+                    {
+          chunk: "I started my career as a...",
+          usage: "To talk about your first professional role."
+        },        {
+          chunk: "In my previous role, I was responsible for...",
+          usage: "To describe your responsibilities at your last job."
+        },        {
+          chunk: "I have X years of experience in...",
+          usage: "To state the length of your experience in a specific area."
+        },]
+  }
 };

@@ -82,13 +82,23 @@ export const lesson01: Lesson = {
         }
     ],
     functionalChunks: {
-        title: "Functional Chunks: High-Stakes Debate",
-        chunks: [
-            { chunk: "One must weigh the [benefits] against the [risks].", usage: "To frame a trade-off in a formal debate." },
-            { chunk: "The data compellingly suggests that...", usage: "To present evidence with a strong sense of conviction." },
-            { chunk: "While proponents argue [X], critics point to [Y].", usage: "To present both sides of a controversial argument." },
-            { chunk: "The core ethical dilemma is...", usage: "To identify and focus on the central moral issue." },
-            { chunk: "The potential for unintended consequences cannot be overstated.", usage: "To emphasize the seriousness of unknown risks." }
-        ]
-    }
+    title: ${chunksMatch[0].match(/title:s*"([^"]*)"/)[1] ? JSON.stringify(chunksMatch[0].match(/title:s*"([^"]*)"/)[1]) : '"Functional Chunks"'},
+    chunks: [
+                    {
+          chunk: "One must weigh the [benefits] against the [risks].",
+          usage: "To frame a trade-off in a formal debate."
+        },        {
+          chunk: "The data compellingly suggests that...",
+          usage: "To present evidence with a strong sense of conviction."
+        },        {
+          chunk: "While proponents argue [X], critics point to [Y].",
+          usage: "To present both sides of a controversial argument."
+        },        {
+          chunk: "The core ethical dilemma is...",
+          usage: "To identify and focus on the central moral issue."
+        },        {
+          chunk: "The potential for unintended consequences cannot be overstated.",
+          usage: "To emphasize the seriousness of unknown risks."
+        },]
+  }
 };

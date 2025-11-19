@@ -89,7 +89,7 @@ export const lesson01: Lesson = {
   speakingPracticeMode: "conversation",
 
   functionalChunks: {
-    title: "Variety Choice Expressions",
+    title: ${chunksMatch[0].match(/title:s*"([^"]*)"/)[1] ? JSON.stringify(chunksMatch[0].match(/title:s*"([^"]*)"/)[1]) : '"Functional Chunks"'},
     chunks: [
       {
         chunk: "Following American English convention...",
@@ -107,7 +107,7 @@ export const lesson01: Lesson = {
           "Politely asking about language variety expectations on new teams/projects."
 },
     ]
-},
+  },
 
   phrasalVerbs: [
     {

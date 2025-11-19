@@ -117,7 +117,7 @@ export const lesson03: Lesson = {
   readingActivity: {
     title: "Reading: An OSS Code of Conduct",
     text: "**Our Pledge**\nIn the interest of fostering an open and welcoming environment, we as contributors and maintainers pledge to make participation in our project and our community a harassment-free experience for everyone, regardless of age, body size, disability, ethnicity, gender identity and expression, level of experience, nationality, personal appearance, race, religion, or sexual identity and orientation.\n\n**Our Standards**\nExamples of behavior that contributes to creating a positive environment include:\n- Using welcoming and inclusive language\n- Being respectful of differing viewpoints and experiences\n- Gracefully accepting constructive criticism\n- Focusing on what is best for the community",
-    comprehensionQuestions: [
+        comprehensionQuestions: [
       {
         question: "What is the main goal of the Code of Conduct?",
         answer:
@@ -129,6 +129,6 @@ export const lesson03: Lesson = {
         answer:
           "Using inclusive language, being respectful, accepting criticism, or focusing on the community.",
       },
-    ],
-  },
+  ],
+},
 }

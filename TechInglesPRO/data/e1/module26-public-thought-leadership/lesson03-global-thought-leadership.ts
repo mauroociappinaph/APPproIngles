@@ -113,7 +113,7 @@ export const lesson03: Lesson = {
   readingActivity: {
     title: "Reading: A 'Viral' LinkedIn Post",
     text: "**Hot take 🔥: 90% of your unit tests are a waste of time.**\n\nI know, it's controversial. But here's the uncomfortable truth: we spend weeks writing tests for code that rarely changes, while the most critical, complex parts of our system have almost no test coverage.\n\nMy thesis is simple: we need to shift from 'test everything' to 'test what matters'. Focus on integration tests for critical user flows, not on testing every single function in isolation.\n\nThis is the one principle you need to understand to truly be effective. It will cut through the noise of testing dogma.\n\nAgree? Disagree? Let me know in the comments.",
-    comprehensionQuestions: [
+        comprehensionQuestions: [
       {
         question:
           "What is the 'strong hook' the author uses to start the post?",
@@ -125,6 +125,6 @@ export const lesson03: Lesson = {
         answer:
           "That teams should shift from 'test everything' to 'test what matters', focusing on integration tests.",
       },
-    ],
-  },
+  ],
+},
 }

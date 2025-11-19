@@ -49,15 +49,25 @@ export const lesson03: Lesson = {
         { item: "policy statement", explanation: "A formal document outlining a company's stance or plan on a particular issue.", example: "We are preparing a policy statement regarding the use of AI." }
     ],
     functionalChunks: {
-        title: "Functional Chunks: Defending a Legal/Ethical Position",
-        chunks: [
-            { chunk: "Our position is that...", usage: "To formally state your argument or defense." },
-            { chunk: "We acted in full compliance with...", usage: "To assert that you followed the rules or laws." },
-            { chunk: "The evidence shows that we took all reasonable precautions.", usage: "To argue that you were not negligent." },
-            { chunk: "This falls under the jurisdiction of...", usage: "To specify which legal system applies." },
-            { chunk: "It is imperative that we...", usage: "To state a necessary action with a high degree of formality and urgency." }
-        ]
-    },
+    title: ${chunksMatch[0].match(/title:s*"([^"]*)"/)[1] ? JSON.stringify(chunksMatch[0].match(/title:s*"([^"]*)"/)[1]) : '"Functional Chunks"'},
+    chunks: [
+                    {
+          chunk: "Our position is that...",
+          usage: "To formally state your argument or defense."
+        },        {
+          chunk: "We acted in full compliance with...",
+          usage: "To assert that you followed the rules or laws."
+        },        {
+          chunk: "The evidence shows that we took all reasonable precautions.",
+          usage: "To argue that you were not negligent."
+        },        {
+          chunk: "This falls under the jurisdiction of...",
+          usage: "To specify which legal system applies."
+        },        {
+          chunk: "It is imperative that we...",
+          usage: "To state a necessary action with a high degree of formality and urgency."
+        },]
+  },
     readingActivity: {
         title: "Reading: A Draft Policy Statement",
         text: "In light of the recent security incident, our organization is issuing this statement. An unauthorized third party gained access to a subset of our user data. The incident was reported to the relevant data protection authorities in accordance with GDPR requirements. We must emphasize that we have always prioritized data privacy, and all sensitive data is encrypted. We are conducting a full risk analysis to prevent future occurrences. Our legal team is drawing up a more detailed report for all stakeholders.",
